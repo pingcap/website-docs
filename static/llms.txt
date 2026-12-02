@@ -87,5 +87,4 @@ Release notes for TiDB products, including TiDB Cloud, TiDB Self-Managed, TiDB O
 - [Events](https://www.pingcap.com/event/): Learn about events hosted by PingCAP and the community.
 - [eBooks & Papers](https://www.pingcap.com/ebook-whitepaper/): Download eBooks and papers.
 - [Videos](https://www.pingcap.com/videos/): Watch a compilation of short videos describing TiDB and various use cases.
-- [OSS Insight](https://ossinsight.io/): A powerful insight tool that provides in-depth analysis of any GitHub repository, powered by TiDB Cloud.
 - [Playground](https://play.tidbcloud.com/): Experience the capabilities of TiDB without registration.

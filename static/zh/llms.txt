@@ -86,4 +86,3 @@ TiDB 产品的发布记录，包括 TiDB Cloud、TiDB Self-Managed、TiDB Operat
 - [TiDB 社区](https://tidb.net/): 开发者、用户、Contributor、合作伙伴一起建立的学习和分享平台。
 - [博客文章](https://tidb.net/blog): 满满的技术干货、深度解读、技术分享。
 - [Ask TiDB User Group](https://asktug.com/): 互助交流，有问有答。
-- [OSS Insight](https://ossinsight.io/): 一款由 TiDB Cloud 驱动的强大有趣的洞察工具，帮您深入分析 GitHub 仓库。

@@ -87,5 +87,4 @@ TiDB Cloud、TiDB Self-Managed、TiDB Operator、TiUP を含む TiDB 製品の�
 - [イベント](https://www.pingcap.com/event/): PingCAP とコミュニティが主催するイベントについて学びます。
 - [eBook とホワイトペーパー](https://www.pingcap.com/ebook-whitepaper/): eBook とホワイトペーパーをダウンロードします。
 - [ビデオ](https://www.pingcap.com/videos/): TiDB とさまざまなユースケースを説明する短いビデオのコンピレーションを視聴します。
-- [OSS Insight](https://ossinsight.io/): TiDB Cloud を搭載した、あらゆる GitHub リポジトリの詳細な分析を提供する強力なインサイトツール。
 - [Playground](https://play.tidbcloud.com/): 登録なしで TiDB の機能を体験できます。
