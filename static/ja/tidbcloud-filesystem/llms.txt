@@ -5,7 +5,7 @@
 ## はじめに
 
 - [概要](https://docs.pingcap.com/ja/tidbcloud-filesystem/filesystem-intro.md): TiDB Cloud Filesystem とは何か、どのような場合に使用するか、またアプリケーション、自動化、AI エージェント間で永続ファイルにアクセスして共有する方法を学びます。
-- [コンソールでのクイックスタート](https://docs.pingcap.com/ja/tidbcloud-filesystem/filesystem-quick-start-console.md): TiDB Cloud コンソールでファイルシステムを作成し、コンピュータから接続して、テストファイルを書き込み、コンソールでそのファイルを表示します。
+- [コンソールでのクイックスタート](https://docs.pingcap.com/ja/tidbcloud-filesystem/filesystem-quick-start-console.md): TiDB Cloud コンソールでファイルシステムを作成し、コンピューターから接続して、テストファイルを書き込み、コンソールでそのファイルを表示します。
 - [CLI でのクイックスタート](https://docs.pingcap.com/ja/tidbcloud-filesystem/filesystem-quick-start.md): 永続的な TiDB Cloud ファイルシステムを作成し、ファイルの読み書きを行い、必要に応じてローカルマウント経由でアクセスする方法を学びます。
 - 主要な概念
   - [認可](https://docs.pingcap.com/ja/tidbcloud-filesystem/filesystem-authorization.md): TiDB Cloud API 認証情報、オーナートークン、スコープ付きトークンが、TiDB Cloud Filesystem に対してどのように異なるレベルのアクセスを提供するかを学びます。
@@ -14,13 +14,13 @@
 ## ガイド
 
 - [ファイルシステムを管理する](https://docs.pingcap.com/ja/tidbcloud-filesystem/manage-filesystem-resources.md): TiDB Cloud コンソールまたは TiDB Cloud CLI を使用してファイルシステムを管理し、コンソールで名前を変更し、CLI アクセスを確認する方法を学びます。
-- [ファイルシステムトークンの管理](https://docs.pingcap.com/ja/tidbcloud-filesystem/manage-filesystem-tokens.md): ユーザーや自動化のアクセス制御のために、ファイルシステムトークンをインポート、作成、スコープ設定、確認、ローテーション、失効する方法を学びます。
+- [ファイルシステムトークンを管理する](https://docs.pingcap.com/ja/tidbcloud-filesystem/manage-filesystem-tokens.md): ユーザーや自動化のアクセス制御のために、ファイルシステムトークンをインポート、作成、スコープ設定、確認、ローテーション、取り消しを行う方法を学びます。
 - [既存のファイルシステムにアクセスする](https://docs.pingcap.com/ja/tidbcloud-filesystem/access-filesystem.md): 現在のマシン、別のマシン、CI ジョブ、またはエージェント環境から既存のファイルシステムにアクセスする方法を説明します。
 - ファイルシステムをマウントする
   - [概要](https://docs.pingcap.com/ja/tidbcloud-filesystem/filesystem-mount.md): ファイルシステムをいつマウントするか、どのマウント方法を使用するか、ファイルシステムのマウントで利用できる機能と制限について説明します。
   - [Linux](https://docs.pingcap.com/ja/tidbcloud-filesystem/filesystem-mount-linux.md): FUSE ユーザースペースツールをインストールし、Linux でファイルシステムをマウントして、アクセスを確認し、一般的なマウント権限の問題をトラブルシュートします。
   - [macOS](https://docs.pingcap.com/ja/tidbcloud-filesystem/filesystem-mount-macos.md): WebDAV または macFUSE を使用して macOS で TiDB Cloud ファイルシステムをマウントし、ファイルアクセスを確認して安全にアンマウントする方法を学びます。
-  - [Docker と Docker Compose](https://docs.pingcap.com/ja/tidbcloud-filesystem/filesystem-mount-docker.md): FUSE と必要なコンテナ権限を有効にして、Linux ホスト上の Docker コンテナ内にファイルシステムをマウントします。
+  - [Docker と Docker Compose](https://docs.pingcap.com/ja/tidbcloud-filesystem/filesystem-mount-docker.md): FUSE と必要なコンテナー権限を有効にして、Linux ホスト上の Docker コンテナー内にファイルシステムをマウントします。
 - [ファイルとディレクトリを操作する](https://docs.pingcap.com/ja/tidbcloud-filesystem/work-with-filesystem-data.md): コンソールでファイルメタデータを表示し、TiDB Cloud CLI を使用してファイルのアップロード、ダウンロード、読み取り、整理、検索を行う方法を学びます。
 - [ファイルシステムを共有する](https://docs.pingcap.com/ja/tidbcloud-filesystem/filesystem-sharing.md): 受信者ごとに個別のスコープ付きトークンを使ってマシン間でファイルを共有し、権限を確認して、アクセスを個別に取り消す方法を学びます。
 - [使用量制限を管理する](https://docs.pingcap.com/ja/tidbcloud-filesystem/manage-filesystem-limits.md): TiDB Cloud コンソールでファイルシステムの使用量と無料枠の制限を確認し、クレジットカード追加後に使用量制限を編集する方法を説明します。

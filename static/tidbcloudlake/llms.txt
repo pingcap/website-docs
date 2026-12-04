@@ -113,6 +113,7 @@
   - [Aggregating Index](https://docs.pingcap.com/tidbcloudlake/aggregating-index.md): Aggregating indexes dramatically accelerate analytical queries by precomputing and storing aggregation results, eliminating the need to scan entire tables for common analytics operations.
   - [Full-Text Index](https://docs.pingcap.com/tidbcloudlake/full-text-index.md): Full-text indexes (inverted indexes) automatically enable lightning-fast text searches across large document collections by mapping terms to documents, eliminating the need for slow table scans.
   - [Ngram Index](https://docs.pingcap.com/tidbcloudlake/ngram-index.md): Ngram indexes accelerate pattern matching queries using the LIKE operator with wildcards (%), enabling fast substring searches without full table scans.
+  - [Partition Fuse Tables](https://docs.pingcap.com/tidbcloudlake/partition-by.md): Learn how to partition Fuse tables in TiDB Cloud Lake for faster query pruning and predictable data layout.
   - [Query Result Cache](https://docs.pingcap.com/tidbcloudlake/query-result-cache.md): TiDB Cloud Lake caches and persists the query results for every executed query when enabled. This can be used to great effect to dramatically reduce the time it takes to get an answer.
 - Security & Reliability
   - [Overview](https://docs.pingcap.com/tidbcloudlake/security-reliability.md): TiDB Cloud Lake offers enterprise-grade security and reliability features that safeguard your data throughout its lifecycle. From controlling who can access your data to protecting against network threats and recovering from operational errors, TiDB Cloud Lake's multi-layered security approach helps you maintain data integrity, compliance, and business continuity.
@@ -220,7 +221,7 @@
     - [SQL Identifiers](https://docs.pingcap.com/tidbcloudlake/sql-identifiers.md): SQL identifiers are names used for different elements within TiDB Cloud Lake, such as tables, views, and databases.
     - [Input & Output File Formats](https://docs.pingcap.com/tidbcloudlake/input-output-file-formats.md): TiDB Cloud Lake accepts a variety of file formats both as a source and as a target for data loading or unloading. This page explains the supported file formats and their available options.
     - [Connection Parameters](https://docs.pingcap.com/tidbcloudlake/connection-parameters.md): Connection parameters are key-value pairs you supply when creating reusable connections with CREATE CONNECTION. After a connection is created, reference it from stages, COPY commands, and other SQL features by using CONNECTION = (CONNECTION_NAME = '<connection-name>'). For full syntax and usage, see CREATE CONNECTION.
-    - [SQL Dialects & Conformance](https://docs.pingcap.com/tidbcloudlake/sql-dialects-conformance.md): This page provides details on the SQL dialects supported by TiDB Cloud Lake, along with its conformity to the SQL standard, particularly focusing on SQL2011 features and their support status within TiDB Cloud Lake.
+    - [SQL Dialects & Conformance](https://docs.pingcap.com/tidbcloudlake/sql-dialects-conformance.md): This page provides details on the SQL dialects supported by TiDB Cloud Lake, along with its conformity to the SQL standard, particularly focusing on SQL:2011 features and their support status within TiDB Cloud Lake.
   - SQL Statements
     - [Overview](https://docs.pingcap.com/tidbcloudlake/sql-statements-reference.md): This page moved to SQL statements overview.
     - DDL Commands
@@ -562,7 +563,7 @@
       - [SUB_BITMAP](https://docs.pingcap.com/tidbcloudlake/sub-bitmap.md): Generates a sub-bitmap of the source bitmap, beginning from the start index, with a specified size.
     - Conversion Functions
       - [BUILD_BITMAP](https://docs.pingcap.com/tidbcloudlake/build-bitmap.md): Converts an array of positive integers to a BITMAP value.
-      - [CAST::](https://docs.pingcap.com/tidbcloudlake/cast.md): Converts a value from one data type to another. is an alias for CAST.
+      - [CAST::](https://docs.pingcap.com/tidbcloudlake/cast.md): Converts a value from one data type to another. `::` is an alias for CAST.
       - [Conversion Functions](https://docs.pingcap.com/tidbcloudlake/conversion-functions.md): This page provides a comprehensive overview of Conversion functions in TiDB Cloud Lake, organized by functionality for easy reference.
       - [TO_BINARY](https://docs.pingcap.com/tidbcloudlake/to-binary.md): Converts supported data types, including string, variant, bitmap, geometry, and geography, into their binary representation (hex format).
       - [TO_BITMAP](https://docs.pingcap.com/tidbcloudlake/to-bitmap.md): Converts a value to BITMAP data type.
@@ -1140,9 +1141,10 @@
       - [VECTOR_NORM](https://docs.pingcap.com/tidbcloudlake/vector-norm.md): Calculates the L2 norm (Euclidean norm) of a vector, which represents the length or magnitude of the vector.
       - [Vector Functions](https://docs.pingcap.com/tidbcloudlake/vector-functions.md): Vector functions in TiDB Cloud Lake for vector operations and analysis.
     - Hash Functions
+      - [Overview](https://docs.pingcap.com/tidbcloudlake/hash-functions.md): This page provides a comprehensive overview of Hash functions in TiDB Cloud Lake, organized by functionality for easy reference.
       - [BLAKE3](https://docs.pingcap.com/tidbcloudlake/blake.md): Calculates a BLAKE3 256-bit checksum for a string. The value is returned as a string of 64 hexadecimal digits or NULL if the argument was NULL.
+      - [BUCKET](https://docs.pingcap.com/tidbcloudlake/bucket.md): Maps a supported value to one of a fixed number of hash buckets.
       - [CITY64WITHSEED](https://docs.pingcap.com/tidbcloudlake/city-withseed.md): Calculates a City64WithSeed 64-bit hash for a string.
-      - [Hash Functions](https://docs.pingcap.com/tidbcloudlake/hash-functions.md): This page provides a comprehensive overview of Hash functions in TiDB Cloud Lake, organized by functionality for easy reference.
       - [MD5](https://docs.pingcap.com/tidbcloudlake/md.md): Calculates an MD5 128-bit checksum for a string. The value is returned as a string of 32 hexadecimal digits or NULL if the argument was NULL.
       - [SHA](https://docs.pingcap.com/tidbcloudlake/sha.md): Calculates an SHA-1 160-bit checksum for the string, as described in RFC 3174 (Secure Hash Algorithm). The value is returned as a string of 40 hexadecimal digits or NULL if the argument was NULL.
       - [SHA1](https://docs.pingcap.com/tidbcloudlake/sha-sql.md): Alias for SHA.

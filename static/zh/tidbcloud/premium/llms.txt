@@ -157,7 +157,7 @@
 - 安全
   - [安全概览](https://docs.pingcap.com/zh/tidbcloud/security-overview.md): 了解 TiDB Cloud 的全面安全框架，包括身份管理、网络隔离、数据保护、访问控制和审计。
   - 身份访问控制
-    - [密码验证](https://docs.pingcap.com/zh/tidbcloud/tidb-cloud-password-authentication.md): 了解如何在 TiDB Cloud 控制台中管理密码和启用多因素认证（MFA）。
+    - [密码验证](https://docs.pingcap.com/zh/tidbcloud/tidb-cloud-password-authentication.md): 了解如何在 TiDB Cloud 中管理密码、配置个人多因素认证（MFA）以及在组织级别强制实施 MFA。
     - [标准 SSO 身份验证](https://docs.pingcap.com/zh/tidbcloud/tidb-cloud-sso-authentication.md): 了解如何通过 Google、GitHub 或 Microsoft 账号登录 TiDB Cloud 控制台。
     - [组织 SSO 身份验证](https://docs.pingcap.com/zh/tidbcloud/tidb-cloud-org-sso-authentication.md): 了解如何通过自定义的组织认证登录 TiDB Cloud 控制台。
     - [身份访问管理](https://docs.pingcap.com/zh/tidbcloud/manage-user-access.md): 了解如何在 TiDB Cloud 中管理身份访问。

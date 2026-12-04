@@ -9,7 +9,7 @@
   - [機能](https://docs.pingcap.com/ja/tidbcloud/features.md): TiDB Cloudの各プランにおける機能サポート状況についてご確認ください。
   - [MySQL 互換性](https://docs.pingcap.com/ja/tidbcloud/mysql-compatibility.md): TiDBとMySQLとの互換性、およびサポートされていない機能や異なる機能について学びましょう。
 - はじめに
-  - [TiDB Cloud を試す](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-quickstart.md): すぐにサインアップしてTiDB Cloudを試し、TiDB クラスターを作成してください。
+  - [TiDB Cloud を試す](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-quickstart.md): すぐにサインアップしてTiDB Cloudを試し、TiDB Cloud Starter インスタンスを作成してください。
   - [HTAP を試す](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-htap-quickstart.md): TiDB Cloudで HTAP を使い始める方法を学習します。
 - 主要な概念
   - [概要](https://docs.pingcap.com/ja/tidbcloud/key-concepts.md): TiDB Cloudの主要な概念について学びましょう。
@@ -19,7 +19,7 @@
   - [SQL](https://docs.pingcap.com/ja/tidbcloud/sql-concepts.md): TiDBにおけるSQLの概念について学びましょう。
   - [AI 機能](https://docs.pingcap.com/ja/tidbcloud/ai-feature-concepts.md): TiDB CloudのAI機能について学びましょう。
   - [スケーラビリティ](https://docs.pingcap.com/ja/tidbcloud/scalability-concepts.md): TiDB Cloudのスケーラビリティに関する概念について学びましょう。
-  - [高可用性](https://docs.pingcap.com/ja/tidbcloud/serverless-high-availability.md): TiDB Cloudの高可用性アーキテクチャについて学びましょう。ゾーン別およびリージョン別の高可用性オプション、自動バックアップ、フェイルオーバープロセス、そしてTiDBがデータの永続性と事業継続性をどのように確保しているかをご覧ください。
+  - [高可用性](https://docs.pingcap.com/ja/tidbcloud/serverless-high-availability.md): TiDB Cloudの高可用性アーキテクチャについて学びましょう。ゾーン高可用性およびリージョン高可用性オプション、自動バックアップ、フェイルオーバープロセス、そしてTiDBがデータの永続性と事業継続性をどのように確保しているかをご覧ください。
   - [モニタリング](https://docs.pingcap.com/ja/tidbcloud/monitoring-concepts.md): TiDB Cloudの監視に関する概念について学びましょう。
   - [バックアップと復元](https://docs.pingcap.com/ja/tidbcloud/backup-and-restore-concepts.md): TiDB Cloudのバックアップと復元に関する概念について学びましょう。
   - [セキュリティ](https://docs.pingcap.com/ja/tidbcloud/security-concepts.md): TiDB Cloudのセキュリティ概念について学びましょう。
@@ -28,28 +28,29 @@
 
 - [プランを選択する](https://docs.pingcap.com/ja/tidbcloud/select-cluster-tier.md): TiDB Cloudでプランを選択する方法を学びましょう。
 - BYOC をデプロイ
-  - [オンボーディングの概要](https://docs.pingcap.com/ja/tidbcloud/byoc-onboarding-overview.md): TiDB Cloud BYOC のオンボーディングプロセスの概要。顧客と TiDB Cloud チームそれぞれの責任と手順について説明します。
-  - [AWS 環境を準備する](https://docs.pingcap.com/ja/tidbcloud/byoc-prepare-environment-aws.md): TiDB Cloud BYOC のデプロイに必要なインフラストラクチャ コンポーネントを準備するための手順。
+  - [オンボーディングの概要](https://docs.pingcap.com/ja/tidbcloud/byoc-onboarding-overview.md): TiDB Cloud BYOC のオンボーディングプロセスの概要。お客様と TiDB Cloud チームそれぞれの責任と手順について説明します。
+  - [AWS 環境を準備する](https://docs.pingcap.com/ja/tidbcloud/byoc-prepare-environment-aws.md): TiDB Cloud BYOC のデプロイに必要なインフラストラクチャコンポーネントを準備するための手順。
   - [IAM 権限を設定する](https://docs.pingcap.com/ja/tidbcloud/byoc-configure-iam-permissions.md): このドキュメントでは、TiDB Cloud BYOC コントローラーのアクセスに必要な IAM 設定について説明します。
-  - [リージョンの自動デプロイ](https://docs.pingcap.com/ja/tidbcloud/byoc-automated-deployment.md): このドキュメントでは、AWS 上の TiDB Cloud BYOC の自動リージョンデプロイプロセスについて説明します。
+  - [自動リージョンデプロイ](https://docs.pingcap.com/ja/tidbcloud/byoc-automated-deployment.md): このドキュメントでは、AWS 上の TiDB Cloud BYOC の自動リージョンデプロイプロセスについて説明します。
   - [サービスを初期化する](https://docs.pingcap.com/ja/tidbcloud/byoc-initialize-service.md): このドキュメントでは、TiDB Cloud BYOC インスタンスを作成し、安全なアクセスを設定する手順について説明します。
   - [踏み台ホストを設定する](https://docs.pingcap.com/ja/tidbcloud/byoc-configure-bastion-host.md): TiDB Cloud BYOC 環境で、安全なメンテナンスアクセスのために踏み台ホストをデプロイおよび管理する方法を説明します。
   - [共同検証](https://docs.pingcap.com/ja/tidbcloud/joint-validation.md): このドキュメントでは、TiDB Cloud BYOC デプロイの共同検証プロセスについて説明します。
-  - [セキュリティ強化](https://docs.pingcap.com/ja/tidbcloud/security-hardening.md): このドキュメントでは、TiDB Cloud BYOC デプロイメントのセキュリティ強化手順について説明します。
+  - [セキュリティ強化](https://docs.pingcap.com/ja/tidbcloud/security-hardening.md): このドキュメントでは、TiDB Cloud BYOC デプロイのセキュリティ強化手順について説明します。
   - [マルチリージョンデプロイ](https://docs.pingcap.com/ja/tidbcloud/multi-region-deployment.md): このドキュメントでは、複数の AWS リージョンにまたがって TiDB Cloud BYOC をデプロイする手順について説明します。
 - リソースとプロジェクトを管理
   - [概要](https://docs.pingcap.com/ja/tidbcloud/manage-projects-and-resources.md): My TiDBページでTiDB Cloudのリソースとプロジェクトを管理する方法を学びます。
   - リソースプール
     - [リソースプールを作成する](https://docs.pingcap.com/ja/tidbcloud/create-resource-pool-byoc.md): TiDB Cloud BYOC のリソースプールを作成する方法を学びます。
     - [リソースプールを管理する](https://docs.pingcap.com/ja/tidbcloud/manage-resource-pools-byoc.md): TiDB Cloud BYOC のリソースプールを表示および管理する方法を学びます。
+    - [リソースプールを一時停止または再開する](https://docs.pingcap.com/ja/tidbcloud/pause-or-resume-byoc-resource-pool.md): TiDB Cloud BYOC リソースプールを一時停止および再開する方法、7 日間の自動再開制限、課金、および制限事項について説明します。
 - インスタンスを管理
   - [TiDB Cloud BYOC インスタンスを作成する](https://docs.pingcap.com/ja/tidbcloud/create-tidb-instance-byoc.md): TiDB Cloud BYOC インスタンスを作成する方法を説明します。
   - TiDB Cloud BYOC インスタンスに接続する
-    - [接続の概要](https://docs.pingcap.com/ja/tidbcloud/connect-to-tidb-instance.md): さまざまな方法でTiDB Cloud Premiumインスタンスに接続する方法を学びましょう。
+    - [接続の概要](https://docs.pingcap.com/ja/tidbcloud/connect-to-tidb-instance.md): さまざまな方法でTiDB Cloud PremiumまたはTiDB Cloud BYOCインスタンスに接続する方法を学びましょう。
     - [パブリックエンドポイント経由で接続する](https://docs.pingcap.com/ja/tidbcloud/connect-to-premium-via-public-connection.md): パブリック接続を介してTiDB Cloud PremiumまたはTiDB Cloud BYOCに接続する方法を学びましょう。
     - [AWS のプライベートエンドポイント経由で接続する](https://docs.pingcap.com/ja/tidbcloud/connect-to-premium-via-aws-private-endpoint.md): AWS のプライベートエンドポイントを使用して、TiDB Cloud Premium または TiDB Cloud BYOC インスタンスに接続する方法を学びましょう。
   - [TiDB Cloud データをバックアップおよび復元する](https://docs.pingcap.com/ja/tidbcloud/backup-and-restore-premium.md): TiDB Cloud PremiumインスタンスまたはTiDB Cloud BYOCインスタンスのバックアップと復元方法を学びましょう。
-  - [TiDB Cloud BYOC からデータをエクスポートする](https://docs.pingcap.com/ja/tidbcloud/premium-export.md): TiDB Cloud Premiumインスタンスからデータをエクスポートする方法を学びましょう。
+  - [TiDB Cloud BYOC からデータをエクスポートする](https://docs.pingcap.com/ja/tidbcloud/premium-export.md): TiDB Cloud PremiumまたはTiDB Cloud BYOCインスタンスからデータをエクスポートする方法を学びましょう。
   - HTAP に TiFlash を使用する
     - [TiFlash の概要](https://docs.pingcap.com/ja/tidbcloud/tiflash-overview.md): TiFlashのアーキテクチャと主な機能について学びます。
     - [TiFlash レプリカを作成する](https://docs.pingcap.com/ja/tidbcloud/create-tiflash-replicas.md): TiFlashレプリカを作成する方法を学びます。
@@ -64,12 +65,13 @@
   - モニタリングとアラート
     - [概要](https://docs.pingcap.com/ja/tidbcloud/monitor-tidb-cluster.md): TiDB Cloudリソースの監視方法を学びましょう。
     - [組み込みメトリクス](https://docs.pingcap.com/ja/tidbcloud/built-in-monitoring-premium.md): TiDB Cloud Premiumに組み込まれているメトリクスを表示する方法と、これらのメトリクスの意味を理解する方法を学びましょう。
-    - [Statement Insight](https://docs.pingcap.com/ja/tidbcloud/statement-insight.md): Statement Insight を使用して、DB user、DB、table、SQL type、または SQL digest ごとの過去の RU 消費量、レイテンシー、実行回数を分析し、TiDB Cloud インスタンスの RU およびパフォーマンスのベースラインを構築する方法を説明します。 ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
+    - [Statement Insight](https://docs.pingcap.com/ja/tidbcloud/statement-insight.md): Statement Insight を使用して、DB ユーザー、DB、テーブル、SQL タイプ、または SQL digest ごとの過去の RU 消費量、レイテンシー、実行回数を分析し、TiDB Cloud インスタンスの RU およびパフォーマンスのベースラインを構築する方法を説明します。 ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
     - [組み込みアラート](https://docs.pingcap.com/ja/tidbcloud/monitor-built-in-alerting.md): TiDB Cloudからアラート通知を受け取ることで、 TiDB Cloudリソースを監視する方法を学びましょう。
+    - [Prometheus および Grafana と統合する](https://docs.pingcap.com/ja/tidbcloud/metrics-integration.md): Grafana を TiDB Cloud BYOC のメトリクスエンドポイントに接続し、ダッシュボードをインポートしてインスタンスとリソースプールを監視する方法を学びます。
     - アラート通知を購読する
       - [メールで購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-email.md): メールによるアラート通知を受け取ることで、TiDBを監視する方法を学びましょう。
-      - [Slack で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-slack.md): Slack経由でアラート通知を受け取ることで、TiDBクラスタを監視する方法を学びましょう。
-      - [Zoom で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-zoom.md): Zoom経由でアラート通知を受け取ることで、TiDBクラスタを監視する方法を学びましょう。
+      - [Slack で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-slack.md): Slack経由でアラート通知を受け取ることで、TiDBクラスターを監視する方法を学びましょう。
+      - [Zoom で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-zoom.md): Zoom経由でアラート通知を受け取ることで、TiDBクラスターを監視する方法を学びましょう。
   - パフォーマンスをチューニング
     - [概要](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-tune-performance-overview.md): TiDB Cloudで SQL パフォーマンスを分析および調整する方法について説明します。
     - [パフォーマンスを分析する](https://docs.pingcap.com/ja/tidbcloud/tune-performance.md): TiDB Cloud でパフォーマンスを分析およびチューニングする方法を学びます。
@@ -100,30 +102,30 @@
           - [結合順序の並べ替え](https://docs.pingcap.com/ja/tidbcloud/join-reorder.md): 結合順序の並べ替えアルゴリズムを使用して、TiDB 内の複数のテーブルを結合します。
           - [ウィンドウ関数から TopN または Limit を導出する](https://docs.pingcap.com/ja/tidbcloud/derive-topn-from-window.md): ウィンドウ関数から TopN または Limit を導出する最適化ルールと、このルールを有効にする方法を紹介します。
         - 物理最適化
-          - [概要](https://docs.pingcap.com/ja/tidbcloud/sql-physical-optimization.md): 物理最適化は、論理実行計画に基づく物理実行計画を作成するコストベースのプロセスです。オプティマイザは、データ統計、時間計算量、リソース消費量に基づいて、各オペレーターに最適な物理実装を選択します。これには、インデックスの選択、統計情報の収集、適切なインデックスの使用、個別のキーワード最適化、そして最適な実行計画選択のためのコストモデルが含まれます。
+          - [概要](https://docs.pingcap.com/ja/tidbcloud/sql-physical-optimization.md): 物理最適化は、論理実行計画に基づく物理実行計画を作成するコストベースのプロセスです。オプティマイザーは、データ統計、時間計算量、リソース消費量に基づいて、各オペレーターに最適な物理実装を選択します。これには、インデックスの選択、統計情報の収集、適切なインデックスの使用、個別のキーワード最適化、そして最適な実行計画選択のためのコストモデルが含まれます。
           - [インデックス選択](https://docs.pingcap.com/ja/tidbcloud/choose-index.md): TiDBクエリ最適化に最適なインデックスを選択してください。
           - [統計情報](https://docs.pingcap.com/ja/tidbcloud/statistics.md): 統計情報がテーブルレベルと列レベルの情報をどのように収集するのかを学びましょう。
-          - [拡張統計情報](https://docs.pingcap.com/ja/tidbcloud/extended-statistics.md): 拡張統計を使用してオプティマイザをガイドする方法を学習します。
+          - [拡張統計情報](https://docs.pingcap.com/ja/tidbcloud/extended-statistics.md): 拡張統計を使用してオプティマイザーをガイドする方法を学習します。
           - [誤ったインデックスの解決策](https://docs.pingcap.com/ja/tidbcloud/wrong-index-solution.md): 間違ったインデックスの問題を解決する方法を学びます。
-          - [Distinct 最適化](https://docs.pingcap.com/ja/tidbcloud/agg-distinct-optimization.md): TiDB クエリ オプティマイザに`distinct`最適化を導入します。
+          - [Distinct 最適化](https://docs.pingcap.com/ja/tidbcloud/agg-distinct-optimization.md): TiDB クエリオプティマイザーに`distinct`最適化を導入します。
           - [コストモデル](https://docs.pingcap.com/ja/tidbcloud/cost-model.md): 物理的な最適化中に TiDB によって使用されるコストモデルがどのように機能するかを学習します。
           - [ランタイムフィルター](https://docs.pingcap.com/ja/tidbcloud/runtime-filter.md): ランタイムフィルターの動作原理とその使用方法を学びます。
         - [プリペアド実行プランキャッシュ](https://docs.pingcap.com/ja/tidbcloud/sql-prepared-plan-cache.md): TiDB の SQL プリペアド実行プランキャッシュについて学習します。
         - [非プリペアド実行プランキャッシュ](https://docs.pingcap.com/ja/tidbcloud/sql-non-prepared-plan-cache.md): TiDB の SQL 非プリペアド実行プランキャッシュの原理、使用法、および例について学習します。
       - 実行計画を制御する
-        - [概要](https://docs.pingcap.com/ja/tidbcloud/control-execution-plan.md): この章では、TiDB における実行計画の生成を制御する方法について説明します。これには、ヒントの使用、SQL プラン管理、および最適化ルールのブロックリストが含まれます。さらに、システム変数と `tidb_opt_fix_control` 変数を変更することで、実行計画を制御できます。これらの方法は、クラスタのアップグレード後にオプティマイザの動作が変更されることによって発生するパフォーマンスの低下を防ぐのに役立ちます。
-        - [オプティマイザヒント](https://docs.pingcap.com/ja/tidbcloud/optimizer-hints.md): オプティマイザヒントを使用してクエリ実行計画に影響を与える
+        - [概要](https://docs.pingcap.com/ja/tidbcloud/control-execution-plan.md): この章では、TiDB における実行計画の生成を制御する方法について説明します。これには、ヒントの使用、SQL プラン管理、および最適化ルールのブロックリストが含まれます。さらに、システム変数と `tidb_opt_fix_control` 変数を変更することで、実行計画を制御できます。これらの方法は、クラスターのアップグレード後にオプティマイザーの動作が変更されることによって発生するパフォーマンスの低下を防ぐのに役立ちます。
+        - [オプティマイザーヒント](https://docs.pingcap.com/ja/tidbcloud/optimizer-hints.md): オプティマイザーヒントを使用してクエリ実行計画に影響を与える
         - [SQL プラン管理](https://docs.pingcap.com/ja/tidbcloud/sql-plan-management.md): TiDB での SQL プラン管理について学習します。
         - [最適化ルールと式プッシュダウンのブロックリスト](https://docs.pingcap.com/ja/tidbcloud/blocklist-control-plan.md): 最適化ルールと式プッシュダウンの動作を制御するブロックリストについて学習します。
-        - [オプティマイザ修正制御](https://docs.pingcap.com/ja/tidbcloud/optimizer-fix-controls.md): オプティマイザ修正コントロール機能について学習し、`tidb_opt_fix_control` を使用して TiDB オプティマイザをより細かく制御する方法について説明します。
+        - [オプティマイザー修正制御](https://docs.pingcap.com/ja/tidbcloud/optimizer-fix-controls.md): オプティマイザー修正コントロール機能について学習し、`tidb_opt_fix_control` を使用して TiDB オプティマイザーをより細かく制御する方法について説明します。
     - [TiKV Follower Read](https://docs.pingcap.com/ja/tidbcloud/follower-read.md): このドキュメントでは、 Follower Readの使用と実装について説明します。
     - [コプロセッサーキャッシュ](https://docs.pingcap.com/ja/tidbcloud/coprocessor-cache.md): コプロセッサーキャッシュの機能について学習します。
-    - [TiFlash パフォーマンスをチューニングする](https://docs.pingcap.com/ja/tidbcloud/tune-tiflash-performance.md): マシン リソースを計画し、TiDB パラメータを調整することで、 TiFlashのパフォーマンスを調整する方法を学習します。
-  - [TiDB Cloud BYOC インスタンスを削除する](https://docs.pingcap.com/ja/tidbcloud/delete-tidb-instance.md): TiDB Cloud Premiumインスタンスを削除する方法を学びましょう。
+    - [TiFlash パフォーマンスをチューニングする](https://docs.pingcap.com/ja/tidbcloud/tune-tiflash-performance.md): マシンリソースを計画し、TiDB パラメーターを調整することで、 TiFlashのパフォーマンスを調整する方法を学習します。
+  - [TiDB Cloud BYOC インスタンスを削除する](https://docs.pingcap.com/ja/tidbcloud/delete-tidb-instance.md): TiDB Cloud PremiumまたはTiDB Cloud BYOCインスタンスを削除する方法を学びましょう。
 - データを移行またはインポート
-  - [概要](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-migration-overview.md): TiDB Cloudのデータ移行およびインポート シナリオの概要について説明します。
+  - [概要](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-migration-overview.md): TiDB Cloudのデータ移行およびインポートシナリオの概要について説明します。
   - データを TiDB Cloud に移行
-    - [Data Migration を使用して既存データと増分データを移行する](https://docs.pingcap.com/ja/tidbcloud/migrate-from-mysql-using-data-migration.md): データ移行機能を使用して、Amazon Aurora MySQL、Amazon RDS、Azure Database for MySQL - Flexible Server、Google Cloud SQL for MySQL、またはSelf-ManagedのMySQLインスタンスから、ダウンタイムを最小限に抑えながらMySQLデータベースをTiDB Cloudにシームレスに移行する方法を学びましょう。
+    - [Data Migration を使用して既存データと増分データを移行する](https://docs.pingcap.com/ja/tidbcloud/migrate-from-mysql-using-data-migration.md): データ移行機能を使用して、Amazon Aurora MySQL、Amazon RDS、Azure Database for MySQL - Flexible Server、Google Cloud SQL for MySQL、または自己管理型MySQLインスタンスから、ダウンタイムを最小限に抑えながらMySQLデータベースをTiDB Cloudにシームレスに移行する方法を学びましょう。
     - [Data Migration を使用して増分データを移行する](https://docs.pingcap.com/ja/tidbcloud/migrate-incremental-data-from-mysql-using-data-migration.md): データ移行を使用して、Amazon Aurora MySQL、Amazon Relational Database Service (RDS)、Google Cloud SQL for MySQL、Azure Database for MySQL、Alibaba Cloud RDS、またはローカルのMySQLインスタンスでホストされているMySQL互換データベースからTiDB Cloudへ増分データを移行する方法を学びましょう。
     - [TiDB Self-Managed から TiDB Cloud BYOC への移行](https://docs.pingcap.com/ja/tidbcloud/migrate-from-op-tidb-premium.md): TiDB Self-ManagedからTiDB Cloud PremiumまたはTiDB Cloud BYOCへのデータ移行方法を学びましょう。
     - [大規模データセットの MySQL シャードを移行およびマージする](https://docs.pingcap.com/ja/tidbcloud/migrate-sql-shards.md): 大規模データセットのMySQLシャードをTiDB Cloudに移行およびマージする方法を学びましょう。
@@ -146,7 +148,7 @@
   - [Changefeed](https://docs.pingcap.com/ja/tidbcloud/changefeed-overview.md): TiDB Cloud changefeed を使用すると、TiDB Cloudから他のデータサービスにデータをストリーミングできます。
   - [Data Pipeline](https://docs.pingcap.com/ja/tidbcloud/data-pipeline.md): TiDB Cloud から TiDB Cloud Lake に完全データと増分データをレプリケートするデータパイプラインの作成方法と管理方法を学びます。
   - [MySQLシンクへ](https://docs.pingcap.com/ja/tidbcloud/changefeed-sink-to-mysql.md): このドキュメントでは、Sink to MySQL changefeed を使用してTiDB Cloudから MySQL へデータをストリーミングする方法について説明します。制限事項、前提条件、およびデータレプリケーション用の MySQL シンクを作成する手順が含まれています。このプロセスには、ネットワーク接続の設定、既存データの MySQL へのロード、および MySQL でのターゲットテーブルの作成が含まれます。前提条件を満たした後、ユーザーは MySQL シンクを作成してデータを MySQL にレプリケートできます。
-  - [Kafkaシンクへ](https://docs.pingcap.com/ja/tidbcloud/changefeed-sink-to-apache-kafka.md): このドキュメントでは、TiDB Cloudから Apache Kafka へデータをストリーミングするためのチェンジフィードの作成方法について説明します。制限事項、前提条件、および Apache Kafka 用のチェンジフィードを構成する手順が含まれています。このプロセスには、ネットワーク接続の設定、Kafka ACL 認証のための権限の追加、およびチェンジフィード仕様の構成が含まれます。
+  - [Kafkaシンクへ](https://docs.pingcap.com/ja/tidbcloud/changefeed-sink-to-apache-kafka.md): このドキュメントでは、TiDB Cloudから Apache Kafka へデータをストリーミングするためのチェンジフィードの作成方法について説明します。制限事項、前提条件、および Apache Kafka 用のチェンジフィードを構成する手順が含まれています。このプロセスには、ネットワーク接続の設定、Kafka ACL 認可のための権限の追加、およびチェンジフィード仕様の構成が含まれます。
   - [クラウドストレージへ](https://docs.pingcap.com/ja/tidbcloud/changefeed-sink-to-cloud-storage.md): このドキュメントでは、TiDB Cloudからクラウドストレージへデータをストリーミングするための変更フィードの作成方法について説明します。制限事項、宛先、レプリケーション、仕様に関する設定手順、およびレプリケーションプロセスの開始方法についても説明します。
   - [TiDB Cloud Lake へ](https://docs.pingcap.com/ja/tidbcloud/data-pipeline-sink-to-lake.md): TiDB Cloud インスタンスから TiDB Cloud Lake にデータをレプリケートするデータパイプラインを作成、監視、管理する方法を学びます。
   - リファレンス
@@ -159,7 +161,7 @@
 - セキュリティ
   - [セキュリティ概要](https://docs.pingcap.com/ja/tidbcloud/security-overview.md): TiDB Cloudの包括的なセキュリティフレームワークについて学びましょう。これには、ID管理、ネットワーク分離、データ保護、アクセス制御、監査などが含まれます。
   - ID アクセス制御
-    - [パスワード認証](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-password-authentication.md): TiDB Cloudコンソールでパスワードを管理し、多要素認証 (MFA) を有効にする方法を学習します。
+    - [パスワード認証](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-password-authentication.md): TiDB Cloudでパスワードを管理し、個人の多要素認証 (MFA) を設定し、組織レベルの MFA を適用する方法を学習します。
     - [標準 SSO 認証](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-sso-authentication.md): Google、GitHub、または Microsoft アカウントを使用してTiDB Cloudコンソールにログインする方法を学びます。
     - [組織 SSO 認証](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-org-sso-authentication.md): カスタマイズされた組織認証を使用してTiDB Cloudコンソールにログインする方法を学習します。
     - [ID アクセス管理](https://docs.pingcap.com/ja/tidbcloud/manage-user-access.md): TiDB Cloudで ID アクセスを管理する方法を学びましょう。
@@ -167,7 +169,6 @@
   - ネットワークアクセス制御
     - [IP アクセスリストを設定する](https://docs.pingcap.com/ja/tidbcloud/configure-ip-access-list-premium.md): TiDB Cloud PremiumまたはBYOCインスタンスへのアクセスを許可するIPアドレスを設定する方法を学びましょう。
     - [AWS のプライベートエンドポイント経由で接続する](https://docs.pingcap.com/ja/tidbcloud/connect-to-premium-via-aws-private-endpoint.md): AWS のプライベートエンドポイントを使用して、TiDB Cloud Premium または TiDB Cloud BYOC インスタンスに接続する方法を学びましょう。
-    - [Alibaba Cloud のプライベートエンドポイント経由で接続する](https://docs.pingcap.com/ja/tidbcloud/connect-to-premium-via-alibaba-cloud-private-endpoint.md): Alibaba Cloud上のプライベートエンドポイントを介してTiDB Cloud Premiumインスタンスに接続する方法を学びましょう。
     - [TiDB Cloud への TLS 接続](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-tls-connect-to-premium.md): TiDB Cloud PremiumにおけるTLS接続について説明します。
   - 監査管理
     - [データベース監査ログ](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-auditing-premium.md): TiDB Cloud Premium または TiDB Cloud BYOC インスタンスでデータベース監査ログを有効にし、監査フィルターとクラウドストレージを設定する方法を学びましょう。
@@ -183,10 +184,10 @@
   - [Changefeed の課金](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-billing-ticdc-ccu.md): TiDB Cloud Essential と Premium における変更フィードの課金について学びましょう。
   - [予算を管理する](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-budget.md): TiDB Cloudの予算機能を使用してコストを監視する方法について説明します。
 - 統合
-  - [Airbyte](https://docs.pingcap.com/ja/tidbcloud/integrate-tidbcloud-with-airbyte.md): Airbyte TiDBコネクタの使い方を学びましょう。
+  - [Airbyte](https://docs.pingcap.com/ja/tidbcloud/integrate-tidbcloud-with-airbyte.md): Airbyte TiDBコネクターの使い方を学びましょう。
   - [Cloudflare](https://docs.pingcap.com/ja/tidbcloud/integrate-tidbcloud-with-cloudflare.md): TiDB Cloudで Cloudflare Workers をデプロイする方法を学びましょう。
   - [dbt](https://docs.pingcap.com/ja/tidbcloud/integrate-tidbcloud-with-dbt.md): TiDB Cloudにおけるdbtのユースケースについて学びましょう。
-  - [Gitpod](https://docs.pingcap.com/ja/tidbcloud/dev-guide-playground-gitpod.md): Gitpodは、完全かつ自動化された、事前設定済みのクラウドネイティブ開発環境を提供します。ローカル設定を必要とせず、ブラウザ内で直接コードを開発、実行、テストできます。
+  - [Gitpod](https://docs.pingcap.com/ja/tidbcloud/dev-guide-playground-gitpod.md): Gitpodは、完全かつ自動化された、事前設定済みのクラウドネイティブ開発環境を提供します。ローカル設定を必要とせず、ブラウザー内で直接コードを開発、実行、テストできます。
   - [n8n](https://docs.pingcap.com/ja/tidbcloud/integrate-tidbcloud-with-n8n.md): n8nにおけるTiDB Cloudノードの使い方を学びましょう。
   - [Netlify](https://docs.pingcap.com/ja/tidbcloud/integrate-tidbcloud-with-netlify.md): TiDB CloudクラスターをNetlifyプロジェクトに接続する方法を学びましょう。
   - [ProxySQL](https://docs.pingcap.com/ja/tidbcloud/dev-guide-proxysql-integration.md): TiDB CloudとTiDB（セルフホスト型）をProxySQLと統合する方法を学びましょう。
@@ -356,7 +357,7 @@
     - [ビット関数と演算子](https://docs.pingcap.com/ja/tidbcloud/bit-functions-and-operators.md): ビット関数と演算子について学習します。
     - [キャスト関数と演算子](https://docs.pingcap.com/ja/tidbcloud/cast-functions-and-operators.md): キャスト関数と演算子について学習します。
     - [暗号化および圧縮関数](https://docs.pingcap.com/ja/tidbcloud/encryption-and-compression-functions.md): 暗号化と圧縮の関数について学びます。
-    - [ロック関数](https://docs.pingcap.com/ja/tidbcloud/locking-functions.md): TiDB のユーザー レベルのロック関数について学習します。
+    - [ロック関数](https://docs.pingcap.com/ja/tidbcloud/locking-functions.md): TiDB のユーザーレベルのロック関数について学習します。
     - [情報関数](https://docs.pingcap.com/ja/tidbcloud/information-functions.md): 情報関数について学習します。
     - JSON 関数
       - [概要](https://docs.pingcap.com/ja/tidbcloud/json-functions.md): JSON関数について学習します。
@@ -370,7 +371,7 @@
     - [GROUP BY 修飾子](https://docs.pingcap.com/ja/tidbcloud/group-by-modifier.md): TiDB GROUP BY 修飾子の使用方法を学習します。
     - [ウィンドウ関数](https://docs.pingcap.com/ja/tidbcloud/window-functions.md): このドキュメントでは、TiDB でサポートされているウィンドウ関数について説明します。
     - [その他の関数](https://docs.pingcap.com/ja/tidbcloud/miscellaneous-functions.md): TiDBの様々な関数について学びましょう。
-    - [高精度演算](https://docs.pingcap.com/ja/tidbcloud/precision-math.md): TiDB の高精度計算について学びます。
+    - [精密計算](https://docs.pingcap.com/ja/tidbcloud/precision-math.md): TiDB の高精度計算について学びます。
     - [集合演算](https://docs.pingcap.com/ja/tidbcloud/set-operators.md): TiDB でサポートされているセット操作について学習します。
     - [シーケンス関数](https://docs.pingcap.com/ja/tidbcloud/sequence-functions.md): このドキュメントでは、TiDB でサポートされているシーケンス関数について説明します。
     - [プッシュダウン可能な式の一覧](https://docs.pingcap.com/ja/tidbcloud/expressions-pushed-down.md): TiKV にプッシュダウンできる式のリストと関連する操作について学習します。
@@ -390,14 +391,14 @@
   - [ビュー](https://docs.pingcap.com/ja/tidbcloud/views.md): TiDB でビューを使用する方法を学習します。
   - [パーティショニング](https://docs.pingcap.com/ja/tidbcloud/partitioned-table.md): TiDBにおけるパーティショニングの使い方を学びましょう。
   - [一時テーブル](https://docs.pingcap.com/ja/tidbcloud/temporary-tables.md): TiDB の一時テーブル機能について学習し、一時テーブルを使用してアプリケーションの中間データを保存する方法を学習します。これにより、テーブル管理のオーバーヘッドが削減され、パフォーマンスが向上します。
-  - [キャッシュテーブル](https://docs.pingcap.com/ja/tidbcloud/cached-tables.md): めったに更新されない小さなホットスポット テーブルで読み取りパフォーマンスを向上させるために使用される、TiDB のキャッシュテーブル機能について学習します。
+  - [キャッシュテーブル](https://docs.pingcap.com/ja/tidbcloud/cached-tables.md): めったに更新されない小さなホットスポットテーブルで読み取りパフォーマンスを向上させるために使用される、TiDB のキャッシュテーブル機能について学習します。
   - [FOREIGN KEY 制約](https://docs.pingcap.com/ja/tidbcloud/foreign-key.md): TiDBデータベースにおける外部キー制約の使用方法の概要。
   - 文字セットと照合順序
     - [概要](https://docs.pingcap.com/ja/tidbcloud/character-set-and-collation.md): TiDB でサポートされている文字セットと照合順序について学習します。
     - [GBK](https://docs.pingcap.com/ja/tidbcloud/character-set-gbk.md): このドキュメントでは、GBK 文字セットの TiDB サポートについて詳しく説明します。
   - 履歴データの読み取り
     - ステイル読み取りを使用する（推奨）
-      - [ステイル読み取りの利用シナリオ](https://docs.pingcap.com/ja/tidbcloud/stale-read.md): ステイル読み取りとその使用シナリオについて学習します。
+      - [ステイル読み取りの使用シナリオ](https://docs.pingcap.com/ja/tidbcloud/stale-read.md): ステイル読み取りとその使用シナリオについて学習します。
       - [`As OF TIMESTAMP` を使用してステイル読み取りを実行する](https://docs.pingcap.com/ja/tidbcloud/as-of-timestamp.md): `AS OF TIMESTAMP` ステートメント句を使用して履歴データを読み取る方法を学習します。
       - [`tidb_read_staleness` を使用してステイル読み取りを実行する](https://docs.pingcap.com/ja/tidbcloud/tidb-read-staleness.md): `tidb_read_staleness` システム変数を使用して履歴データを読み取る方法を学習します。
       - [`tidb_external_ts` を使用してステイル読み取りを実行する](https://docs.pingcap.com/ja/tidbcloud/tidb-external-ts.md): `tidb_external_ts` 変数を使用して履歴データを読み取る方法を学びます。
@@ -447,8 +448,8 @@
       - [`VARIABLES_INFO`](https://docs.pingcap.com/ja/tidbcloud/information-schema-variables-info.md): `VARIABLES_INFO` information_schema テーブルについて学習します。
       - [`VIEWS`](https://docs.pingcap.com/ja/tidbcloud/information-schema-views.md): `VIEWS` INFORMATION_SCHEMA テーブルについて学習します。
     - PERFORMANCE_SCHEMA
-      - [概要](https://docs.pingcap.com/ja/tidbcloud/performance-schema.md): TiDB は、システム メタデータを表示するための performance_schema を実装します。
-      - [`SESSION_CONNECT_ATTRS`](https://docs.pingcap.com/ja/tidbcloud/performance-schema-session-connect-attrs.md): `SESSION_CONNECT_ATTRS` パフォーマンス スキーマ テーブルについて学習します。
+      - [概要](https://docs.pingcap.com/ja/tidbcloud/performance-schema.md): TiDB は、システムメタデータを表示するための performance_schema を実装します。
+      - [`SESSION_CONNECT_ATTRS`](https://docs.pingcap.com/ja/tidbcloud/performance-schema-session-connect-attrs.md): `SESSION_CONNECT_ATTRS` パフォーマンススキーマテーブルについて学習します。
     - SYS
       - [概要](https://docs.pingcap.com/ja/tidbcloud/sys-schema.md): `sys` スキーマ内のシステムテーブルについて学習します。
       - [`schema_unused_indexes`](https://docs.pingcap.com/ja/tidbcloud/sys-schema-unused-indexes.md): `sys` スキーマの `schema_unused_indexes` テーブルについて学習します。
@@ -470,9 +471,9 @@
       - [TiFlash の概要](https://docs.pingcap.com/ja/tidbcloud/tiflash-overview.md): TiFlashのアーキテクチャと主な機能について学びます。
       - [ディスクへのスピル](https://docs.pingcap.com/ja/tidbcloud/tiflash-spill-disk.md): TiFlash がデータをディスクにスピルする方法と、スピル動作をカスタマイズする方法について説明します。
   - TiDB Cloud Partner Web Console
-    - [TiDB Cloud パートナー](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-partners.md): 再販業者およびマネージドサービス プロバイダー (MSP) としてTiDB Cloud Partner Web コンソールを使用する方法を学習します。
-    - [MSP Customer](https://docs.pingcap.com/ja/tidbcloud/managed-service-provider-customer.md): マネージドサービス プロバイダー (MSP) の顧客になる方法を学びます。
-    - [再販業者の顧客](https://docs.pingcap.com/ja/tidbcloud/cppo-customer.md): 再販業者の顧客になる方法を学びます。
+    - [TiDB Cloud パートナー](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-partners.md): 販売代理店およびマネージドサービスプロバイダー (MSP) としてTiDB Cloud Partner Web コンソールを使用する方法を学習します。
+    - [MSP Customer](https://docs.pingcap.com/ja/tidbcloud/managed-service-provider-customer.md): マネージドサービスプロバイダー (MSP) の顧客になる方法を学びます。
+    - [販売代理店の顧客](https://docs.pingcap.com/ja/tidbcloud/cppo-customer.md): 販売代理店の顧客になる方法を学びます。
   - [TiDB X インスタンスで制限される SQL 機能](https://docs.pingcap.com/ja/tidbcloud/limited-sql-features-tidb-x.md): TiDB X インスタンスで制限される SQL 機能について説明します。
   - [TiDB の制限事項](https://docs.pingcap.com/ja/tidbcloud/tidb-limitations.md): TiDB の使用制限について学習します。
   - [システム変数](https://docs.pingcap.com/ja/tidbcloud/system-variables.md): システム変数を使用して、パフォーマンスを最適化したり、実行時の動作を変更したりできます。
@@ -485,10 +486,10 @@
   - [Connected Care の概要](https://docs.pingcap.com/ja/tidbcloud/connected-care-overview.md): 新しい世代のTiDB Cloudサポートサービスである Connected Care を紹介します。
   - [Connected Care の詳細](https://docs.pingcap.com/ja/tidbcloud/connected-care-detail.md): TiDB Cloud向けのConnected Careサポートサービスに関する詳細情報を紹介します。
   - Connected Care サポートサービスの機能
-    - [Connected: IM の AI Chat](https://docs.pingcap.com/ja/tidbcloud/connected-ai-chat-in-im.md): インスタント メッセージ (IM) の AI チャットに関する詳細情報を紹介します。
+    - [Connected: IM の AI Chat](https://docs.pingcap.com/ja/tidbcloud/connected-ai-chat-in-im.md): インスタントメッセージ (IM) の AI チャットに関する詳細情報を紹介します。
     - Connected: TiDB Cloud アラートの IM サブスクリプション
-      - [Slack で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-slack.md): Slack経由でアラート通知を受け取ることで、TiDBクラスタを監視する方法を学びましょう。
-      - [Zoom で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-zoom.md): Zoom経由でアラート通知を受け取ることで、TiDBクラスタを監視する方法を学びましょう。
+      - [Slack で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-slack.md): Slack経由でアラート通知を受け取ることで、TiDBクラスターを監視する方法を学びましょう。
+      - [Zoom で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-zoom.md): Zoom経由でアラート通知を受け取ることで、TiDBクラスターを監視する方法を学びましょう。
       - [Flashduty 経由で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-flashduty.md): Flashduty経由でアラート通知を受け取ることで、 TiDB Cloudリソースを監視する方法を学びましょう。
       - [PagerDuty 経由で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-pagerduty.md): PagerDuty経由でアラート通知を受け取ることで、TiDBを監視する方法を学びましょう。
     - Connected: IM チケット作成と更新サブスクリプション

@@ -6,7 +6,7 @@
 
 - [概要](https://docs.pingcap.com/ja/tidbcloudlake/lake-overview.md): TiDB Cloud Lake は、分析ワークロード向けのクラウドネイティブなデータウェアハウスサービスです。コンピュートとストレージを分離し、ANSI SQL、半構造化データ処理、AI 指向のワークフローをサポートします。
 - [クイックスタート](https://docs.pingcap.com/ja/tidbcloudlake/lake-quick-start.md): 3 つのステップで TiDB Cloud Lake を使い始めましょう。サインアップし、Lake を初期化し、Lake ワークスペースを確認します。
-- [Lake PoC ガイド](https://docs.pingcap.com/ja/tidbcloudlake/lake-poc.md): スキーママッピング、クラスターキー、reclustering、ブロックサイズ、マテリアライズドビューを使用して、代表的なワークロードで TiDB Cloud Lake を評価します。
+- [Lake PoC ガイド](https://docs.pingcap.com/ja/tidbcloudlake/lake-poc.md): スキーママッピング、クラスターキー、再クラスタリング、ブロックサイズ、マテリアライズドビューを使用して、代表的なワークロードで TiDB Cloud Lake を評価します。
 
 ## ガイド
 
@@ -24,17 +24,17 @@
   - AI ツール
     - [外部 AI 関数](https://docs.pingcap.com/ja/tidbcloudlake/external-ai-functions.md): TiDB Cloud Lake を独自のインフラストラクチャに接続して、強力な AI/ML 機能を構築します。外部関数を使用すると、データの安全性を保ちながら、カスタムモデルのデプロイ、GPU アクセラレーションの活用、あらゆる ML フレームワークとの統合が可能になります。
     - [MCP クライアント連携](https://docs.pingcap.com/ja/tidbcloudlake/mcp-client-integration.md): MCP 対応の AI ツールを TiDB Cloud Lake に接続し、安全なデータ探索のためにセッションサンドボックス保護を使用する方法を学びます。
-    - [MCP Server](https://docs.pingcap.com/ja/tidbcloudlake/mcp-server.md): transport、安全制御、利用可能なツールを含め、TiDB Cloud Lake MCP サーバーのインストール、実行、設定方法を学びます。
+    - [MCP サーバー](https://docs.pingcap.com/ja/tidbcloudlake/mcp-server.md): トランスポート、安全制御、利用可能なツールを含め、TiDB Cloud Lake MCP サーバーのインストール、実行、設定方法を学びます。
   - 可視化
     - [Tableau](https://docs.pingcap.com/ja/tidbcloudlake/tableau.md): Tableau は、データを使って問題を解決する方法を変革するビジュアル分析プラットフォームです。lake-jdbc ドライバーを使用することで、Tableau の Other Databases (JDBC) インターフェースを介して TiDB Cloud Lake に接続できます。
-    - [Deepnote](https://docs.pingcap.com/ja/tidbcloudlake/deepnote.md): Deepnote を使うと、友人や同僚とリアルタイムで、1 か所で簡単にデータサイエンスプロジェクトに取り組むことができ、アイデアや分析をより速くプロダクトへとつなげられます。Deepnote はブラウザ向けに構築されているため、あらゆるプラットフォーム（Windows、Mac、Linux、または Chromebook）で利用できます。ダウンロードは不要で、更新は毎日自動的に提供されます。すべての変更は即座に保存されます。
+    - [Deepnote](https://docs.pingcap.com/ja/tidbcloudlake/deepnote.md): Deepnote を使うと、友人や同僚とリアルタイムで、1 か所で簡単にデータサイエンスプロジェクトに取り組むことができ、アイデアや分析をより速くプロダクトへとつなげられます。Deepnote はブラウザー向けに構築されているため、あらゆるプラットフォーム（Windows、Mac、Linux、または Chromebook）で利用できます。ダウンロードは不要で、更新は毎日自動的に提供されます。すべての変更は即座に保存されます。
     - [Jupyter Notebook](https://docs.pingcap.com/ja/tidbcloudlake/jupyter-notebook.md): SQLAlchemy を使用して Jupyter Notebook を TiDB Cloud Lake に接続し、クエリを実行して、pandas でクエリ結果を可視化する方法を学びます。
     - [Superset](https://docs.pingcap.com/ja/tidbcloudlake/superset.md): Apache Superset に TiDB Cloud Lake SQLAlchemy dialect をインストールし、Superset を TiDB Cloud Lake の Warehouse に接続する方法を学びます。
   - ネットワークアクセス
     - [AWS PrivateLink による接続](https://docs.pingcap.com/ja/tidbcloudlake/connect-with-aws-privatelink.md): 主要なクラウドが提供する PrivateLink スタイルのプライベートエンドポイント（AWS PrivateLink、Azure Private Link、Google Private Service Connect など）を使用すると、自身のネットワーク境界内のプライベート IP アドレスを通じて TiDB Cloud Lake にアクセスできるため、トラフィックがパブリックインターネットを経由する必要がありません。これにより、データセット、認証情報、管理操作はクラウドプロバイダーのバックボーン上にとどまり、既存のネットワークポリシーにも適合します。
     - [Alibaba Cloud PrivateLink による接続](https://docs.pingcap.com/ja/tidbcloudlake/connect-with-alibaba-cloud-privatelink.md): Alibaba Cloud のプライベートエンドポイントを設定し、そのカスタムドメイン名を有効化して、TiDB Cloud Lake へのプライベート接続を検証します。
 - リソース管理
-  - [Dashboards](https://docs.pingcap.com/ja/tidbcloudlake/dashboards.md): ダッシュボードは、scorecard、pie chart、bar chart、line chart など、さまざまな種類のチャートを通じてクエリ結果を表示するために使用されます。これらのチャートはクエリ結果から生成されます。Worksheet でクエリを実行した後、そのクエリ結果に基づいてチャートを作成できます。ダッシュボードを更新すると、チャートに対応するクエリを再実行して、最新の結果でチャートを更新できます。
+  - [Dashboards](https://docs.pingcap.com/ja/tidbcloudlake/dashboards.md): ダッシュボードは、スコアカード、円グラフ、棒グラフ、折れ線グラフなど、さまざまな種類のチャートを通じてクエリ結果を表示するために使用されます。これらのチャートはクエリ結果から生成されます。Worksheet でクエリを実行した後、そのクエリ結果に基づいてチャートを作成できます。ダッシュボードを更新すると、チャートに対応するクエリを再実行して、最新の結果でチャートを更新できます。
   - [タスクフロー](https://docs.pingcap.com/ja/tidbcloudlake/task-flow.md): タスクフロー (Task Flow) は TiDB Cloud Lake に組み込まれたワークフローオーケストレーション機能です。これにより、SQL ベースのデータパイプラインを有向非巡回グラフ (DAG) として定義、スケジュール設定、監視できます。
   - [Warehouses](https://docs.pingcap.com/ja/tidbcloudlake/warehouse.md): Warehouse は TiDB Cloud Lake の重要なコンポーネントです。Warehouse は CPU、メモリ、ローカルキャッシュを含むコンピュートリソースのセットを表します。SQL タスクを実行するには Warehouse を実行する必要があります。
   - [Worksheets](https://docs.pingcap.com/ja/tidbcloudlake/worksheet.md): TiDB Cloud Lake の Worksheets は、SQL ステートメントの整理、実行、保存に使用されます。また、組織内の他のユーザーと共有することもできます。
@@ -43,15 +43,15 @@
   - データソース
     - [概要](https://docs.pingcap.com/ja/tidbcloudlake/data-sources.md): TiDB Cloud Lake のデータソースは、外部システムへの接続を表します。外部システムにアクセスするために必要な認証情報と接続の詳細を保存し、複数の統合タスクや通知シナリオで再利用できます。
     - [Amazon S3 - Credentials](https://docs.pingcap.com/ja/tidbcloudlake/aws-credentials.md): このページでは、`Amazon S3 - Credentials` データソースを作成する方法について説明します。このデータソースには、Amazon S3 へのアクセスに必要な認証情報が保存され、複数の S3 統合タスクで再利用できます。
-    - [Amazon SQS (S3) - IAM ロール](https://docs.pingcap.com/ja/tidbcloudlake/amazon-sqs-s3-iam-role.md): TiDB Cloud Lake で "Amazon SQS (S3) - IAM Role" データソースを作成する方法を説明します。 ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
+    - [Amazon SQS (S3) - IAM Role](https://docs.pingcap.com/ja/tidbcloudlake/amazon-sqs-s3-iam-role.md): TiDB Cloud Lake で "Amazon SQS (S3) - IAM Role" データソースを作成する方法を説明します。 ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
     - [MySQL - Credentials](https://docs.pingcap.com/ja/tidbcloudlake/mysql-credentials.md): このページでは、`MySQL - Credentials` データソースを作成する方法について説明します。このデータソースには、MySQL へのアクセスに必要な接続情報が保存され、複数の MySQL 統合タスクで再利用できます。
     - [PostgreSQL - Credentials](https://docs.pingcap.com/ja/tidbcloudlake/postgresql-credentials.md): このページでは、`PostgreSQL - Credentials` データソースを作成する方法について説明します。このデータソースには、PostgreSQL へのアクセスに必要な接続情報が保存され、複数の PostgreSQL 統合タスクで再利用できます。
-    - [FeiShuBot](https://docs.pingcap.com/ja/tidbcloudlake/feishubot.md): このページでは、`FeiShuBot` データソースを作成する方法について説明します。このデータソースには、タスク失敗通知などのシナリオで使用する FeiShu bot の webhook とメッセージテンプレートが保存されます。
-    - [Kafka - 認証情報](https://docs.pingcap.com/ja/tidbcloudlake/kafka-credentials.md): Kafka 接続情報を再利用できるように保存するための「Kafka - Credentials」データソースを作成します。これは Kafka Consumer 統合タスクで使用されます。 ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
+    - [FeiShuBot](https://docs.pingcap.com/ja/tidbcloudlake/feishubot.md): このページでは、`FeiShuBot` データソースを作成する方法について説明します。このデータソースには、タスク失敗通知などのシナリオで使用する FeiShu ボットの Webhook とメッセージテンプレートが保存されます。
+    - [Kafka - Credentials](https://docs.pingcap.com/ja/tidbcloudlake/kafka-credentials.md): Kafka 接続情報を再利用できるように保存するための「Kafka - Credentials」データソースを作成します。これは Kafka Consumer 統合タスクで使用されます。 ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
     - [TiDB データソース](https://docs.pingcap.com/ja/tidbcloudlake/tidb-data-source.md): TiDB Cloud Lake で TiDB データソースを設定するためのガイド。ストレージおよび認証の設定を含みます。 ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
   - 統合タスク
-    - [概要](https://docs.pingcap.com/ja/tidbcloudlake/integration-tasks.md): このページでは、TiDB Cloud Lake における統合タスクの概要を説明します。統合タスクは、ソース設定、ターゲットテーブル、実行時パラメータなど、外部ソースから TiDB Cloud Lake へのデータフローの定義に使用されます。
-    - [タスク管理](https://docs.pingcap.com/ja/tidbcloudlake/task-management.md): このページでは、タスク作成フロー、開始および停止の動作、タスクの状態、実行履歴など、データ統合タスクの一般的な操作について説明します。ソース固有の設定については、各タスクの詳細ガイドを参照してください。
+    - [概要](https://docs.pingcap.com/ja/tidbcloudlake/integration-tasks.md): このページでは、TiDB Cloud Lake における統合タスクの概要を説明します。統合タスクは、ソース設定、ターゲットテーブル、実行時パラメーターなど、外部ソースから TiDB Cloud Lake へのデータフローの定義に使用されます。
+    - [タスク管理](https://docs.pingcap.com/ja/tidbcloudlake/task-management.md): このページでは、タスク作成フロー、開始および停止の動作、タスクの状態、実行履歴など、統合タスクの一般的な操作について説明します。ソース固有の設定については、各タスクの詳細ガイドを参照してください。
     - [Amazon S3 統合タスク](https://docs.pingcap.com/ja/tidbcloudlake/integrate-with-amazon-s3.md): Amazon S3 データ統合を使用すると、S3 バケットから TiDB Cloud Lake にファイルをインポートできます。CSV、Parquet、NDJSON のファイル形式をサポートし、一度限りのインポートまたは新しいファイルを自動的にポーリングする継続的な取り込みを選択できます。
     - [Amazon SQS (S3) 統合タスク](https://docs.pingcap.com/ja/tidbcloudlake/integrate-with-amazon-sqs-s3.md): SQS キューから S3 オブジェクト作成イベントを消費し、対応するオブジェクトデータを TiDB Cloud Lake に書き込む Amazon SQS (S3) 統合タスクを作成する方法を学びます。 ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
     - [MySQL 統合タスク](https://docs.pingcap.com/ja/tidbcloudlake/integrate-with-mysql.md): MySQL データ統合を使用すると、MySQL データベースから TiDB Cloud Lake にデータをリアルタイムで同期できます。完全なスナップショットのロード、継続的な Change Data Capture (CDC)、またはその両方の組み合わせをサポートしています。
@@ -64,10 +64,10 @@
     - [stage へのアップロード](https://docs.pingcap.com/ja/tidbcloudlake/upload-to-stage.md): TiDB Cloud Lake では、stage に対する 2 つのファイルアップロード方法として、PRESIGN と PUT/GET コマンドを推奨しています。これらの方法により、クライアントとストレージ間でデータを直接転送できるため、中継を不要にし、TiDB Cloud Lake とストレージ間のトラフィックを削減してコストを節約できます。
   - ファイルからのロード
     - [概要](https://docs.pingcap.com/ja/tidbcloudlake/load-from-files.md): TiDB Cloud Lake は、データファイルをテーブルにロードするためのシンプルで強力なコマンドを提供します。ほとんどの操作は、1 つのコマンドだけで実行できます。
-    - [stage からのロード](https://docs.pingcap.com/ja/tidbcloudlake/load-from-stage.md): TiDB Cloud Lake では、user stage または internal/external stage にアップロードされたファイルからデータを簡単にインポートできます。これを行うには、まず LakeSQL を使用してファイルを stage にアップロードし、その後 COPY INTO コマンドを使用して stage 上のファイルからデータをロードできます。ファイルは TiDB Cloud Lake がサポートする形式である必要があり、そうでない場合はデータをインポートできません。TiDB Cloud Lake がサポートするファイル形式の詳細については、入出力ファイル形式を参照してください。
+    - [stage からのロード](https://docs.pingcap.com/ja/tidbcloudlake/load-from-stage.md): TiDB Cloud Lake では、ユーザー stage または内部/外部 stage にアップロードされたファイルからデータを簡単にインポートできます。これを行うには、まず LakeSQL を使用してファイルを stage にアップロードし、その後 COPY INTO コマンドを使用して stage 上のファイルからデータをロードできます。ファイルは TiDB Cloud Lake がサポートする形式である必要があり、そうでない場合はデータをインポートできません。TiDB Cloud Lake がサポートするファイル形式の詳細については、入出力ファイル形式を参照してください。
     - [バケットからのロード](https://docs.pingcap.com/ja/tidbcloudlake/load-from-bucket.md): データファイルが Amazon S3 などのオブジェクトストレージのバケットに保存されている場合、COPY INTO コマンドを使用してそれらを TiDB Cloud Lake に直接ロードできます。ファイルは TiDB Cloud Lake がサポートする形式である必要があり、そうでない場合はデータをインポートできないことに注意してください。TiDB Cloud Lake がサポートするファイル形式の詳細については、入出力ファイル形式を参照してください。
     - [ローカルファイルからのロード](https://docs.pingcap.com/ja/tidbcloudlake/load-from-local-file.md): ローカルのデータファイルを TiDB Cloud Lake にロードする前に stage やバケットへアップロードするのは、不要な場合があります。代わりに、TiDB Cloud Lake ネイティブの CLI ツールである LakeSQL を使用して、データを直接インポートできます。これによりワークフローが簡素化され、ストレージ料金を節約できる場合があります。
-    - [リモートファイルからのロード](https://docs.pingcap.com/ja/tidbcloudlake/load-from-remote-file.md): リモートファイルから TiDB Cloud Lake にデータをロードするには、COPY INTO コマンドを使用できます。このコマンドを使用すると、リモートファイルを含むさまざまなソースから TiDB Cloud Lake に簡単にデータをコピーできます。COPY INTO では、ソースファイルの場所、ファイル形式、そのほかの関連パラメータを指定して、インポート処理を要件に合わせて調整できます。ファイルは TiDB Cloud Lake でサポートされている形式である必要があり、そうでない場合はデータをインポートできません。TiDB Cloud Lake でサポートされているファイル形式の詳細については、入出力ファイル形式を参照してください。
+    - [リモートファイルからのロード](https://docs.pingcap.com/ja/tidbcloudlake/load-from-remote-file.md): リモートファイルから TiDB Cloud Lake にデータをロードするには、COPY INTO コマンドを使用できます。このコマンドを使用すると、リモートファイルを含むさまざまなソースから TiDB Cloud Lake に簡単にデータをコピーできます。COPY INTO では、ソースファイルの場所、ファイル形式、そのほかの関連パラメーターを指定して、インポート処理を要件に合わせて調整できます。ファイルは TiDB Cloud Lake でサポートされている形式である必要があり、そうでない場合はデータをインポートできません。TiDB Cloud Lake でサポートされているファイル形式の詳細については、入出力ファイル形式を参照してください。
   - プラットフォームを使用したロード
     - [dbt を使用したロード](https://docs.pingcap.com/ja/tidbcloudlake/load-with-dbt.md): dbt は、より高品質な結果を生み出しながら、より多くの作業をこなせるようにする変換ワークフローです。dbt を使用すると、分析コードをモジュール化して一元管理できるほか、ソフトウェアエンジニアリングのワークフローで一般的なガードレールをデータチームに提供できます。データモデルでコラボレーションし、バージョン管理を行い、クエリを安全に本番へデプロイする前にテストとドキュメント化を実施できます。さらに、監視と可視性も備えています。
   - 半構造化データのロード
@@ -76,21 +76,21 @@
     - [CSV のロード](https://docs.pingcap.com/ja/tidbcloudlake/load-csv.md): CSV (Comma Separated Values) は、スプレッドシートやデータベースのような表形式データを保存するためのシンプルなファイル形式です。CSV ファイルはプレーンテキストファイルであり、データを表形式で保持します。各行は改行で表され、カラムは区切り文字で区切られます。
     - [TSV のロード](https://docs.pingcap.com/ja/tidbcloudlake/load-tsv.md): TSV（Tab Separated Values）は、スプレッドシートやデータベースのような表形式データを保存するためのシンプルなファイル形式です。TSV ファイル形式は CSV と非常によく似ており、レコードは改行で区切られ、各フィールドはタブで区切られます。次の例は、2 つのレコードを含む TSV ファイルを示しています。
     - [NDJSON のロード](https://docs.pingcap.com/ja/tidbcloudlake/load-ndjson.md): NDJSON は JSON を基にした形式であり、JSON の厳密なサブセットです。各行には、それぞれ独立した有効な JSON オブジェクトが含まれている必要があります。
-    - [ORC のロード](https://docs.pingcap.com/ja/tidbcloudlake/load-orc.md): ORC (Optimized Row Columnar) は、データ分析で一般的に使用されるカラムナストレージ形式です。
+    - [ORC のロード](https://docs.pingcap.com/ja/tidbcloudlake/load-orc.md): ORC (Optimized Row Columnar) は、データ分析で一般的に使用されるカラムナーストレージ形式です。
     - [Avro のロード](https://docs.pingcap.com/ja/tidbcloudlake/load-avro.md): Apache Avro™ はレコードデータ向けの代表的なシリアライズ形式であり、ストリーミングデータパイプラインで最初に選ばれる形式です。
   - クエリと変換
-    - [概要](https://docs.pingcap.com/ja/tidbcloudlake/query-stage.md): TiDB Cloud Lake は、データを最初にテーブルへロードせずに、stage 上のファイルを直接クエリできます。任意の stage タイプ（user、internal、external）のファイル、またはオブジェクトストレージや HTTPS URL を直接クエリできます。ロードの前後におけるデータの確認、検証、変換に最適です。
-    - [Parquet ファイルのクエリ](https://docs.pingcap.com/ja/tidbcloudlake/query-parquet-files-in-stage.md): Parquet ファイルが保存されている独自の S3 バケットと認証情報を使用して external stage を作成します。
-    - [CSV ファイルのクエリ](https://docs.pingcap.com/ja/tidbcloudlake/query-csv-files-in-stage.md): CSV ファイルが保存されている独自の S3 バケットと認証情報を使用して external stage を作成します。
-    - [TSV ファイルのクエリ](https://docs.pingcap.com/ja/tidbcloudlake/query-tsv-files-in-stage.md): TSV ファイルが保存されている独自の S3 バケットと認証情報を使用して external stage を作成します。
+    - [概要](https://docs.pingcap.com/ja/tidbcloudlake/query-stage.md): TiDB Cloud Lake は、データを最初にテーブルへロードせずに、stage 上のファイルを直接クエリできます。任意の stage タイプ（ユーザー、内部、外部）のファイル、またはオブジェクトストレージや HTTPS URL を直接クエリできます。ロードの前後におけるデータの確認、検証、変換に最適です。
+    - [Parquet ファイルのクエリ](https://docs.pingcap.com/ja/tidbcloudlake/query-parquet-files-in-stage.md): Parquet ファイルが保存されている独自の S3 バケットと認証情報を使用して外部 stage を作成します。
+    - [CSV ファイルのクエリ](https://docs.pingcap.com/ja/tidbcloudlake/query-csv-files-in-stage.md): CSV ファイルが保存されている独自の S3 バケットと認証情報を使用して外部 stage を作成します。
+    - [TSV ファイルのクエリ](https://docs.pingcap.com/ja/tidbcloudlake/query-tsv-files-in-stage.md): TSV ファイルが保存されている独自の S3 バケットと認証情報を使用して外部 stage を作成します。
     - [NDJSON ファイルのクエリ](https://docs.pingcap.com/ja/tidbcloudlake/query-ndjson-files-in-stage.md): TiDB Cloud Lake では、stage に保存された NDJSON ファイルを、事前にデータをテーブルへロードすることなく直接クエリできます。この方法は、データ探索、ETL 処理、アドホック分析のシナリオで特に有用です。
     - [Avro ファイルのクエリ](https://docs.pingcap.com/ja/tidbcloudlake/query-avro-files-in-stage.md): TiDB Cloud Lake は、stage から直接 Avro ファイルをクエリするための包括的なサポートを提供します。これにより、データを最初にテーブルへロードすることなく、柔軟にデータの探索や変換を行えます。
-    - [stage 内の ORC ファイルのクエリ](https://docs.pingcap.com/ja/tidbcloudlake/query-staged-orc-files-in-stage.md): このチュートリアルでは、ORC 形式の Iris データセットをダウンロードし、Amazon S3 バケットにアップロードし、external stage を作成して、ORC ファイルから直接データをクエリする手順を説明します。
+    - [stage 内の ORC ファイルのクエリ](https://docs.pingcap.com/ja/tidbcloudlake/query-staged-orc-files-in-stage.md): このチュートリアルでは、ORC 形式の Iris データセットをダウンロードし、Amazon S3 バケットにアップロードし、外部 stage を作成して、ORC ファイルから直接データをクエリする手順を説明します。
     - [ロード時のデータ変換](https://docs.pingcap.com/ja/tidbcloudlake/transform-data-on-load.md): TiDB Cloud Lake の `COPY INTO` コマンドでは、ロード処理中にデータ変換を実行できます。これにより、基本的な変換を取り込んで ETL パイプラインを簡素化し、一時テーブルが不要になります。
     - [Schema Evolution](https://docs.pingcap.com/ja/tidbcloudlake/schema-evolution.md): COPY INTO を使用したデータロード時に、テーブルスキーマを自動的に進化させます。
   - 継続的データパイプライン
     - [概要](https://docs.pingcap.com/ja/tidbcloudlake/continuous-data-pipelines.md): TiDB Cloud Lake で 2 つの基本機能を使って、エンドツーエンドの change data capture (CDC) フローを構築します。
-    - [Stream によるデータの追跡と変換](https://docs.pingcap.com/ja/tidbcloudlake/track-and-transform-data-via-streams.md): TiDB Cloud Lake のストリームは常時稼働する変更テーブルであり、コミットされたすべての INSERT、UPDATE、DELETE は、消費されるまでキャプチャされます。このページは簡潔にまとめています。まず概要をすばやく確認し、その後に実際の出力を含む 1 つのラボで、ストリームの動作を確認できます。
+    - [ストリームによるデータの追跡と変換](https://docs.pingcap.com/ja/tidbcloudlake/track-and-transform-data-via-streams.md): TiDB Cloud Lake のストリームは常時稼働する変更テーブルであり、コミットされたすべての INSERT、UPDATE、DELETE は、消費されるまでキャプチャされます。このページは簡潔にまとめています。まず概要をすばやく確認し、その後に実際の出力を含む 1 つのラボで、ストリームの動作を確認できます。
     - [Task によるデータロードの自動化](https://docs.pingcap.com/ja/tidbcloudlake/automate-data-loading-with-tasks.md): Tasks は SQL をラップし、TiDB Cloud Lake がスケジュールに従って、または条件が満たされたときに実行できるようにします。CREATE TASK で定義する際は、以下の設定項目を考慮してください。
 - データのアンロード
   - [概要](https://docs.pingcap.com/ja/tidbcloudlake/unload-data.md): `COPY INTO` コマンドを使用して、TiDB Cloud Lake からさまざまなファイル形式およびストレージ保存先にデータをアンロードする方法を学びます。
@@ -105,14 +105,15 @@
   - [JSON と検索](https://docs.pingcap.com/ja/tidbcloudlake/json-search.md): シナリオ: CityDrive は、抽出された各フレームにメタデータ JSON ペイロードを付加します。この JSON データはバックグラウンドツールによって動画のキーフレームから抽出され、シーン認識や物体検出のような豊富な非構造化情報を含みます。これを外部システムに複製することなく、Elasticsearch スタイルの構文で TiDB Cloud Lake 内の JSON をフィルタリングする必要があります。
   - [ベクトル検索](https://docs.pingcap.com/ja/tidbcloudlake/vector-search-guide.md): シナリオ: CityDrive は各フレームの埋め込みを TiDB Cloud Lake に直接保持しています。これらのベクトル埋め込みは、動画キーフレームに対して AI モデルが推論を実行し、視覚的な意味特徴を捉えた結果です。意味的類似検索（「これに似たフレームを探す」）は、従来の SQL 分析と並行して実行でき、別個のベクトルサービスは不要です。
   - [地理空間分析](https://docs.pingcap.com/ja/tidbcloudlake/geo-analytics.md): CityDrive は、フラグ付きフレームごとに高精度な GPS 位置情報と信号までの距離を記録します。この地理空間データはダッシュカムの GPS モジュールに由来し、動画キーフレームのタイムスタンプと正確に対応付けられています。運用チームは「これはどこで起きたのか？」という問いに、SQL だけで答えられます。
-  - [Lakehouse ETL](https://docs.pingcap.com/ja/tidbcloudlake/lakehouse-etl.md): シナリオ: CityDrive のデータエンジニアリングチームは、各バッチのダッシュカムデータを Parquet（動画、フレームイベント、メタデータ JSON、埋め込み、GPS トレース、信号機までの距離）としてエクスポートしています。これらの Parquet ファイルは、生の動画ストリームから抽出されたすべてのマルチモーダル信号を集約し、Warehouse の基盤を形成します。チームは、単一の COPY パイプラインを通じて TiDB Cloud Lake の共有テーブルをリフレッシュしたいと考えています。
+  - [Lakehouse ETL](https://docs.pingcap.com/ja/tidbcloudlake/lakehouse-etl.md): シナリオ: CityDrive のデータエンジニアリングチームは、各バッチのダッシュカムデータを Parquet（動画、フレームイベント、メタデータ JSON、埋め込み、GPS トレース、信号機までの距離）としてエクスポートしています。これらの Parquet ファイルは、生の動画ストリームから抽出されたすべてのマルチモーダル信号を集約し、データウェアハウスの基盤を形成します。チームは、単一の COPY パイプラインを通じて TiDB Cloud Lake の共有テーブルをリフレッシュしたいと考えています。
 - パフォーマンスチューニング
   - [概要](https://docs.pingcap.com/ja/tidbcloudlake/performance-optimization.md): TiDB Cloud Lake は、データクラスタリング、結果キャッシュ、用途別インデックスなどのさまざまなインデックス技術を通じて、主にクエリパフォーマンスを高速化し、クエリ応答時間を大幅に改善します。
   - [クラスターキー](https://docs.pingcap.com/ja/tidbcloudlake/cluster-key-performance.md): クラスターキーはデータを自動的に整理し、大規模テーブルのクエリ性能を大幅に向上させます。TiDB Cloud Lake はバックグラウンドですべてのクラスタリング操作をシームレスかつ継続的に管理するため、クラスターキーを定義するだけで、残りは TiDB Cloud Lake が処理します。
   - [仮想カラム](https://docs.pingcap.com/ja/tidbcloudlake/virtual-column.md): 仮想カラムは、VARIANT カラムに格納された半構造化データに対するクエリを自動的に高速化します。この機能は、JSON データアクセスに対して設定不要のパフォーマンス最適化を提供します。
   - [集計インデックス](https://docs.pingcap.com/ja/tidbcloudlake/aggregating-index.md): 集計インデックスは、集計結果を事前計算して保存することで分析クエリを大幅に高速化し、一般的な分析処理のためにテーブル全体をスキャンする必要をなくします。
-  - [Full-Text Index](https://docs.pingcap.com/ja/tidbcloudlake/full-text-index.md): Full-text indexes（転置インデックス）は、用語をドキュメントに対応付けることで、大規模なドキュメントコレクション全体に対する超高速なテキスト検索を自動的に実現し、低速なテーブルスキャンを不要にします。
+  - [フルテキストインデックス](https://docs.pingcap.com/ja/tidbcloudlake/full-text-index.md): フルテキストインデックス（転置インデックス）は、用語をドキュメントに対応付けることで、大規模なドキュメントコレクション全体に対する超高速なテキスト検索を自動的に実現し、低速なテーブルスキャンを不要にします。
   - [Ngram インデックス](https://docs.pingcap.com/ja/tidbcloudlake/ngram-index.md): Ngram インデックスは、ワイルドカード (`%`) を含む `LIKE` 演算子を使ったパターンマッチングクエリを高速化し、フルテーブルスキャンなしで高速な部分文字列検索を可能にします。
+  - [Fuse テーブルのパーティショニング](https://docs.pingcap.com/ja/tidbcloudlake/partition-by.md): TiDB Cloud Lake で Fuse テーブルをパーティショニングし、クエリのプルーニングを高速化して予測可能なデータレイアウトを実現する方法を学びます。
   - [クエリ結果キャッシュ](https://docs.pingcap.com/ja/tidbcloudlake/query-result-cache.md): TiDB Cloud Lake は、有効化されている場合、実行された各クエリの結果をキャッシュして永続化します。これにより、回答を得るまでの時間を大幅に短縮できます。
 - セキュリティと信頼性
   - [概要](https://docs.pingcap.com/ja/tidbcloudlake/security-reliability.md): TiDB Cloud Lake は、データのライフサイクル全体を通じて保護するエンタープライズグレードのセキュリティ機能と信頼性機能を提供します。データにアクセスできるユーザーの制御から、ネットワーク脅威への対策、運用上のエラーからのリカバリまで、TiDB Cloud Lake の多層的なセキュリティアプローチにより、データ整合性、コンプライアンス、ビジネス継続性の管理を支援します。
@@ -120,7 +121,7 @@
     - [概要](https://docs.pingcap.com/ja/tidbcloudlake/access-control.md): データベース、テーブル、ビューなどのデータオブジェクトに対する権限を管理するために、Role-Based Access Control (RBAC) と Discretionary Access Control (DAC) の両方を使用する TiDB Cloud Lake のアクセス制御について説明します。
     - [権限](https://docs.pingcap.com/ja/tidbcloudlake/privileges.md): 権限とは、ある操作を実行するための許可です。ユーザーが TiDB Cloud Lake 内で特定の操作を実行するには、対応する権限が必要です。たとえば、テーブルをクエリするには、そのテーブルに対する SELECT 権限が必要です。同様に、stage 内のデータセットを読み取るには、READ 権限が必要です。
     - [ロール](https://docs.pingcap.com/ja/tidbcloudlake/roles.md): TiDB Cloud Lake のロールは、権限管理を簡素化するうえで重要な役割を果たします。複数のユーザーに同じ権限セットが必要な場合、権限を個別に付与するのは煩雑になることがあります。ロールを使用すると、権限セットをロールに割り当て、そのロールを複数のユーザーに簡単に割り当てることができます。
-    - [Ownership](https://docs.pingcap.com/ja/tidbcloudlake/ownership.md): Ownership は、TiDB Cloud Lake 内の特定のデータオブジェクト（現在はデータベース、テーブル、UDF、stage を含む）に対して、あるロールが持つ排他的な権利と責任を示す特別な権限です。
+    - [所有権](https://docs.pingcap.com/ja/tidbcloudlake/ownership.md): 所有権は、TiDB Cloud Lake 内の特定のデータオブジェクト（現在はデータベース、テーブル、UDF、stage を含む）に対して、あるロールが持つ排他的な権利と責任を示す特別な権限です。
   - データ保護ポリシー
     - [概要](https://docs.pingcap.com/ja/tidbcloudlake/data-protection-policies.md): 保存された値を変更せずに機密情報を保護する、マスキングポリシーと行アクセスポリシーについて学びます。
     - [マスキングポリシー](https://docs.pingcap.com/ja/tidbcloudlake/masking-policy.md): マスキングポリシーは、クエリ実行時にカラム値を動的に変換することで機密データを保護します。これにより、機密情報へのロールベースのアクセス制御が可能になり、権限のあるユーザーには実データが表示され、それ以外のユーザーにはマスクされた値が表示されます。
@@ -157,12 +158,12 @@
       - [概要](https://docs.pingcap.com/ja/tidbcloudlake/data-types.md): TiDB Cloud Lake は強い型付けを持つカラムにデータを格納します。このページでは、サポートされるデータ型、自動変換および明示的変換の仕組み、NULL 値やデフォルト値の扱いについて要約します。
       - [配列](https://docs.pingcap.com/ja/tidbcloudlake/array.md): 定義されたデータ型の配列。
       - [Binary](https://docs.pingcap.com/ja/tidbcloudlake/binary.md): 生のバイト列を格納する可変長シーケンス。
-      - [Bitmap](https://docs.pingcap.com/ja/tidbcloudlake/bitmap.md): BITMAP は符号なし 64 ビット整数のメンバーシップ情報を格納し、高速な集合演算（count、union、intersection など）をサポートします。SELECT 文ではバイナリ blob として表示されるため、値を解釈するには Bitmap Functions を使用してください。
+      - [Bitmap](https://docs.pingcap.com/ja/tidbcloudlake/bitmap.md): BITMAP は符号なし 64 ビット整数のメンバーシップ情報を格納し、高速な集合演算（count、union、intersection など）をサポートします。SELECT 文ではバイナリ blob として表示されるため、値を解釈するには Bitmap 関数を使用してください。
       - [Boolean](https://docs.pingcap.com/ja/tidbcloudlake/boolean.md): 基本的な論理データ型。
       - [日付と時刻](https://docs.pingcap.com/ja/tidbcloudlake/date-time.md): TiDB Cloud Lake の日付および時刻データ型は、さまざまな SQL 標準との標準化と互換性をサポートしており、他のデータベースシステムから移行するユーザーにとって扱いやすくなっています。
       - [Decimal](https://docs.pingcap.com/ja/tidbcloudlake/decimal.md): Decimal 型は、高精度の数値を保存および操作するための型です。
       - [Geospatial](https://docs.pingcap.com/ja/tidbcloudlake/geospatial.md): TiDB Cloud Lake は 2 つのデータ型を通じて空間データを格納します。
-      - [Interval](https://docs.pingcap.com/ja/tidbcloudlake/interval.md): INTERVAL は、自然言語テキスト (`'1 year 2 months'`、`'3 days ago'`) またはマイクロ秒数を表す整数として記述できる期間を表します。TiDB Cloud Lake は、千年単位からマイクロ秒単位までの単位をサポートし、interval、日付、timestamp に対する算術演算を可能にします。
+      - [Interval](https://docs.pingcap.com/ja/tidbcloudlake/interval.md): INTERVAL は、自然言語テキスト (`'1 year 2 months'`、`'3 days ago'`) またはマイクロ秒数を表す整数として記述できる期間を表します。TiDB Cloud Lake は、千年単位からマイクロ秒単位までの単位をサポートし、interval、日付、タイムスタンプに対する算術演算を可能にします。
       - [Map](https://docs.pingcap.com/ja/tidbcloudlake/map.md): MAP(K, V) は、キーと値のペアを内部的に ARRAY(TUPLE(key, value)) として格納します。キー型 K は事前に定義する必要があり、Boolean、numeric、decimal、string、date、timestamp を指定できます。キーは NULL 不可かつ一意である必要があり、値にはネストした構造を含む任意の型を使用できます。マップ式を構築するには、マップリテラル ({key value}) または MAP(keys, values) 関数を使用します。
       - [Numeric](https://docs.pingcap.com/ja/tidbcloudlake/numeric.md): 基本的な数値データ型。
       - [String](https://docs.pingcap.com/ja/tidbcloudlake/string.md): 基本的な String データ型。
@@ -170,11 +171,11 @@
       - [Variant](https://docs.pingcap.com/ja/tidbcloudlake/variant.md): VARIANT は、NULL、BOOLEAN、NUMBER、STRING、ARRAY、OBJECT を含む任意の型の値を格納できます。また、内部の値は任意のレベルでネストした構造にできるため、さまざまなデータを柔軟に格納できます。VARIANT は JSON とも呼ばれます。詳細は JSON の Web サイトを参照してください。
       - [Vector](https://docs.pingcap.com/ja/tidbcloudlake/vector.md): VECTOR データ型は、32 ビット浮動小数点数の多次元配列を格納するためのもので、機械学習、AI アプリケーション、類似検索操作向けに設計されています。各ベクトルは、作成時に指定された固定次元（長さ）を持ちます。
     - Information Schema
-      - [Information_Schema テーブル](https://docs.pingcap.com/ja/tidbcloudlake/information-schema-tables-overview.md): このページでは、TiDB Cloud Lake の Information_Schema Tables について説明します。
+      - [Information_Schema テーブル](https://docs.pingcap.com/ja/tidbcloudlake/information-schema-tables-overview.md): このページでは、TiDB Cloud Lake の Information_Schema テーブルについて説明します。
       - [information_schema.columns](https://docs.pingcap.com/ja/tidbcloudlake/information-schema-columns-sql.md): テーブルのカラムに関する情報を含みます。
       - [information_schema.keywords](https://docs.pingcap.com/ja/tidbcloudlake/information-schema-keywords-sql.md): information_schema.keywords システムテーブルは、TiDB Cloud Lake のすべてのキーワードを提供するビューです。
       - [information_schema.schemata](https://docs.pingcap.com/ja/tidbcloudlake/information-schema-schemata-sql.md): システム内のすべてのデータベースに関するメタデータを提供します。
-      - [information_schema.tables](https://docs.pingcap.com/ja/tidbcloudlake/information-schema-tables-sql.md): information_schema.tables システムテーブルは、すべてのデータベースにまたがるすべてのテーブルに関するメタデータを提供するビューであり、スキーマ、タイプ、エンジン、作成の詳細などを含みます。また、data length、index length、row count などのストレージメトリクスも含まれており、テーブル構造と使用状況を把握するのに役立ちます。
+      - [information_schema.tables](https://docs.pingcap.com/ja/tidbcloudlake/information-schema-tables-sql.md): information_schema.tables システムテーブルは、すべてのデータベースにまたがるすべてのテーブルに関するメタデータを提供するビューであり、スキーマ、タイプ、エンジン、作成の詳細などを含みます。また、データ長、インデックス長、行数などのストレージメトリクスも含まれており、テーブル構造と使用状況を把握するのに役立ちます。
       - [information_schema.views](https://docs.pingcap.com/ja/tidbcloudlake/information-schema-views-sql.md): すべてのビューのメタデータ情報を提供します。
     - テーブルエンジン
       - [概要](https://docs.pingcap.com/ja/tidbcloudlake/table-engines.md): TiDB Cloud Lake は、データを移動することなくパフォーマンスと相互運用性の要件のバランスを取れるように、複数のテーブルエンジンを提供します。各エンジンは、TiDB Cloud Lake のネイティブな Fuse ストレージから外部データレイク形式まで、特定のシナリオ向けに最適化されています。
@@ -186,13 +187,13 @@
       - [概要](https://docs.pingcap.com/ja/tidbcloudlake/system-tables.md): TiDB Cloud Lake は、TiDB Cloud Lake のデプロイ、データベース、テーブル、クエリ、およびシステムパフォーマンスに関するメタデータを含む一連のシステムテーブルを提供します。これらのテーブルは読み取り専用であり、システムによって自動的に更新されます。
       - [system.build_options](https://docs.pingcap.com/ja/tidbcloudlake/system-build-options.md): このシステムテーブルは、現在の TiDB Cloud Lake リリースのビルドオプションを説明します。
       - [system.caches](https://docs.pingcap.com/ja/tidbcloudlake/system-caches.md): TiDB Cloud Lake で管理されるさまざまなキャッシュの概要。
-      - [system.clusters](https://docs.pingcap.com/ja/tidbcloudlake/system-clusters.md): クラスター ノードに関する情報を含みます。
+      - [system.clusters](https://docs.pingcap.com/ja/tidbcloudlake/system-clusters.md): クラスターノードに関する情報を含みます。
       - [system.columns](https://docs.pingcap.com/ja/tidbcloudlake/system-columns.md): テーブルのカラムに関する情報を含みます。
       - [system.contributors](https://docs.pingcap.com/ja/tidbcloudlake/system-contributors.md): コントリビューターに関する情報を含みます。
       - [system.copy_history](https://docs.pingcap.com/ja/tidbcloudlake/system-copy-history.md): コピー履歴に関する情報を含みます。
       - [system.credits](https://docs.pingcap.com/ja/tidbcloudlake/system-credits.md): クレジットに関する情報を含みます。
       - [system.databases](https://docs.pingcap.com/ja/tidbcloudlake/system-databases.md): システム内のすべてのデータベースに関するメタデータ（catalog、名前、一意の ID、所有者、削除タイムスタンプなど）を提供します。
-      - [system.databases_with_history](https://docs.pingcap.com/ja/tidbcloudlake/system-databases-with-history.md): アクティブなデータベースと削除済みのデータベースを含む、すべてのデータベースを記録します。各データベースの catalog、名前、一意の ID、owner（指定されている場合）、および削除タイムスタンプ（まだアクティブな場合は NULL）を表示します。
+      - [system.databases_with_history](https://docs.pingcap.com/ja/tidbcloudlake/system-databases-with-history.md): アクティブなデータベースと削除済みのデータベースを含む、すべてのデータベースを記録します。各データベースの catalog、名前、一意の ID、所有者（指定されている場合）、および削除タイムスタンプ（まだアクティブな場合は NULL）を表示します。
       - [system.functions](https://docs.pingcap.com/ja/tidbcloudlake/system-functions.md): サポートされている組み込みのスカラー関数および集計関数に関する情報を含みます。
       - [system.indexes](https://docs.pingcap.com/ja/tidbcloudlake/system-indexes.md): 作成されたインデックスに関する情報を含みます。
       - [system.locks](https://docs.pingcap.com/ja/tidbcloudlake/system-locks.md): システム内のロックに関する情報を含みます。
@@ -219,7 +220,7 @@
       - [system_history.query_history](https://docs.pingcap.com/ja/tidbcloudlake/system-history-query-history.md): query_id を使用して特定のクエリの履歴を照会します。
     - [SQL 識別子](https://docs.pingcap.com/ja/tidbcloudlake/sql-identifiers.md): SQL 識別子は、テーブル、ビュー、データベースなど、TiDB Cloud Lake 内のさまざまな要素に使用される名前です。
     - [入出力ファイル形式](https://docs.pingcap.com/ja/tidbcloudlake/input-output-file-formats.md): TiDB Cloud Lake は、データのロードやアンロードのソースおよびターゲットとして、さまざまなファイル形式を受け入れます。このページでは、サポートされているファイル形式と利用可能なオプションについて説明します。
-    - [Connection Parameters](https://docs.pingcap.com/ja/tidbcloudlake/connection-parameters.md): 接続パラメータは、`CREATE CONNECTION` を使用して再利用可能な接続を作成する際に指定するキーと値のペアです。接続を作成した後は、`CONNECTION = (CONNECTION_NAME = '<connection-name>')` を使用して、stage、`COPY` コマンド、およびその他の SQL 機能からその接続を参照できます。完全な構文と使用方法については、`CREATE CONNECTION` を参照してください。
+    - [接続パラメーター](https://docs.pingcap.com/ja/tidbcloudlake/connection-parameters.md): 接続パラメーターは、CREATE CONNECTION を使用して再利用可能な接続を作成する際に指定するキーと値のペアです。接続を作成した後は、CONNECTION = (CONNECTION_NAME = '<connection-name>') を使用して、stage、COPY コマンド、およびその他の SQL 機能からその接続を参照できます。完全な構文と使用方法については、CREATE CONNECTION を参照してください。
     - [SQL 方言と準拠](https://docs.pingcap.com/ja/tidbcloudlake/sql-dialects-conformance.md): このページでは、TiDB Cloud Lake がサポートする SQL 方言の詳細と、SQL 標準への準拠状況、特に SQL:2011 の機能と TiDB Cloud Lake におけるそのサポート状況について説明します。
   - SQL 文
     - [概要](https://docs.pingcap.com/ja/tidbcloudlake/sql-statements-reference.md): このページは SQL 文の概要に移動しました。
@@ -246,17 +247,17 @@
         - [RENAME TABLE](https://docs.pingcap.com/ja/tidbcloudlake/rename-table.md): テーブル名を変更します。
         - [TRUNCATE TABLE](https://docs.pingcap.com/ja/tidbcloudlake/truncate-table.md): テーブルのスキーマを保持したまま、テーブルからすべてのデータを削除します。テーブル内のすべての行を削除し、同じカラムと制約を持つ空のテーブルにします。なお、テーブルに割り当てられたディスク領域は解放されません。
         - [DESCRIBE TABLE](https://docs.pingcap.com/ja/tidbcloudlake/describe-table.md): 指定したテーブルのカラムに関する情報を表示します。SHOW FIELDS と同等です。
-        - [OPTIMIZE TABLE](https://docs.pingcap.com/ja/tidbcloudlake/optimize-table.md): TiDB Cloud Lake でテーブルを最適化するには、履歴データを圧縮または削除して、ストレージ容量を節約し、クエリ性能を向上させます。
+        - [OPTIMIZE TABLE](https://docs.pingcap.com/ja/tidbcloudlake/optimize-table.md): TiDB Cloud Lake でのテーブルの最適化では、履歴データのコンパクションまたは削除を行い、ストレージ容量を節約してクエリ性能を向上させます。
         - [FLASHBACK TABLE](https://docs.pingcap.com/ja/tidbcloudlake/flashback-table.md): スナップショット ID またはタイムスタンプを使用してテーブルを以前のバージョンにフラッシュバックします。メタデータ操作のみを伴うため、高速に実行できます。
         - [ALTER TABLE](https://docs.pingcap.com/ja/tidbcloudlake/alter-table.md): `ALTER TABLE` を使用して、既存のテーブルの構造やプロパティを変更します。対象には、カラム、コメント、ストレージオプション、外部接続、さらには別のテーブルとのメタデータの入れ替えも含まれます。以下の各サブセクションでは、サポートされている各機能について説明します。
-        - [VACUUM DROP TABLE](https://docs.pingcap.com/ja/tidbcloudlake/vacuum-drop-table.md): VACUUM DROP TABLE コマンドは、削除されたテーブルのデータファイルを完全に削除することでストレージ容量を節約し、ストレージ領域を解放し、この処理を効率的に管理できるようにします。特定のデータベースを対象にする、プレビューする、vacuum 対象のデータファイル数を制限するといったオプションパラメータを提供します。データベース内の削除済みテーブルを一覧表示するには、SHOW DROP TABLES を使用します。
+        - [VACUUM DROP TABLE](https://docs.pingcap.com/ja/tidbcloudlake/vacuum-drop-table.md): VACUUM DROP TABLE コマンドは、削除されたテーブルのデータファイルを完全に削除することでストレージ容量を節約し、ストレージ領域を解放し、この処理を効率的に管理できるようにします。特定のデータベースを対象にする、プレビューする、vacuum 対象のデータファイル数を制限するといったオプションパラメーターを提供します。データベース内の削除済みテーブルを一覧表示するには、SHOW DROP TABLES を使用します。
         - [VACUUM TABLE](https://docs.pingcap.com/ja/tidbcloudlake/vacuum-table.md): VACUUM TABLE コマンドは、テーブルから履歴データファイルを完全に削除してストレージ領域を解放することで、システムパフォーマンスの最適化に役立ちます。これには以下が含まれます。
         - [ATTACH TABLE](https://docs.pingcap.com/ja/tidbcloudlake/attach-table.md): ATTACH TABLE は、既存のテーブルデータをコピーせずに読み取り専用リンクを作成します。
         - [SHOW CREATE TABLE](https://docs.pingcap.com/ja/tidbcloudlake/show-create-table.md): 指定したテーブルの CREATE TABLE 文を表示します。結果に Fuse Engine のオプションを含めるには、hide_options_in_show_create_table を 0 に設定します。
         - [SHOW DROP TABLES](https://docs.pingcap.com/ja/tidbcloudlake/show-drop-tables.md): 現在または指定したデータベース内の削除済みテーブルを一覧表示します。
         - [SHOW FIELDS](https://docs.pingcap.com/ja/tidbcloudlake/show-fields.md): 指定したテーブルのカラムに関する情報を表示します。DESCRIBE TABLE と同等です。
         - [SHOW COLUMNS](https://docs.pingcap.com/ja/tidbcloudlake/show-columns.md): 指定したテーブルのカラムに関する情報を表示します。
-        - [SHOW STATISTICS](https://docs.pingcap.com/ja/tidbcloudlake/show-statistics.md): テーブルとそのカラムに関する統計情報を表示します。統計情報は、データ分布、行数、一意な値に関する情報を提供することで、クエリオプティマイザがクエリ実行計画についてより適切な判断を行うのに役立ちます。
+        - [SHOW STATISTICS](https://docs.pingcap.com/ja/tidbcloudlake/show-statistics.md): テーブルとそのカラムに関する統計情報を表示します。統計情報は、データ分布、行数、一意な値に関する情報を提供することで、クエリオプティマイザーがクエリ実行計画についてより適切な判断を行うのに役立ちます。
         - [SHOW TABLE STATUS](https://docs.pingcap.com/ja/tidbcloudlake/show-table-status.md): データベース内のテーブルのステータスを表示します。ステータス情報には、テーブルに関するさまざまな物理サイズやタイムスタンプが含まれます。詳細は「例」を参照してください。
         - [SHOW TABLES](https://docs.pingcap.com/ja/tidbcloudlake/show-tables.md): 現在または指定したデータベース内のテーブルを一覧表示します。
       - ビュー
@@ -290,18 +291,18 @@
         - [DESC STAGE](https://docs.pingcap.com/ja/tidbcloudlake/desc-stage.md): stage のプロパティを表示します。
         - [LIST STAGE FILES](https://docs.pingcap.com/ja/tidbcloudlake/list-stage-files.md): stage 内のファイルを一覧表示します。
         - [REMOVE STAGE FILES](https://docs.pingcap.com/ja/tidbcloudlake/remove-stage-files.md): stage からファイルを削除します。
-        - [SHOW STAGES](https://docs.pingcap.com/ja/tidbcloudlake/show-stages.md): 作成された stage の一覧を返します。出力される一覧には user stage は含まれません。
-        - [PRESIGN](https://docs.pingcap.com/ja/tidbcloudlake/presign.md): 指定した stage 名とファイルパスに基づいて、stage 上のファイル用の事前署名付き URL を生成します。事前署名付き URL を使用すると、Web ブラウザまたは API リクエストを通じてファイルにアクセスできます。
+        - [SHOW STAGES](https://docs.pingcap.com/ja/tidbcloudlake/show-stages.md): 作成された stage の一覧を返します。出力される一覧にはユーザー stage は含まれません。
+        - [PRESIGN](https://docs.pingcap.com/ja/tidbcloudlake/presign.md): 指定した stage 名とファイルパスに基づいて、stage 上のファイル用の事前署名付き URL を生成します。事前署名付き URL を使用すると、Web ブラウザーまたは API リクエストを通じてファイルにアクセスできます。
       - シーケンス
         - [概要](https://docs.pingcap.com/ja/tidbcloudlake/sequence.md): このページでは、TiDB Cloud Lake におけるシーケンス操作の包括的な概要を、参照しやすいよう機能別に整理して説明します。
         - [CREATE SEQUENCE](https://docs.pingcap.com/ja/tidbcloudlake/create-sequence.md): TiDB Cloud Lake に新しいシーケンスを作成します。
         - [DESC SEQUENCE](https://docs.pingcap.com/ja/tidbcloudlake/desc-sequence.md): シーケンスのプロパティを表示します。
         - [DROP SEQUENCE](https://docs.pingcap.com/ja/tidbcloudlake/drop-sequence.md): TiDB Cloud Lake から既存のシーケンスを削除します。
         - [SHOW SEQUENCES](https://docs.pingcap.com/ja/tidbcloudlake/show-sequences.md): 作成されたシーケンスの一覧を返します。
-      - Stream
-        - [概要](https://docs.pingcap.com/ja/tidbcloudlake/stream.md): このページでは、TiDB Cloud Lake における stream 操作の全体像を、参照しやすいよう機能別に整理して説明します。
+      - ストリーム
+        - [概要](https://docs.pingcap.com/ja/tidbcloudlake/stream.md): このページでは、TiDB Cloud Lake におけるストリーム操作の全体像を、参照しやすいよう機能別に整理して説明します。
         - [CREATE STREAM](https://docs.pingcap.com/ja/tidbcloudlake/create-stream.md): ストリームを作成します。
-        - [DESC STREAM](https://docs.pingcap.com/ja/tidbcloudlake/desc-stream.md): 特定のストリームの詳細を説明します。
+        - [DESC STREAM](https://docs.pingcap.com/ja/tidbcloudlake/desc-stream.md): 特定のストリームの詳細を表示します。
         - [DROP STREAM](https://docs.pingcap.com/ja/tidbcloudlake/drop-stream.md): 既存のストリームを削除します。
         - [SHOW STREAMS](https://docs.pingcap.com/ja/tidbcloudlake/show-streams.md): 特定のデータベースに関連付けられたストリームを一覧表示します。
       - タスク
@@ -314,31 +315,31 @@
         - [TASK ERROR NOTIFICATION PAYLOAD](https://docs.pingcap.com/ja/tidbcloudlake/task-error-notification-payload.md): タスクエラー通知のペイロード本文。
       - 通知
         - [概要](https://docs.pingcap.com/ja/tidbcloudlake/notification.md): このページでは、TiDB Cloud Lake における Notification 操作の包括的な概要を、参照しやすいよう機能別に整理して説明します。
-        - [CREATE NOTIFICATION INTEGRATION](https://docs.pingcap.com/ja/tidbcloudlake/create-notification-integration.md): 外部メッセージングサービスに通知を送信するために使用できる、名前付きの通知インテグレーションを作成します。
+        - [CREATE NOTIFICATION INTEGRATION](https://docs.pingcap.com/ja/tidbcloudlake/create-notification-integration.md): 外部メッセージングサービスに通知を送信するために使用できる、名前付きの通知統合を作成します。
         - [ALTER NOTIFICATION INTEGRATION](https://docs.pingcap.com/ja/tidbcloudlake/alter-notification-integration.md): 外部メッセージングサービスに通知を送信するために使用できる、名前付き通知統合の設定を変更します。
         - [DROP NOTIFICATION INTEGRATION](https://docs.pingcap.com/ja/tidbcloudlake/drop-notification-integration.md): DROP NOTIFICATION INTEGRATION 文は、既存の通知を削除するために使用されます。
-        - [DESCRIBE NOTIFICATION INTEGRATION](https://docs.pingcap.com/ja/tidbcloudlake/describe-notification-integration.md): 通知インテグレーションのプロパティを表示します。
+        - [DESCRIBE NOTIFICATION INTEGRATION](https://docs.pingcap.com/ja/tidbcloudlake/describe-notification-integration.md): 通知統合のプロパティを表示します。
       - タグ
         - [概要](https://docs.pingcap.com/ja/tidbcloudlake/tag-overview.md): TiDB Cloud Lake におけるタグ管理と割り当ての概要。
         - [CREATE TAG](https://docs.pingcap.com/ja/tidbcloudlake/create-tag.md): オプションの許可値とコメントを指定して新しいタグを作成します。
         - [DROP TAG](https://docs.pingcap.com/ja/tidbcloudlake/drop-tag.md): タグを削除します。タグがいずれかのオブジェクトからまだ参照されている場合、そのタグは削除できません。
         - [SHOW TAGS](https://docs.pingcap.com/ja/tidbcloudlake/show-tags.md): 現在のテナント内のタグ定義を一覧表示します。
         - [SET TAG](https://docs.pingcap.com/ja/tidbcloudlake/set-tag.md): データベースオブジェクトにタグを割り当てる、または削除します。
-      - 接続
-        - [概要](https://docs.pingcap.com/ja/tidbcloudlake/connection.md): TiDB Cloud Lake における connection とは、外部ストレージサービスとやり取りするために必要な詳細をまとめた、指定済みの設定を指します。これは、アクセス認証情報、エンドポイント URL、ストレージタイプなどのパラメータを一元化して再利用できるセットとして機能し、TiDB Cloud Lake とさまざまなストレージサービスとの統合を容易にします。
+      - Connection
+        - [概要](https://docs.pingcap.com/ja/tidbcloudlake/connection.md): TiDB Cloud Lake における Connection とは、外部ストレージサービスとやり取りするために必要な詳細をまとめた、指定済みの設定を指します。これは、アクセス認証情報、エンドポイント URL、ストレージタイプなどのパラメーターを一元化して再利用できるセットとして機能し、TiDB Cloud Lake とさまざまなストレージサービスとの統合を容易にします。
         - [CREATE CONNECTION](https://docs.pingcap.com/ja/tidbcloudlake/create-connection.md): 外部ストレージへの接続を作成します。
         - [DESC CONNECTION](https://docs.pingcap.com/ja/tidbcloudlake/desc-connection.md): 特定の接続の詳細を表示し、そのタイプと設定に関する情報を提供します。
         - [DROP CONNECTION](https://docs.pingcap.com/ja/tidbcloudlake/drop-connection.md): 既存の接続を削除します。
         - [SHOW CONNECTIONS](https://docs.pingcap.com/ja/tidbcloudlake/show-connections.md): 利用可能なすべての接続の一覧を表示します。
-      - カタログ
+      - Catalog
         - [概要](https://docs.pingcap.com/ja/tidbcloudlake/catalog.md): TiDB Cloud Lake における Catalog 操作の概要。
         - [SHOW CATALOGS](https://docs.pingcap.com/ja/tidbcloudlake/show-catalogs.md): カタログを一覧表示します。
         - [SHOW CREATE CATALOG](https://docs.pingcap.com/ja/tidbcloudlake/show-create-catalog.md): カタログ定義情報を表示します。
       - ファイル形式
-        - [概要](https://docs.pingcap.com/ja/tidbcloudlake/file-format.md): このページでは、TiDB Cloud Lake における File Format 操作の包括的な概要を、参照しやすいよう機能別に整理して説明します。
+        - [概要](https://docs.pingcap.com/ja/tidbcloudlake/file-format.md): このページでは、TiDB Cloud Lake におけるファイル形式の操作の包括的な概要を、参照しやすいよう機能別に整理して説明します。
         - [CREATE FILE FORMAT](https://docs.pingcap.com/ja/tidbcloudlake/create-file-format.md): 名前付きファイルフォーマットを作成します。
         - [DROP FILE FORMAT](https://docs.pingcap.com/ja/tidbcloudlake/drop-file-format.md): ファイル形式を削除します。
-        - [SHOW FILE FORMATS](https://docs.pingcap.com/ja/tidbcloudlake/show-file-formats.md): 作成済みの file format の一覧を返します。
+        - [SHOW FILE FORMATS](https://docs.pingcap.com/ja/tidbcloudlake/show-file-formats.md): 作成済みのファイル形式の一覧を返します。
       - クラスターキー
         - [ALTER CLUSTER KEY](https://docs.pingcap.com/ja/tidbcloudlake/alter-cluster-key.md): テーブルのクラスターキーを変更します。
         - [DROP CLUSTER KEY](https://docs.pingcap.com/ja/tidbcloudlake/drop-cluster-key.md): テーブルのクラスターキーを削除します。
@@ -351,14 +352,14 @@
         - [集計インデックス](https://docs.pingcap.com/ja/tidbcloudlake/aggregating-index-sql.md): このページでは、TiDB Cloud Lake における集計インデックスの操作について、参照しやすいよう機能別に整理して包括的に説明します。
         - [REFRESH AGGREGATING INDEX](https://docs.pingcap.com/ja/tidbcloudlake/refresh-aggregating-index.md): TiDB Cloud Lake は、新しいデータが取り込まれると、`SYNC` モードの集計インデックスを自動的に管理します。すでにデータが含まれているテーブルにインデックスを導入する場合は、以前の行をバックフィルするために REFRESH AGGREGATING INDEX を実行します。
       - 転置インデックス
-        - [CREATE INVERTED INDEX](https://docs.pingcap.com/ja/tidbcloudlake/create-inverted-index.md): TiDB Cloud Lake で新しい inverted index を作成します。
+        - [CREATE INVERTED INDEX](https://docs.pingcap.com/ja/tidbcloudlake/create-inverted-index.md): TiDB Cloud Lake で新しい転置インデックスを作成します。
         - [DROP INVERTED INDEX](https://docs.pingcap.com/ja/tidbcloudlake/drop-inverted-index.md): TiDB Cloud Lake の転置インデックスを削除します。
         - [転置インデックス](https://docs.pingcap.com/ja/tidbcloudlake/inverted-index.md): このページでは、TiDB Cloud Lake における転置インデックス操作の包括的な概要を、参照しやすいよう機能別に整理して説明します。
-        - [REFRESH INVERTED INDEX](https://docs.pingcap.com/ja/tidbcloudlake/refresh-inverted-index.md): TiDB Cloud Lake は、新しいデータが書き込まれるたびに `SYNC` モードで inverted index を自動的に更新します。`REFRESH INVERTED INDEX` は主に、インデックスが宣言される前から存在していた行をバックフィルするために使用します。
+        - [REFRESH INVERTED INDEX](https://docs.pingcap.com/ja/tidbcloudlake/refresh-inverted-index.md): TiDB Cloud Lake は、新しいデータが書き込まれるたびに `SYNC` モードで転置インデックスを自動的に更新します。`REFRESH INVERTED INDEX` は主に、インデックスが宣言される前から存在していた行をバックフィルするために使用します。
       - Ngram インデックス
         - [CREATE NGRAM INDEX](https://docs.pingcap.com/ja/tidbcloudlake/create-ngram-index.md): テーブルのカラムに Ngram インデックスを作成します。
         - [DROP NGRAM INDEX](https://docs.pingcap.com/ja/tidbcloudlake/drop-ngram-index.md): テーブルから既存の NGRAM インデックスを削除します。
-        - [Ngram インデックス](https://docs.pingcap.com/ja/tidbcloudlake/ngram-index-sql.md): このページでは、TiDB Cloud Lake における Ngram index の操作について、参照しやすいよう機能別に包括的に説明します。
+        - [Ngram インデックス](https://docs.pingcap.com/ja/tidbcloudlake/ngram-index-sql.md): このページでは、TiDB Cloud Lake における Ngram インデックスの操作について、参照しやすいよう機能別に包括的に説明します。
         - [REFRESH NGRAM INDEX](https://docs.pingcap.com/ja/tidbcloudlake/refresh-ngram-index.md): TiDB Cloud Lake は、データが取り込まれると自動的に NGRAM インデックスを更新します。インデックスが定義される前から存在していたデータをバックフィルする必要がある場合は、REFRESH NGRAM INDEX を使用します。
       - 空間インデックス
         - [空間インデックス](https://docs.pingcap.com/ja/tidbcloudlake/spatial-index-overview.md): 空間インデックスは、`GEOMETRY` カラムに対する空間述語フィルタリングを高速化します。
@@ -369,13 +370,13 @@
         - [CREATE VECTOR INDEX](https://docs.pingcap.com/ja/tidbcloudlake/create-vector-index.md): HNSW (Hierarchical Navigable Small World) アルゴリズムを使用した効率的な類似検索を可能にするため、テーブルの VECTOR カラムに Vector インデックスを作成します。
         - [DROP VECTOR INDEX](https://docs.pingcap.com/ja/tidbcloudlake/drop-vector-index.md): テーブルから Vector インデックスを削除します。
         - [ベクトルインデックス](https://docs.pingcap.com/ja/tidbcloudlake/vector-index.md): TiDB Cloud Lake のベクトルインデックスは、HNSW (Hierarchical Navigable Small World) アルゴリズムを使用して、高次元ベクトルデータに対する効率的な類似検索を可能にします。セマンティック検索、レコメンデーションシステム、AI アプリケーションなどのユースケースをサポートします。
-        - [REFRESH VECTOR INDEX](https://docs.pingcap.com/ja/tidbcloudlake/refresh-vector-index.md): インデックス作成前に挿入された既存データに対して Vector index を構築します。
+        - [REFRESH VECTOR INDEX](https://docs.pingcap.com/ja/tidbcloudlake/refresh-vector-index.md): インデックス作成前に挿入された既存データに対してベクトルインデックスを構築します。
       - 仮想カラム
         - [仮想カラム](https://docs.pingcap.com/ja/tidbcloudlake/virtual-column-overview.md): このページでは、TiDB Cloud Lake における仮想カラム操作の包括的な概要を、機能別に整理してわかりやすく紹介します。
         - [REFRESH VIRTUAL COLUMN](https://docs.pingcap.com/ja/tidbcloudlake/refresh-virtual-column.md): TiDB Cloud Lake の `REFRESH VIRTUAL COLUMN` コマンドは、既存のテーブルに対する仮想カラムの作成を明示的にトリガーするために使用されます。TiDB Cloud Lake は新しいデータに対して仮想カラムを自動的に管理しますが、この機能を最大限に活用するために手動でのリフレッシュが必要となる特定のシナリオがあります。
         - [SHOW VIRTUAL COLUMNS](https://docs.pingcap.com/ja/tidbcloudlake/show-virtual-columns.md): システム内で作成された仮想カラムを表示します。`SELECT * FROM system.virtual_columns` と同等です。
       - ユーザー定義関数
-        - [ユーザー定義関数](https://docs.pingcap.com/ja/tidbcloudlake/user-defined-function.md): TiDB Cloud Lake の User-Defined Functions (UDFs) を使用すると、特定のデータ処理ニーズに合わせたカスタム操作を作成できます。このページでは、最もよく使用するコマンドを紹介し、ユースケースに適した関数タイプを選ぶのに役立ちます。
+        - [ユーザー定義関数](https://docs.pingcap.com/ja/tidbcloudlake/user-defined-function.md): TiDB Cloud Lake のユーザー定義関数（UDF）を使用すると、特定のデータ処理ニーズに合わせたカスタム操作を作成できます。このページでは、最もよく使用するコマンドを紹介し、ユースケースに適した関数タイプを選ぶのに役立ちます。
         - [ユーザー定義関数タイプを選択する](https://docs.pingcap.com/ja/tidbcloudlake/choose-a-udf-type.md): 戻り値の形状、ランタイム、運用要件に基づいて、TiDB Cloud Lake で SQL、集計、テーブル、または外部 UDF を選択する方法を学びます。
         - [ALTER FUNCTION](https://docs.pingcap.com/ja/tidbcloudlake/alter-function.md): ユーザー定義関数を変更します。Scalar SQL、Tabular SQL、Embedded 関数のすべての関数タイプをサポートします。
         - [CREATE AGGREGATE FUNCTION](https://docs.pingcap.com/ja/tidbcloudlake/create-aggregate-function.md): TiDB Cloud Lake の JavaScript または Python ランタイム内で実行されるユーザー定義集計関数（UDAF）を作成します。
@@ -389,7 +390,7 @@
         - [ALTER FUNCTION](https://docs.pingcap.com/ja/tidbcloudlake/alter-function-sql.md): 外部関数を変更します。
         - [DROP FUNCTION](https://docs.pingcap.com/ja/tidbcloudlake/drop-function-sql.md): 外部関数を削除します。
       - マスキングポリシー
-        - [概要](https://docs.pingcap.com/ja/tidbcloudlake/masking-policy-sql.md): このページでは、TiDB Cloud Lake における Masking Policy の操作について、参照しやすいよう機能別に整理して包括的に説明します。
+        - [概要](https://docs.pingcap.com/ja/tidbcloudlake/masking-policy-sql.md): このページでは、TiDB Cloud Lake におけるマスキングポリシーの操作について、参照しやすいよう機能別に整理して包括的に説明します。
         - [CREATE MASKING POLICY](https://docs.pingcap.com/ja/tidbcloudlake/create-masking-policy.md): TiDB Cloud Lake で新しいマスキングポリシーを作成します。
         - [DESC MASKING POLICY](https://docs.pingcap.com/ja/tidbcloudlake/desc-masking-policy.md): TiDB Cloud Lake 内の特定のマスキングポリシーの詳細情報を表示します。
         - [DROP MASKING POLICY](https://docs.pingcap.com/ja/tidbcloudlake/drop-masking-policy.md): TiDB Cloud Lake から既存のマスキングポリシーを削除します。マスキングポリシーを削除すると、そのポリシーは TiDB Cloud Lake から削除され、関連付けられているマスキングルールは効力を失います。マスキングポリシーを削除する前に、そのポリシーがどのカラムにも関連付けられていないことを確認してください。
@@ -399,7 +400,7 @@
         - [DESC NETWORK POLICY](https://docs.pingcap.com/ja/tidbcloudlake/desc-network-policy.md): TiDB Cloud Lake 内の特定のネットワークポリシーに関する詳細情報を表示します。ポリシーに関連付けられた許可済みおよびブロック済みの IP アドレスリスト、ならびにポリシーの目的や機能を説明するコメント（存在する場合）を確認できます。
         - [DROP NETWORK POLICY](https://docs.pingcap.com/ja/tidbcloudlake/drop-network-policy.md): TiDB Cloud Lake から既存のネットワークポリシーを削除します。ネットワークポリシーを削除すると、そのポリシーは TiDB Cloud Lake から削除され、関連付けられている許可 IP アドレスリストおよびブロック IP アドレスリストのルールは無効になります。ネットワークポリシーを削除する前に、このポリシーがどのユーザーにも関連付けられていないことを確認してください。
         - [SHOW NETWORK POLICIES](https://docs.pingcap.com/ja/tidbcloudlake/show-network-policies.md): TiDB Cloud Lake に存在するすべてのネットワークポリシーの一覧を表示します。利用可能なネットワークポリシーについて、名前や、許可またはブロックされた IP アドレスリストが設定されているかどうかなどの情報を提供します。
-        - [ネットワークポリシー](https://docs.pingcap.com/ja/tidbcloudlake/network-policy-sql.md): このページでは、TiDB Cloud Lake における Network Policy の操作について、機能別に整理して包括的に説明します。
+        - [ネットワークポリシー](https://docs.pingcap.com/ja/tidbcloudlake/network-policy-sql.md): このページでは、TiDB Cloud Lake におけるネットワークポリシーの操作について、参照しやすいよう機能別に整理して包括的に説明します。
       - パスワードポリシー
         - [ALTER PASSWORD POLICY](https://docs.pingcap.com/ja/tidbcloudlake/alter-password-policy.md): TiDB Cloud Lake 内の既存のパスワードポリシーを変更します。
         - [CREATE PASSWORD POLICY](https://docs.pingcap.com/ja/tidbcloudlake/create-password-policy.md): TiDB Cloud Lake に新しいパスワードポリシーを作成します。
@@ -408,11 +409,11 @@
         - [パスワードポリシー](https://docs.pingcap.com/ja/tidbcloudlake/password-policy-sql.md): このページでは、TiDB Cloud Lake におけるパスワードポリシー操作の包括的な概要を、参照しやすいよう機能別に整理して説明します。
         - [SHOW PASSWORD POLICIES](https://docs.pingcap.com/ja/tidbcloudlake/show-password-policies.md): TiDB Cloud Lake 内の既存のすべてのパスワードポリシーの一覧を表示します。
       - 行アクセスポリシー
-        - [概要](https://docs.pingcap.com/ja/tidbcloudlake/row-access-policy-overview.md): 参照しやすいように機能別に整理した、TiDB Cloud Lake における Row Access Policy 操作の包括的な概要。
+        - [概要](https://docs.pingcap.com/ja/tidbcloudlake/row-access-policy-overview.md): 参照しやすいように機能別に整理した、TiDB Cloud Lake における行アクセスポリシー操作の包括的な概要。
         - [CREATE ROW ACCESS POLICY](https://docs.pingcap.com/ja/tidbcloudlake/create-row-access-policy.md): TiDB Cloud Lake に新しい行アクセスポリシーを作成します。行アクセスポリシーは、ポリシーがテーブルにアタッチされたときに TiDB Cloud Lake が行に適用する Boolean 述語を定義します。
         - [DESC ROW ACCESS POLICY](https://docs.pingcap.com/ja/tidbcloudlake/desc-row-access-policy.md): TiDB Cloud Lake 内の特定の行アクセスポリシーに関する詳細情報を表示します。
         - [DROP ROW ACCESS POLICY](https://docs.pingcap.com/ja/tidbcloudlake/drop-row-access-policy.md): TiDB Cloud Lake から既存の行アクセスポリシーを削除します。ポリシーを削除する前に、そのポリシーを参照しているすべてのテーブルからデタッチしてください。
-      - ディクショナリ
+      - Dictionary
         - [概要](https://docs.pingcap.com/ja/tidbcloudlake/dictionary.md): 辞書の管理および情報コマンドの概要。
         - [CREATE DICTIONARY](https://docs.pingcap.com/ja/tidbcloudlake/create-dictionary.md): 辞書を作成します。
         - [DROP DICTIONARY](https://docs.pingcap.com/ja/tidbcloudlake/drop-dictionary.md): 辞書を削除します。
@@ -460,14 +461,14 @@
         - [SHOW WORKERS](https://docs.pingcap.com/ja/tidbcloudlake/show-workers.md): SHOW WORKERS を使用して、worker とそのメタデータを一覧表示します。
         - [Worker の例](https://docs.pingcap.com/ja/tidbcloudlake/worker-examples.md): TiDB Cloud Lake で UDF 実行環境を管理するために WORKER コマンドを使用する包括的な例。
       - Workload Group
-        - [Workload Group](https://docs.pingcap.com/ja/tidbcloudlake/workload-group.md): Workload group は、異なるユーザーグループに CPU、メモリのクォータを割り当て、同時実行クエリ数を制限することで、TiDB Cloud Lake におけるリソース管理とクエリ同時実行制御を可能にします。
+        - [ワークロードグループ](https://docs.pingcap.com/ja/tidbcloudlake/workload-group.md): ワークロードグループは、異なるユーザーグループに CPU、メモリのクォータを割り当て、同時実行クエリ数を制限することで、TiDB Cloud Lake におけるリソース管理とクエリ同時実行制御を可能にします。
         - [ALTER WORKLOAD GROUP](https://docs.pingcap.com/ja/tidbcloudlake/alter-workload-group.md): 指定したクォータ設定でワークロードグループを更新します。
-        - [CREATE WORKLOAD GROUP](https://docs.pingcap.com/ja/tidbcloudlake/create-workload-group.md): 指定したクォータ設定で workload group を作成します。workload group はユーザーにバインドすることで、リソース割り当てとクエリ同時実行数を制御します。ユーザーがクエリを送信すると、そのユーザーに割り当てられたグループに基づいて workload group の制限が適用されます。
+        - [CREATE WORKLOAD GROUP](https://docs.pingcap.com/ja/tidbcloudlake/create-workload-group.md): 指定したクォータ設定でワークロードグループを作成します。ワークロードグループはユーザーにバインドすることで、リソース割り当てとクエリ同時実行数を制御します。ユーザーがクエリを送信すると、そのユーザーに割り当てられたグループに基づいてワークロードグループの制限が適用されます。
         - [DROP WORKLOAD GROUP](https://docs.pingcap.com/ja/tidbcloudlake/drop-workload-group.md): 指定したワークロードグループを削除します。
-        - [RENAME WORKLOAD GROUP](https://docs.pingcap.com/ja/tidbcloudlake/rename-workload-group.md): 既存の workload group の名前を新しい名前に変更します。
-        - [SHOW WORKLOAD GROUPS](https://docs.pingcap.com/ja/tidbcloudlake/show-workload-groups.md): 既存のすべての workload group とその quota の一覧を返します。
+        - [RENAME WORKLOAD GROUP](https://docs.pingcap.com/ja/tidbcloudlake/rename-workload-group.md): 既存のワークロードグループの名前を新しい名前に変更します。
+        - [SHOW WORKLOAD GROUPS](https://docs.pingcap.com/ja/tidbcloudlake/show-workload-groups.md): 既存のすべてのワークロードグループとそのクォータの一覧を返します。
       - テーブルバージョニング
-        - [概要](https://docs.pingcap.com/ja/tidbcloudlake/table-versioning.md): テーブルバージョニングを使用すると、FUSE テーブルの特定のスナップショットに対する名前付き参照を作成できます。これらの参照は自動保持クリーンアップ後も維持されるため、過去のテーブル状態を指す安定した人間にとって読みやすいポインタを提供します。
+        - [概要](https://docs.pingcap.com/ja/tidbcloudlake/table-versioning.md): テーブルバージョニングを使用すると、FUSE テーブルの特定のスナップショットに対する名前付き参照を作成できます。これらの参照は自動保持クリーンアップ後も維持されるため、過去のテーブル状態を指す安定した、人間が読みやすいポインターを提供します。
         - [CREATE SNAPSHOT TAG](https://docs.pingcap.com/ja/tidbcloudlake/create-snapshot-tag.md): FUSE テーブルに名前付きスナップショットタグを作成し、テーブル履歴内の特定時点をブックマークしてクエリできるようにします。
         - [DROP SNAPSHOT TAG](https://docs.pingcap.com/ja/tidbcloudlake/drop-snapshot-tag.md): FUSE テーブルから名前付きスナップショットタグを削除します。これにより、他のタグや保持ポリシーで保護されていない場合、参照されていたスナップショットはガベージコレクションの対象になります。
     - DML コマンド
@@ -483,54 +484,54 @@
     - クエリ構文
       - [概要](https://docs.pingcap.com/ja/tidbcloudlake/query-syntax.md): このページでは、TiDB Cloud Lake におけるクエリ構文のリファレンス情報を提供します。各コンポーネントは個別に使用することも、組み合わせて強力なクエリを構築することもできます。
       - [SELECT](https://docs.pingcap.com/ja/tidbcloudlake/select.md): テーブルからデータを取得します。
-      - [AT](https://docs.pingcap.com/ja/tidbcloudlake/at.md): AT 句を使用すると、スナップショット ID、タイムスタンプ、stream 名、または時間間隔を指定して、データの以前のバージョンを取得できます。
+      - [AT](https://docs.pingcap.com/ja/tidbcloudlake/at.md): AT 句を使用すると、スナップショット ID、タイムスタンプ、ストリーム名、または時間間隔を指定して、データの以前のバージョンを取得できます。
       - [JOIN](https://docs.pingcap.com/ja/tidbcloudlake/join.md): テーブル結合は、2 つ以上のテーブルのカラムを 1 つの結果セットに結合します。TiDB Cloud Lake は ANSI SQL の JOIN と Lake 固有の拡張の両方を実装しており、同じ構文でディメンショナルデータ、緩やかに変化するファクト、時系列ストリームを扱えます。
       - [PIVOT](https://docs.pingcap.com/ja/tidbcloudlake/pivot.md): TiDB Cloud Lake の `PIVOT` 操作では、指定したカラムに基づいてテーブルを回転し、結果を集計して変換できます。
       - [UNPIVOT](https://docs.pingcap.com/ja/tidbcloudlake/unpivot.md): UNPIVOT 操作は、カラムを行に変換することでテーブルを回転させます。
       - [GROUP BY](https://docs.pingcap.com/ja/tidbcloudlake/group-by.md): TiDB Cloud Lake は、さまざまな拡張を備えた GROUP BY をサポートしています。
       - [CHANGES](https://docs.pingcap.com/ja/tidbcloudlake/changes.md): CHANGES 句を使用すると、定義した時間区間内におけるテーブルの変更追跡メタデータをクエリできます。時間区間は、データ保持期間（デフォルトは 24 時間）内に収まっている必要があります。時間区間を定義するには、`AT` キーワードを使用して区間の開始時点となる時刻を指定します。区間の終了時点には、デフォルトで現在時刻が適用されます。過去の時刻を区間の終了時点として指定する場合は、`AT` キーワードとあわせて `END` キーワードを使用して区間を設定します。
-      - [QUALIFY](https://docs.pingcap.com/ja/tidbcloudlake/qualify.md): QUALIFY は、ウィンドウ関数の結果をフィルタするために使用される句です。
+      - [QUALIFY](https://docs.pingcap.com/ja/tidbcloudlake/qualify.md): QUALIFY は、ウィンドウ関数の結果をフィルターするために使用される句です。
       - [SETTINGS 句](https://docs.pingcap.com/ja/tidbcloudlake/settings-clause.md): SETTINGS 句は、直後に続く SQL 文の実行動作に影響する特定の設定を構成します。TiDB Cloud Lake で利用可能な設定とその値を確認するには、SHOW SETTINGS を使用します。
       - [TOP](https://docs.pingcap.com/ja/tidbcloudlake/top.md): クエリが返す行数の最大数を制限します。
       - [VALUES](https://docs.pingcap.com/ja/tidbcloudlake/values.md): VALUES 句は、データの行を明示的に定義することでインラインテーブルを作成します。この一時テーブルは、直接使用することも、他の SQL 文の中で使用することもできます。
-      - [WITH 句](https://docs.pingcap.com/ja/tidbcloudlake/clause.md): WITH 句は、SELECT 文の本体の前に置くことができるオプションの句であり、文の後続部分で参照できる 1 つ以上の CTE（共通テーブル式）を定義します。
+      - [WITH 句](https://docs.pingcap.com/ja/tidbcloudlake/clause.md): WITH 句は、SELECT 文の本体の前に置けるオプションの句であり、文の後続部分で参照できる 1 つ以上の CTE（共通テーブル式）を定義します。
       - [WITH CONSUME](https://docs.pingcap.com/ja/tidbcloudlake/with-consume.md): SELECT クエリ内でストリームからデータを消費します。
       - [WITH ストリームヒント](https://docs.pingcap.com/ja/tidbcloudlake/stream-hints.md): ヒントを使用してさまざまなストリーム設定オプションを指定し、ストリームの処理方法を制御します。
     - クエリ演算子
       - [算術演算子](https://docs.pingcap.com/ja/tidbcloudlake/arithmetic-operators.md): このページでは、TiDB Cloud Lake の算術演算子について説明します。
       - [比較演算子](https://docs.pingcap.com/ja/tidbcloudlake/comparison-operators.md): このページでは、TiDB Cloud Lake の比較演算子について説明します。
       - [クエリ演算子](https://docs.pingcap.com/ja/tidbcloudlake/query-operators.md): このページでは、TiDB Cloud Lake のクエリ演算子に関するリファレンス情報を提供します。
-      - [JSON 演算子](https://docs.pingcap.com/ja/tidbcloudlake/json-operators.md): このページでは、TiDB Cloud Lake の JSON Operators について説明します。
+      - [JSON 演算子](https://docs.pingcap.com/ja/tidbcloudlake/json-operators.md): このページでは、TiDB Cloud Lake の JSON 演算子について説明します。
       - [論理演算子](https://docs.pingcap.com/ja/tidbcloudlake/logical-operators.md): このページでは、TiDB Cloud Lake の論理演算子について説明します。
       - [集合演算子](https://docs.pingcap.com/ja/tidbcloudlake/set-operators-sql.md): 集合演算子は、2 つのクエリの結果を 1 つの結果に結合します。TiDB Cloud Lake は次の集合演算子をサポートしています。
       - [サブクエリ演算子](https://docs.pingcap.com/ja/tidbcloudlake/subquery-operators.md): サブクエリは、別のクエリの中にネストされたクエリです。TiDB Cloud Lake は、以下のサブクエリタイプをサポートしています。
     - EXPLAIN コマンド
       - [概要](https://docs.pingcap.com/ja/tidbcloudlake/explain-commands.md): このページでは、TiDB Cloud Lake の explain 関連コマンドのリファレンス情報を提供します。
-      - [EXPLAIN](https://docs.pingcap.com/ja/tidbcloudlake/explain.md): SQL ステートメントの実行計画を表示します。実行計画は異なる演算子で構成されるツリーとして表示され、TiDB Cloud Lake が SQL ステートメントをどのように実行するかを確認できます。演算子には通常、TiDB Cloud Lake が実行するアクションや、クエリに関連するオブジェクトを説明する 1 つ以上のフィールドが含まれます。
+      - [EXPLAIN](https://docs.pingcap.com/ja/tidbcloudlake/explain.md): SQL ステートメントの実行計画を表示します。実行計画は異なるオペレーターで構成されるツリーとして表示され、TiDB Cloud Lake が SQL ステートメントをどのように実行するかを確認できます。オペレーターには通常、TiDB Cloud Lake が実行するアクションや、クエリに関連するオブジェクトを説明する 1 つ以上のフィールドが含まれます。
       - [EXPLAIN ANALYZE](https://docs.pingcap.com/ja/tidbcloudlake/explain-analyze.md): EXPLAIN ANALYZE は、クエリ実行計画と実際の実行時パフォーマンス統計をあわせて表示するために使用されます。
-      - [EXPLAIN ANALYZE GRAPHICAL](https://docs.pingcap.com/ja/tidbcloudlake/explain-analyze-graphical.md): ブラウザでインタラクティブな視覚表現を使用してクエリパフォーマンスを分析します。LakeSQL v0.22.2+ でのみ利用できます。
+      - [EXPLAIN ANALYZE GRAPHICAL](https://docs.pingcap.com/ja/tidbcloudlake/explain-analyze-graphical.md): ブラウザーでインタラクティブな視覚表現を使用してクエリパフォーマンスを分析します。LakeSQL v0.22.2+ でのみ利用できます。
       - [EXPLAIN AST](https://docs.pingcap.com/ja/tidbcloudlake/explain-ast.md): SQL 文の抽象構文木（AST）を返します。このコマンドは SQL 文を構文要素に分解し、階層構造で表現します。
-      - [EXPLAIN PERF](https://docs.pingcap.com/ja/tidbcloudlake/explain-perf.md): クエリの CPU 使用状況をプロファイリングし、すべてのクラスター ノードから収集した HTML フレームグラフを返します。
+      - [EXPLAIN PERF](https://docs.pingcap.com/ja/tidbcloudlake/explain-perf.md): クエリの CPU 使用状況をプロファイリングし、すべてのクラスターノードから収集した HTML フレームグラフを返します。
       - [EXPLAIN RAW](https://docs.pingcap.com/ja/tidbcloudlake/explain-raw.md): クエリの分析、トラブルシューティング、効率改善に使用できる SQL 文の論理実行計画を表示します。
-      - [EXPLAIN SYNTAX](https://docs.pingcap.com/ja/tidbcloudlake/explain-syntax.md): 整形された SQL コードを出力します。このコマンドは SQL フォーマッタとして機能し、コードを読みやすくします。
+      - [EXPLAIN SYNTAX](https://docs.pingcap.com/ja/tidbcloudlake/explain-syntax.md): 整形された SQL コードを出力します。このコマンドは SQL フォーマッターとして機能し、コードを読みやすくします。
     - 管理コマンド
       - [概要](https://docs.pingcap.com/ja/tidbcloudlake/administration-commands.md): このページでは、TiDB Cloud Lake のシステム管理コマンドに関するリファレンス情報を提供します。
       - [KILL](https://docs.pingcap.com/ja/tidbcloudlake/kill.md): 現在実行中のクエリを強制終了します。
       - [SET](https://docs.pingcap.com/ja/tidbcloudlake/set.md): 現在のセッションのシステム設定の値を変更します。現在のすべての設定を表示するには、SHOW SETTINGS を使用します。
       - [UNSET](https://docs.pingcap.com/ja/tidbcloudlake/unset.md): 1 つ以上のシステム設定をグローバルまたはデフォルトのレベルと値に戻します。設定レベルの詳細については、Setting Levels を参照してください。現在のすべての設定を表示するには、SHOW SETTINGS を使用します。
-      - [SET_VAR](https://docs.pingcap.com/ja/tidbcloudlake/set-var.md): SET_VAR は、単一の SQL 文内でオプティマイザヒントを指定するために使用され、その特定の文の実行計画をより細かく制御できます。これには以下が含まれます。
+      - [SET_VAR](https://docs.pingcap.com/ja/tidbcloudlake/set-var.md): SET_VAR は、単一の SQL 文内でオプティマイザーヒントを指定するために使用され、その特定の文の実行計画をより細かく制御できます。これには以下が含まれます。
       - [SHOW SETTINGS](https://docs.pingcap.com/ja/tidbcloudlake/show-settings.md): TiDB Cloud Lake には、TiDB Cloud Lake の動作を制御するためのさまざまなシステム設定があります。このコマンドは、利用可能なシステム設定の現在値とデフォルト値、および設定レベルを表示します。設定を更新するには、SET または UNSET コマンドを使用します。
       - [SHOW INDEXES](https://docs.pingcap.com/ja/tidbcloudlake/show-indexes.md): 作成されたインデックスを表示します。`SELECT * FROM system.indexes` と同等です。
       - [SHOW FUNCTIONS](https://docs.pingcap.com/ja/tidbcloudlake/show-functions.md): 現在サポートされている組み込みのスカラー関数および集計関数を一覧表示します。
       - [SHOW USER FUNCTIONS](https://docs.pingcap.com/ja/tidbcloudlake/show-user-functions-sql.md): システム内に存在するユーザー定義関数および外部関数を一覧表示します。`SELECT name, is_aggregate, description, arguments, language FROM system.user_functions....` と同等です。
       - [SHOW TABLE FUNCTIONS](https://docs.pingcap.com/ja/tidbcloudlake/show-table-functions.md): 現在サポートされているテーブル関数の一覧を表示します。
-      - [SHOW PROCESSLIST](https://docs.pingcap.com/ja/tidbcloudlake/show-processlist.md): TiDB Cloud Lake の process list は、サーバー内で実行されているスレッド群によって現在実行中の操作を示します。
+      - [SHOW PROCESSLIST](https://docs.pingcap.com/ja/tidbcloudlake/show-processlist.md): TiDB Cloud Lake のプロセスリストは、サーバー内で実行されているスレッド群によって現在実行中の操作を示します。
       - [SHOW METRICS](https://docs.pingcap.com/ja/tidbcloudlake/show-metrics.md): システムメトリクスの一覧を表示します。
       - [VACUUM DROP TABLE](https://docs.pingcap.com/ja/tidbcloudlake/vacuum-drop-table-sql.md): このページでは、TiDB Cloud Lake の VACUUM DROP TABLE について説明します。
       - [VACUUM TABLE](https://docs.pingcap.com/ja/tidbcloudlake/vacuum-table-sql.md): このページでは、TiDB Cloud Lake における VACUUM TABLE について説明します。
-      - [VACUUM TEMPORARY FILES](https://docs.pingcap.com/ja/tidbcloudlake/vacuum-temporary-files.md): spill ファイルなど、TiDB Cloud Lake によって作成された一時ファイルを削除します。
+      - [VACUUM TEMPORARY FILES](https://docs.pingcap.com/ja/tidbcloudlake/vacuum-temporary-files.md): スピルファイルなど、TiDB Cloud Lake によって作成された一時ファイルを削除します。
       - [VACUUM VIRTUAL COLUMN](https://docs.pingcap.com/ja/tidbcloudlake/vacuum-virtual-column.md): テーブルの古い仮想カラムファイルを削除します。
-      - [EXECUTE IMMEDIATE](https://docs.pingcap.com/ja/tidbcloudlake/execute-immediate.md): SQL スクリプトを実行します。TiDB Cloud Lake 向けの SQL スクリプトの書き方については、Stored Procedure & SQL Scripting を参照してください。
+      - [EXECUTE IMMEDIATE](https://docs.pingcap.com/ja/tidbcloudlake/execute-immediate.md): SQL スクリプトを実行します。TiDB Cloud Lake 向けの SQL スクリプトの書き方については、ストアドプロシージャと SQL スクリプトを参照してください。
       - [SYSTEM FLUSH PRIVILEGES](https://docs.pingcap.com/ja/tidbcloudlake/system-flush-privileges.md): すべてのクエリノードに権限メタデータの更新をブロードキャストし、GRANT と REVOKE の変更を即座に有効にします。
       - [SYSTEM ENABLE / DISABLE EXCEPTION_BACKTRACE](https://docs.pingcap.com/ja/tidbcloudlake/system-enable-disable-exception-backtrace.md): TiDB Cloud Lake における Rust バックトレースの生成を制御します。SYSTEM ENABLE EXCEPTION_BACKTRACE は、panic 発生時にデバッグ目的でバックトレースを有効にし、SYSTEM DISABLE EXCEPTION_BACKTRACE は、追加のオーバーヘッドや機密情報の露出を避けるためにこれを無効にします。
   - SQL 関数
@@ -542,12 +543,12 @@
       - [BITMAP_CARDINALITY](https://docs.pingcap.com/ja/tidbcloudlake/bitmap-cardinality.md): BITMAP_COUNT のエイリアス。
       - [BITMAP_CONTAINS](https://docs.pingcap.com/ja/tidbcloudlake/bitmap-contains.md): ビットマップに特定の値が含まれているかを確認します。
       - [BITMAP_COUNT](https://docs.pingcap.com/ja/tidbcloudlake/bitmap-count.md): ビットマップ内で 1 に設定されているビット数をカウントします。
-      - [BITMAP_HAS_ALL](https://docs.pingcap.com/ja/tidbcloudlake/bitmap-has-all.md): 1 番目のビットマップに 2 番目のビットマップのすべてのビットが含まれているかを確認します。
+      - [BITMAP_HAS_ALL](https://docs.pingcap.com/ja/tidbcloudlake/bitmap-has-all.md): 1 つ目のビットマップに 2 つ目のビットマップのすべてのビットが含まれているかを確認します。
       - [BITMAP_HAS_ANY](https://docs.pingcap.com/ja/tidbcloudlake/bitmap-has-any.md): 1 つ目のビットマップに、2 つ目のビットマップのビットと一致するビットがあるかどうかを確認します。
       - [BITMAP_INTERSECT](https://docs.pingcap.com/ja/tidbcloudlake/bitmap-intersect.md): 論理 INTERSECT 演算を実行して、ビットマップ内で 1 に設定されているビット数をカウントします。
       - [BITMAP_MAX](https://docs.pingcap.com/ja/tidbcloudlake/bitmap-max.md): ビットマップ内の最大値を取得します。
       - [BITMAP_MIN](https://docs.pingcap.com/ja/tidbcloudlake/bitmap-min.md): ビットマップ内の最小値を取得します。
-      - [BITMAP_NOT](https://docs.pingcap.com/ja/tidbcloudlake/bitmap-not.md): 1 番目のビットマップに含まれ、2 番目のビットマップに含まれない要素から新しいビットマップを生成します。
+      - [BITMAP_NOT](https://docs.pingcap.com/ja/tidbcloudlake/bitmap-not.md): 1 つ目のビットマップに含まれ、2 つ目のビットマップに含まれない要素から新しいビットマップを生成します。
       - [BITMAP_NOT_COUNT](https://docs.pingcap.com/ja/tidbcloudlake/bitmap-not-count.md): 論理 NOT 演算を実行して、ビットマップ内で 0 に設定されているビット数をカウントします。
       - [BITMAP_OR](https://docs.pingcap.com/ja/tidbcloudlake/bitmap-or.md): 2 つのビットマップに対してビット単位の OR 演算を実行します。
       - [BITMAP_OR_COUNT](https://docs.pingcap.com/ja/tidbcloudlake/bitmap-or-count.md): 論理 OR 演算を実行して、ビットマップ内で 1 に設定されているビット数をカウントします。
@@ -611,10 +612,10 @@
     - 数値関数
       - [概要](https://docs.pingcap.com/ja/tidbcloudlake/numeric-functions.md): このページでは、TiDB Cloud Lake の数値関数の包括的な概要を、参照しやすいように機能別に整理して紹介します。
       - [ABS](https://docs.pingcap.com/ja/tidbcloudlake/abs.md): x の絶対値を返します。
-      - [ACOS](https://docs.pingcap.com/ja/tidbcloudlake/acos.md): x のアークコサイン、つまりコサインが x となる値を返します。x が -1 から 1 の範囲外の場合は NULL を返します。
+      - [ACOS](https://docs.pingcap.com/ja/tidbcloudlake/acos.md): x の逆余弦、つまり余弦が x となる値を返します。x が -1 から 1 の範囲外の場合は NULL を返します。
       - [ADD](https://docs.pingcap.com/ja/tidbcloudlake/add.md): PLUS のエイリアス。
       - [ASIN](https://docs.pingcap.com/ja/tidbcloudlake/asin.md): x の逆正弦、つまり正弦が x となる値を返します。x が -1 から 1 の範囲外の場合は NULL を返します。
-      - [ATAN](https://docs.pingcap.com/ja/tidbcloudlake/atan.md): x のアークタンジェント、つまりタンジェントが x となる値を返します。
+      - [ATAN](https://docs.pingcap.com/ja/tidbcloudlake/atan.md): x の逆正接、つまり正接が x となる値を返します。
       - [ATAN2](https://docs.pingcap.com/ja/tidbcloudlake/atan-sql.md): 2 つの変数 x と y の逆正接を返します。これは y / x の逆正接を計算するのと似ていますが、両方の引数の符号を使用して結果の象限を決定する点が異なります。ATAN(y, x) は ATAN2(y, x) の同義語です。
       - [CBRT](https://docs.pingcap.com/ja/tidbcloudlake/cbrt.md): 非負の数 x の立方根を返します。
       - [CEIL](https://docs.pingcap.com/ja/tidbcloudlake/ceil.md): 数値を切り上げます。
@@ -635,7 +636,7 @@
       - [LOG2](https://docs.pingcap.com/ja/tidbcloudlake/log-sql.md): `x` の底 2 の対数を返します。`x` が 0.0E0 以下の場合、この関数は NULL を返します。
       - [LOG(b, x)](https://docs.pingcap.com/ja/tidbcloudlake/log-b-x.md): x の底 b の対数を返します。x が 0.0E0 以下の場合、この関数は NULL を返します。
       - [LOG(x)](https://docs.pingcap.com/ja/tidbcloudlake/log-x.md): `x` の自然対数を返します。x が 0.0E0 以下の場合、この関数は NULL を返します。
-      - [MINUS](https://docs.pingcap.com/ja/tidbcloudlake/minus.md): 数値を負の値にします。
+      - [MINUS](https://docs.pingcap.com/ja/tidbcloudlake/minus.md): 数値の符号を反転します。
       - [MOD](https://docs.pingcap.com/ja/tidbcloudlake/mod.md): MODULO のエイリアス。
       - [MODULO](https://docs.pingcap.com/ja/tidbcloudlake/modulo.md): x を y で割った余りを返します。y が 0 の場合は、エラーを返します。
       - [MULTIPLY](https://docs.pingcap.com/ja/tidbcloudlake/multiply.md): MULTIPLY 関数は 2 つの数値の乗算を実行します。これは `*` 演算子を使用するのと同等です。
@@ -691,10 +692,10 @@
       - [TO_DATE](https://docs.pingcap.com/ja/tidbcloudlake/to-date.md): 式を日付に変換します。変換対象には以下が含まれます。
       - [TO_DATETIME](https://docs.pingcap.com/ja/tidbcloudlake/datetime.md): TO_TIMESTAMP のエイリアス。
       - [TO_DAY_OF_MONTH](https://docs.pingcap.com/ja/tidbcloudlake/to-day-of-month.md): 日付または時刻を含む日付（timestamp/datetime）を、月の日（1-31）を表す UInt8 数値に変換します。
-      - [TO_DAY_OF_WEEK](https://docs.pingcap.com/ja/tidbcloudlake/day-week.md): 日付または時刻を含む日付（timestamp/datetime）を、曜日番号を表す UInt8 の数値に変換します（Monday は 1、Sunday は 7）。
+      - [TO_DAY_OF_WEEK](https://docs.pingcap.com/ja/tidbcloudlake/day-week.md): 日付または時刻を含む日付（timestamp/datetime）を、曜日番号を表す UInt8 の数値に変換します（月曜日は 1、日曜日は 7）。
       - [TO_DAY_OF_YEAR](https://docs.pingcap.com/ja/tidbcloudlake/day-year.md): 日付または時刻付きの日付（timestamp/datetime）を、その年の通算日（1-366）を表す UInt16 の数値に変換します。
       - [TO_HOUR](https://docs.pingcap.com/ja/tidbcloudlake/hour.md): 時刻を含む日付（timestamp/datetime）を、24時間表記の時（0～23）を表す UInt8 数値に変換します。この関数は、時計が進められる場合は 1 時間進み午前 2 時に発生し、時計が戻される場合は 1 時間戻り午前 3 時に発生すると仮定します（これは常に正しいわけではなく、モスクワでさえ異なる時刻に 2 回変更されたことがあります）。
-      - [TO_MINUTE](https://docs.pingcap.com/ja/tidbcloudlake/minute.md): 時刻を含む日付（timestamp/datetime）を、時の中の分数（0-59）を含む UInt8 数値に変換します。
+      - [TO_MINUTE](https://docs.pingcap.com/ja/tidbcloudlake/minute.md): 時刻を含む日付（timestamp/datetime）を、時の分（0-59）を表す UInt8 数値に変換します。
       - [TO_MONDAY](https://docs.pingcap.com/ja/tidbcloudlake/monday.md): 日付または日時（timestamp/datetime）を直近の月曜日に切り下げます。日付を返します。
       - [TO_MONTH](https://docs.pingcap.com/ja/tidbcloudlake/to-month.md): 日付または日時（timestamp/datetime）を、月番号（1-12）を含む UInt8 数値に変換します。
       - [TO_QUARTER](https://docs.pingcap.com/ja/tidbcloudlake/to-quarter.md): 指定された日付またはタイムスタンプから四半期（1、2、3、または4）を取得します。
@@ -724,18 +725,18 @@
       - [TOMORROW](https://docs.pingcap.com/ja/tidbcloudlake/tomorrow.md): 明日の日付を返します。`today() + 1` と同じです。
       - [TRUNC](https://docs.pingcap.com/ja/tidbcloudlake/trunc-sql.md): 日付またはタイムスタンプを指定した精度に切り捨てます。この関数は広く採用されている日付切り捨て構文に従っているため、他のデータベースシステムから移行するユーザーにとって使いやすくなっています。
       - [TRY_TO_DATETIME](https://docs.pingcap.com/ja/tidbcloudlake/try-to-datetime.md): TRY_TO_TIMESTAMP のエイリアス。
-      - [TRY_TO_TIMESTAMP](https://docs.pingcap.com/ja/tidbcloudlake/try-to-timestamp.md): TiDB Cloud Lake における TO_TIMESTAMP のバリアントで、入力式を timestamp に変換する点は同じですが、変換に失敗した場合はエラーを発生させる代わりに NULL を返すことで、エラーハンドリングをサポートします。
+      - [TRY_TO_TIMESTAMP](https://docs.pingcap.com/ja/tidbcloudlake/try-to-timestamp.md): TiDB Cloud Lake における TO_TIMESTAMP のバリアントで、入力式をタイムスタンプに変換する点は同じですが、変換に失敗した場合はエラーを発生させる代わりに NULL を返すことで、エラーハンドリングをサポートします。
       - [WEEK](https://docs.pingcap.com/ja/tidbcloudlake/week.md): TO_WEEK_OF_YEAR のエイリアス。
       - [WEEKOFYEAR](https://docs.pingcap.com/ja/tidbcloudlake/weekofyear.md): TO_WEEK_OF_YEAR のエイリアス。
       - [YEAR](https://docs.pingcap.com/ja/tidbcloudlake/year.md): TO_YEAR のエイリアス。
       - [YEARWEEK](https://docs.pingcap.com/ja/tidbcloudlake/yearweek.md): ISO 週日付に従って、`YYYYWW` 形式の年と週番号を返します。第 1 週は、その年の最初の木曜日を含む週です。
       - [YESTERDAY](https://docs.pingcap.com/ja/tidbcloudlake/yesterday.md): 昨日の日付を返します。`today() - 1` と同じです。
-    - インターバル関数
+    - Interval 関数
       - [概要](https://docs.pingcap.com/ja/tidbcloudlake/interval-functions.md): このセクションでは、TiDB Cloud Lake の interval 関数に関するリファレンス情報を提供します。interval 関数を使用すると、日付および時刻の計算で使用するさまざまな時間単位の interval 値を作成できます。
       - [EPOCH](https://docs.pingcap.com/ja/tidbcloudlake/epoch.md): TO_SECONDS のエイリアス。
       - [TO_CENTURIES](https://docs.pingcap.com/ja/tidbcloudlake/to-centuries.md): 指定した世紀数を Interval 型に変換します。
       - [TO_DAYS](https://docs.pingcap.com/ja/tidbcloudlake/days.md): 指定した日数を Interval 型に変換します。
-      - [TO_DECADES](https://docs.pingcap.com/ja/tidbcloudlake/decades.md): 指定した数の 10 年（decade）を Interval 型に変換します。
+      - [TO_DECADES](https://docs.pingcap.com/ja/tidbcloudlake/decades.md): 指定した数の 10 年を Interval 型に変換します。
       - [TO_HOURS](https://docs.pingcap.com/ja/tidbcloudlake/hours.md): 指定した時間数を Interval 型に変換します。
       - [TO_MICROSECONDS](https://docs.pingcap.com/ja/tidbcloudlake/microseconds.md): 指定したマイクロ秒数を Interval 型に変換します。
       - [TO_MILLENNIA](https://docs.pingcap.com/ja/tidbcloudlake/millennia.md): 指定した千年紀数を Interval 型に変換します。
@@ -812,7 +813,7 @@
       - [UNHEX](https://docs.pingcap.com/ja/tidbcloudlake/unhex.md): 文字列引数 str に対して、UNHEX(str) は引数内の各文字ペアを16進数として解釈し、その数値が表すバイトに変換します。戻り値はバイナリ文字列です。
       - [UPPER](https://docs.pingcap.com/ja/tidbcloudlake/upper.md): すべての文字を大文字に変換した文字列を返します。
     - 集計関数
-      - [概要](https://docs.pingcap.com/ja/tidbcloudlake/aggregate-functions.md): このページでは、TiDB Cloud Lake の集計関数について、機能別に整理して包括的に紹介します。参照しやすいように構成されています。
+      - [概要](https://docs.pingcap.com/ja/tidbcloudlake/aggregate-functions.md): このページでは、TiDB Cloud Lake の集計関数について、参照しやすいよう機能別に整理して包括的に紹介します。
       - [ANY_VALUE](https://docs.pingcap.com/ja/tidbcloudlake/any-value.md): 集計関数。
       - [APPROX_COUNT_DISTINCT](https://docs.pingcap.com/ja/tidbcloudlake/approx-count-distinct.md): HyperLogLog アルゴリズムを使用して、データセット内の異なる値の数を推定します。
       - [ARG_MAX](https://docs.pingcap.com/ja/tidbcloudlake/arg-max.md): 最大の val 値に対応する arg 値を計算します。val の最大値に対して arg の値が複数ある場合は、最初に見つかった値を返します。
@@ -827,8 +828,8 @@
       - [COUNT_IF](https://docs.pingcap.com/ja/tidbcloudlake/count-if.md): 接尾辞 `_IF` は任意の集計関数名の末尾に追加できます。この場合、集計関数は追加の引数、つまり条件を受け取ります。
       - [COVAR_POP](https://docs.pingcap.com/ja/tidbcloudlake/covar-pop.md): 数値ペアの集合の母共分散を返します。
       - [COVAR_SAMP](https://docs.pingcap.com/ja/tidbcloudlake/covar-samp.md): 2 つのデータカラムの標本共分散 (Σ((x - x̅)(y - y̅)) / (n - 1)) を返します。
-      - [GROUP_ARRAY_MOVING_AVG](https://docs.pingcap.com/ja/tidbcloudlake/group-array-moving-avg.md): GROUP_ARRAY_MOVING_AVG 関数は、入力値の移動平均を計算します。この関数は、ウィンドウサイズをパラメータとして受け取ることができます。指定しない場合、ウィンドウサイズは入力値の数と同じになります。
-      - [GROUP_ARRAY_MOVING_SUM](https://docs.pingcap.com/ja/tidbcloudlake/group-array-moving-sum.md): GROUP_ARRAY_MOVING_SUM 関数は、入力値の移動合計を計算します。この関数は、ウィンドウサイズをパラメータとして受け取ることができます。指定しない場合、ウィンドウサイズは入力値の数と同じになります。
+      - [GROUP_ARRAY_MOVING_AVG](https://docs.pingcap.com/ja/tidbcloudlake/group-array-moving-avg.md): GROUP_ARRAY_MOVING_AVG 関数は、入力値の移動平均を計算します。この関数は、ウィンドウサイズをパラメーターとして受け取れます。指定しない場合、ウィンドウサイズは入力値の数と同じになります。
+      - [GROUP_ARRAY_MOVING_SUM](https://docs.pingcap.com/ja/tidbcloudlake/group-array-moving-sum.md): GROUP_ARRAY_MOVING_SUM 関数は、入力値の移動合計を計算します。この関数は、ウィンドウサイズをパラメーターとして受け取れます。指定しない場合、ウィンドウサイズは入力値の数と同じになります。
       - [GROUP_CONCAT](https://docs.pingcap.com/ja/tidbcloudlake/group-concat.md): LISTAGG のエイリアス。
       - [HISTOGRAM](https://docs.pingcap.com/ja/tidbcloudlake/histogram.md): 「equal height」バケット戦略を使用してデータ分布のヒストグラムを生成します。
       - [JSON_ARRAY_AGG](https://docs.pingcap.com/ja/tidbcloudlake/json-array-agg.md): NULL をスキップしながら値を JSON 配列に変換します。
@@ -926,7 +927,7 @@
       - [HAVERSINE](https://docs.pingcap.com/ja/tidbcloudlake/haversine.md): Haversine の公式を使用して、地球表面上の 2 点間の大円距離をキロメートル単位で計算します。2 点は緯度と経度を度単位で指定します。
       - [POINT_IN_ELLIPSES](https://docs.pingcap.com/ja/tidbcloudlake/point-in-ellipses.md): 点が指定されたいずれかの楕円の内側にある場合は 1 を返し、それ以外の場合は 0 を返します。
       - [POINT_IN_POLYGON](https://docs.pingcap.com/ja/tidbcloudlake/point-in-polygon.md): 複数の点を結んで形成される多角形の内側に、指定した点が含まれるかどうかを計算します。多角形は、座標の組を出現順に結んでできる閉じた図形です。座標の組の順序を変更すると、異なる図形になる場合があります。
-      - [ST_AREA](https://docs.pingcap.com/ja/tidbcloudlake/st-area.md): GEOMETRY または GEOGRAPHY オブジェクトの面積を返します。GEOMETRY 入力の場合、この関数は shoelace formula に基づく平面面積を使用します。GEOGRAPHY 入力の場合、この関数は Karney (2013) で説明されている手法を使用して、地球の楕円体モデル上の測地面積を計測します。
+      - [ST_AREA](https://docs.pingcap.com/ja/tidbcloudlake/st-area.md): GEOMETRY または GEOGRAPHY オブジェクトの面積を返します。GEOMETRY 入力の場合、この関数は座標法に基づく平面面積を使用します。GEOGRAPHY 入力の場合、この関数は Karney (2013) で説明されている手法を使用して、地球の楕円体モデル上の測地面積を計測します。
       - [ST_ASBINARY](https://docs.pingcap.com/ja/tidbcloudlake/st-asbinary.md): ST_ASWKB のエイリアス。
       - [ST_ASEWKB](https://docs.pingcap.com/ja/tidbcloudlake/st-asewkb.md): GEOMETRY または GEOGRAPHY オブジェクトを EWKB(extended well-known-binary) 形式の表現に変換します。
       - [ST_ASEWKT](https://docs.pingcap.com/ja/tidbcloudlake/st-asewkt.md): GEOMETRY または GEOGRAPHY オブジェクトを EWKT(extended well-known-text) 形式の表現に変換します。
@@ -993,7 +994,7 @@
       - [ST_POINTN](https://docs.pingcap.com/ja/tidbcloudlake/st-pointn.md): LineString 内の指定したインデックスにある Point を返します。
       - [ST_POLYGON](https://docs.pingcap.com/ja/tidbcloudlake/st-polygon.md): ST_MAKEPOLYGON のエイリアス。
       - [ST_SETSRID](https://docs.pingcap.com/ja/tidbcloudlake/st-setsrid.md): SRID（空間参照系識別子）が指定した値に設定された GEOMETRY オブジェクトを返します。この関数は、オブジェクトの座標に影響を与えずに SRID のみを変更します。新しい SRS（空間参照系）に合わせて座標も変更する必要がある場合は、代わりに ST_TRANSFORM を使用してください。
-      - [ST_SIMPLIFY](https://docs.pingcap.com/ja/tidbcloudlake/st-simplify.md): 指定した許容値以内で結果の辺までの距離に収まる頂点を削除し、GEOMETRY オブジェクトを単純化したバージョンを返します。Ramer-Douglas-Peucker アルゴリズムを使用します。
+      - [ST_SIMPLIFY](https://docs.pingcap.com/ja/tidbcloudlake/st-simplify.md): 結果の辺までの距離が指定した許容値以内である頂点を削除し、GEOMETRY オブジェクトを単純化したバージョンを返します。Ramer-Douglas-Peucker アルゴリズムを使用します。
       - [ST_SRID](https://docs.pingcap.com/ja/tidbcloudlake/st-srid.md): GEOMETRY または GEOGRAPHY オブジェクトの SRID（空間参照系識別子）を返します。
       - [ST_STARTPOINT](https://docs.pingcap.com/ja/tidbcloudlake/st-startpoint.md): LineString 内の最初の Point を返します。
       - [ST_SYMDIFFERENCE](https://docs.pingcap.com/ja/tidbcloudlake/st-symdifference.md): 2 つの GEOMETRY オブジェクトの重なっていない部分を返します。
@@ -1024,17 +1025,17 @@
         - [GET_BY_KEYPATH](https://docs.pingcap.com/ja/tidbcloudlake/get-by-keypath.md): キーパス文字列を使用して `VARIANT` からネストされた値を抽出します。`GET_BY_KEYPATH` は結果を `VARIANT` として返し、`GET_BY_KEYPATH_STRING` は `STRING` として返します。
         - [GET_IGNORE_CASE](https://docs.pingcap.com/ja/tidbcloudlake/get-ignore-case.md): OBJECT を含む VARIANT から、field_name によって値を抽出します。値は Variant として返されます。いずれかの引数が NULL の場合は NULL を返します。
         - [GET_PATH](https://docs.pingcap.com/ja/tidbcloudlake/get-path.md): `path_name` によって `VARIANT` から値を抽出します。値は `Variant` として返されます。いずれかの引数が `NULL` の場合は `NULL` を返します。
-        - [JQ](https://docs.pingcap.com/ja/tidbcloudlake/jq.md): JQ 関数は、Variant カラムに格納された JSON データに jq フィルタを適用できる、集合を返す SQL 関数です。この関数を使用すると、指定した jq フィルタを適用して JSON データを処理し、その結果を行の集合として返すことができます。
+        - [JQ](https://docs.pingcap.com/ja/tidbcloudlake/jq.md): JQ 関数は、Variant カラムに格納された JSON データに jq フィルターを適用できる、集合を返す SQL 関数です。この関数を使用すると、指定した jq フィルターを適用して JSON データを処理し、その結果を行の集合として返せます。
         - [JSON_ARRAY_ELEMENTS](https://docs.pingcap.com/ja/tidbcloudlake/json-array-elements.md): JSON 配列から要素を抽出し、結果セット内で個別の行として返します。JSON_ARRAY_ELEMENTS はネストされた配列を再帰的に展開せず、単一の要素として扱います。
         - [JSON_CONTAINS_IN_LEFT](https://docs.pingcap.com/ja/tidbcloudlake/json-contains-left.md): 2 つの VARIANT 値間の包含関係をテストします。
         - [JSON_EACH](https://docs.pingcap.com/ja/tidbcloudlake/json-each.md): JSON オブジェクトからキーと値のペアを抽出し、結果セット内で個々の行に分解します。各行は、入力 JSON 式から導出された個別のキーと値のペアを表します。
         - [JSON_EXISTS_KEY](https://docs.pingcap.com/ja/tidbcloudlake/json-exists-key.md): JSON オブジェクトに 1 つ以上のキーが含まれているかどうかを確認します。
         - [JSON_EXTRACT_PATH_TEXT](https://docs.pingcap.com/ja/tidbcloudlake/json-extract-path-text.md): `path_name` によって Json 文字列から値を抽出します。値は `String` として返されます。いずれかの引数が `NULL` の場合は `NULL` を返します。この関数は `to_varchar(GET_PATH(PARSE_JSON(JSON), PATH_NAME))` と同等です。
         - [JSON_PATH_EXISTS](https://docs.pingcap.com/ja/tidbcloudlake/json-path-exists.md): JSON データ内に指定したパスが存在するかどうかを確認します。
-        - [JSON_PATH_MATCH](https://docs.pingcap.com/ja/tidbcloudlake/json-path-match.md): 指定した JSON パス式が JSON データ内の特定の条件に一致するかどうかを確認します。`@@` 演算子はこの関数と同義であることに注意してください。詳細は JSON Operators を参照してください。
-        - [JSON_PATH_QUERY](https://docs.pingcap.com/ja/tidbcloudlake/json-path-query.md): 指定した JSON 値に対して、JSON path によって返されるすべての JSON 項目を取得します。
+        - [JSON_PATH_MATCH](https://docs.pingcap.com/ja/tidbcloudlake/json-path-match.md): 指定した JSON パス式が JSON データ内の特定の条件に一致するかどうかを確認します。`@@` 演算子はこの関数と同義であることに注意してください。詳細は JSON 演算子を参照してください。
+        - [JSON_PATH_QUERY](https://docs.pingcap.com/ja/tidbcloudlake/json-path-query.md): 指定した JSON 値に対して、JSON パスによって返されるすべての JSON 項目を取得します。
         - [JSON_PATH_QUERY_ARRAY](https://docs.pingcap.com/ja/tidbcloudlake/json-path-query-array.md): 指定した JSON 値に対して JSON パスが返すすべての JSON 項目を取得し、結果を配列にラップします。
-        - [JSON_PATH_QUERY_FIRST](https://docs.pingcap.com/ja/tidbcloudlake/json-path-query-first.md): 指定した JSON 値に対して、JSON path が返す最初の JSON 項目を取得します。
+        - [JSON_PATH_QUERY_FIRST](https://docs.pingcap.com/ja/tidbcloudlake/json-path-query-first.md): 指定した JSON 値に対して、JSON パスが返す最初の JSON 項目を取得します。
         - [JSON_PRETTY](https://docs.pingcap.com/ja/tidbcloudlake/json-pretty.md): JSON データを整形し、より読みやすく見やすい形式にします。視覚的に分かりやすくするために、JSON データにインデント、改行、その他の書式設定を自動的に追加します。
         - [JSON_STRIP_NULLS](https://docs.pingcap.com/ja/tidbcloudlake/json-strip-nulls.md): JSON オブジェクトから null 値を持つすべてのプロパティを削除します。
         - [JSON_TO_STRING](https://docs.pingcap.com/ja/tidbcloudlake/json-to-string.md): TO_STRING のエイリアス。
@@ -1056,7 +1057,7 @@
         - [ARRAY_COUNT](https://docs.pingcap.com/ja/tidbcloudlake/array-count.md): 配列内の非NULL要素をカウントします。
         - [ARRAY_DISTINCT](https://docs.pingcap.com/ja/tidbcloudlake/array-distinct.md): JSON 配列から重複する要素を削除し、重複のない要素のみを含む配列を返します。
         - [ARRAY_EXCEPT](https://docs.pingcap.com/ja/tidbcloudlake/array-except.md): 2 番目の JSON 配列に存在しない、1 番目の JSON 配列の要素を含む新しい JSON 配列を返します。
-        - [ARRAY_FILTER](https://docs.pingcap.com/ja/tidbcloudlake/array-filter.md): 指定した Lambda 式に基づいて JSON 配列から要素をフィルタリングし、条件を満たす要素のみを返します。Lambda 式の詳細については、Lambda Expressions を参照してください。
+        - [ARRAY_FILTER](https://docs.pingcap.com/ja/tidbcloudlake/array-filter.md): 指定した Lambda 式に基づいて JSON 配列から要素をフィルタリングし、条件を満たす要素のみを返します。Lambda 式の詳細については、ラムダ式を参照してください。
         - [ARRAY_FLATTEN](https://docs.pingcap.com/ja/tidbcloudlake/array-flatten.md): ネストされた配列を単一の次元の配列にフラット化します。
         - [ARRAY_GENERATE_RANGE](https://docs.pingcap.com/ja/tidbcloudlake/array-generate-range.md): 開始値と終了値の間にある、等間隔の整数からなる配列を構築します。`end` の値は範囲に含まれません。
         - [ARRAY_GET](https://docs.pingcap.com/ja/tidbcloudlake/array-get.md): GET のエイリアス。
@@ -1069,7 +1070,7 @@
         - [ARRAY_MIN](https://docs.pingcap.com/ja/tidbcloudlake/array-min.md): 配列内の最小の数値を返します。`NULL` 要素はスキップされ、非数値の値があるとエラーになります。
         - [ARRAY_OVERLAP](https://docs.pingcap.com/ja/tidbcloudlake/array-overlap.md): 2 つの JSON 配列に重複があるかどうかを確認し、共通要素がある場合は true を返し、ない場合は false を返します。
         - [ARRAY_PREPEND](https://docs.pingcap.com/ja/tidbcloudlake/array-prepend.md): 配列の先頭に要素を追加します。
-        - [ARRAY_REDUCE](https://docs.pingcap.com/ja/tidbcloudlake/array-reduce.md): 指定した Lambda 式を適用して JSON 配列を単一の値に縮約します。Lambda 式の詳細については、Lambda Expressions を参照してください。
+        - [ARRAY_REDUCE](https://docs.pingcap.com/ja/tidbcloudlake/array-reduce.md): 指定した Lambda 式を適用して JSON 配列を単一の値に縮約します。Lambda 式の詳細については、ラムダ式を参照してください。
         - [ARRAY_REMOVE](https://docs.pingcap.com/ja/tidbcloudlake/array-remove.md): 配列から要素のすべての出現を削除します。
         - [ARRAY_REMOVE_FIRST](https://docs.pingcap.com/ja/tidbcloudlake/array-remove-first.md): 配列から要素の最初の出現を削除します。
         - [ARRAY_REMOVE_LAST](https://docs.pingcap.com/ja/tidbcloudlake/array-remove-last.md): 配列から要素の最後の出現を削除します。
@@ -1082,7 +1083,7 @@
         - [ARRAY_STDDEV_SAMP](https://docs.pingcap.com/ja/tidbcloudlake/array-stddev-samp.md): 数値配列の値の標本標準偏差を計算します。`NULL` 項目は無視され、非数値エントリがあるとエラーになります。
         - [ARRAY_SUM](https://docs.pingcap.com/ja/tidbcloudlake/array-sum.md): 配列内の数値要素を合計します。`NULL` 項目はスキップされ、数値以外の値はエラーになります。
         - [ARRAY_TO_STRING](https://docs.pingcap.com/ja/tidbcloudlake/array-to-string.md): 配列の文字列要素を区切り文字で連結して、1 つの文字列にします。`NULL` 要素はスキップされます。
-        - [JSON_ARRAY_TRANSFORM](https://docs.pingcap.com/ja/tidbcloudlake/json-array-transform.md): 指定した変換 Lambda 式を使用して、JSON 配列の各要素を変換します。Lambda 式の詳細については、Lambda Expressions を参照してください。
+        - [JSON_ARRAY_TRANSFORM](https://docs.pingcap.com/ja/tidbcloudlake/json-array-transform.md): 指定した変換ラムダ式を使用して、JSON 配列の各要素を変換します。ラムダ式の詳細については、ラムダ式を参照してください。
         - [ARRAY_UNIQUE](https://docs.pingcap.com/ja/tidbcloudlake/array-unique.md): 配列内の一意な要素数を返します。
         - [ARRAYS_ZIP](https://docs.pingcap.com/ja/tidbcloudlake/arrays-zip.md): 複数の配列を 1 つの配列タプルにマージします。
         - [CONTAINS](https://docs.pingcap.com/ja/tidbcloudlake/contains.md): 配列に特定の要素が含まれているかどうかを確認します。
@@ -1125,8 +1126,8 @@
       - 型述語
         - [型述語関数](https://docs.pingcap.com/ja/tidbcloudlake/type-predicate-functions.md): このセクションでは、TiDB Cloud Lake の型述語関数に関するリファレンス情報を提供します。これらの関数により、JSON 値の型チェック、検証、および変換が可能になります。
         - [IS_ARRAY](https://docs.pingcap.com/ja/tidbcloudlake/is-array.md): 入力値が JSON 配列かどうかを確認します。JSON 配列は ARRAY データ型と同じではないことに注意してください。JSON 配列は JSON で一般的に使用されるデータ構造で、角括弧 [] で囲まれた順序付きの値のコレクションを表します。文字列、数値、ブール値、オブジェクト、null など、さまざまなデータ型を整理および交換するための柔軟な形式です。
-        - [IS_BOOLEAN](https://docs.pingcap.com/ja/tidbcloudlake/is-boolean.md): 入力された JSON 値が boolean かどうかをチェックします。
-        - [IS_FLOAT](https://docs.pingcap.com/ja/tidbcloudlake/is-float.md): 入力された JSON 値が float かどうかを確認します。
+        - [IS_BOOLEAN](https://docs.pingcap.com/ja/tidbcloudlake/is-boolean.md): 入力された JSON 値がブール値かどうかをチェックします。
+        - [IS_FLOAT](https://docs.pingcap.com/ja/tidbcloudlake/is-float.md): 入力された JSON 値が浮動小数点数かどうかを確認します。
         - [IS_INTEGER](https://docs.pingcap.com/ja/tidbcloudlake/is-integer.md): 入力された JSON 値が整数かどうかを確認します。
         - [IS_NULL_VALUE](https://docs.pingcap.com/ja/tidbcloudlake/is-null-value.md): 入力値が JSON null かどうかを確認します。この関数は SQL NULL ではなく、JSON null を判定することに注意してください。値が SQL NULL かどうかを確認するには、IS_NULL を使用します。
         - [IS_OBJECT](https://docs.pingcap.com/ja/tidbcloudlake/is-object.md): 入力値が JSON オブジェクトかどうかを確認します。
@@ -1140,9 +1141,10 @@
       - [VECTOR_NORM](https://docs.pingcap.com/ja/tidbcloudlake/vector-norm.md): ベクトルの長さまたは大きさを表す、ベクトルの L2 ノルム（ユークリッドノルム）を計算します。
       - [ベクトル関数](https://docs.pingcap.com/ja/tidbcloudlake/vector-functions.md): TiDB Cloud Lake におけるベクトル演算と分析のためのベクトル関数。
     - ハッシュ関数
+      - [概要](https://docs.pingcap.com/ja/tidbcloudlake/hash-functions.md): このページでは、TiDB Cloud Lake のハッシュ関数について、機能別に整理して包括的に紹介します。
       - [BLAKE3](https://docs.pingcap.com/ja/tidbcloudlake/blake.md): 文字列に対して BLAKE3 256-bit チェックサムを計算します。値は 64 桁の16進数文字列として返され、引数が NULL の場合は NULL が返されます。
+      - [BUCKET](https://docs.pingcap.com/ja/tidbcloudlake/bucket.md): サポートされている値を、固定数のハッシュバケットのいずれかにマッピングします。
       - [CITY64WITHSEED](https://docs.pingcap.com/ja/tidbcloudlake/city-withseed.md): 文字列に対して City64WithSeed の 64 ビットハッシュを計算します。
-      - [ハッシュ関数](https://docs.pingcap.com/ja/tidbcloudlake/hash-functions.md): このページでは、TiDB Cloud Lake の Hash 関数について、機能別に整理して包括的に紹介します。
       - [MD5](https://docs.pingcap.com/ja/tidbcloudlake/md.md): 文字列の MD5 128 ビットチェックサムを計算します。値は 32 桁の 16 進数文字列として返され、引数が NULL の場合は NULL が返されます。
       - [SHA](https://docs.pingcap.com/ja/tidbcloudlake/sha.md): RFC 3174（Secure Hash Algorithm）で説明されているとおり、文字列の SHA-1 160-bit チェックサムを計算します。値は 40 桁の 16 進数文字列として返されます。引数が NULL の場合は NULL を返します。
       - [SHA1](https://docs.pingcap.com/ja/tidbcloudlake/sha-sql.md): SHA のエイリアス。
@@ -1168,7 +1170,7 @@
     - コンテキスト関数
       - [CONNECTION_ID](https://docs.pingcap.com/ja/tidbcloudlake/connection-id.md): 現在の接続の接続 ID を返します。
       - [CURRENT_CATALOG](https://docs.pingcap.com/ja/tidbcloudlake/current-catalog.md): セッションで現在使用中のカタログ名を返します。
-      - [CURRENT_USER](https://docs.pingcap.com/ja/tidbcloudlake/current-user.md): サーバーが現在のクライアントを認証するために使用したアカウントの、ユーザー名とホスト名の組み合わせを返します。このアカウントによって、あなたのアクセス権限が決まります。戻り値は utf8 文字セットの文字列です。
+      - [CURRENT_USER](https://docs.pingcap.com/ja/tidbcloudlake/current-user.md): サーバーが現在のクライアントを認証するために使用したアカウントの、ユーザー名とホスト名の組み合わせを返します。このアカウントによって、アクセス権限が決まります。戻り値は utf8 文字セットの文字列です。
       - [DATABASE](https://docs.pingcap.com/ja/tidbcloudlake/database-function.md): 現在選択されているデータベースの名前を返します。データベースが選択されていない場合、この関数は default を返します。
       - [コンテキスト関数](https://docs.pingcap.com/ja/tidbcloudlake/context-functions.md): このページでは、TiDB Cloud Lake のコンテキスト関連の関数に関するリファレンス情報を提供します。これらの関数は、現在のセッション、データベース、またはシステムコンテキストに関する情報を返します。
       - [LAST_QUERY_ID](https://docs.pingcap.com/ja/tidbcloudlake/last-query-id.md): 順序に基づいて現在のセッション内のクエリ ID を返します。
@@ -1181,9 +1183,9 @@
       - [FUSE_SEGMENT](https://docs.pingcap.com/ja/tidbcloudlake/fuse-segment.md): 指定したテーブルスナップショットのセグメント情報を返します。TiDB Cloud Lake におけるセグメントについて詳しくは、Snapshot、Segment、Block とは何か？ を参照してください。
       - [FUSE_SNAPSHOT](https://docs.pingcap.com/ja/tidbcloudlake/fuse-snapshot.md): テーブルのスナップショット情報を返します。TiDB Cloud Lake におけるスナップショットについて詳しくは、「Snapshot、Segment、Block とは何か？」を参照してください。
       - [FUSE_STATISTIC](https://docs.pingcap.com/ja/tidbcloudlake/fuse-statistic.md): この関数は非推奨です。テーブル統計を表示するには、代わりに SHOW STATISTICS を使用してください。
-      - [FUSE_TAG](https://docs.pingcap.com/ja/tidbcloudlake/fuse-tag.md): テーブルのスナップショットタグを返します。スナップショットタグの詳細については、Snapshot Tags を参照してください。
+      - [FUSE_TAG](https://docs.pingcap.com/ja/tidbcloudlake/fuse-tag.md): テーブルのスナップショットタグを返します。スナップショットタグの詳細については、スナップショットタグを参照してください。
       - [FUSE_TIME_TRAVEL_SIZE](https://docs.pingcap.com/ja/tidbcloudlake/fuse-time-travel-size.md): テーブルの履歴データ（Time Travel 用）のストレージサイズを計算します。
-      - [FUSE_VIRTUAL_COLUMN](https://docs.pingcap.com/ja/tidbcloudlake/fuse-virtual-column.md): テーブルの最新または指定したスナップショットの仮想カラム情報を返します。詳細は、Virtual Column を参照してください。
+      - [FUSE_VIRTUAL_COLUMN](https://docs.pingcap.com/ja/tidbcloudlake/fuse-virtual-column.md): テーブルの最新または指定したスナップショットの仮想カラム情報を返します。詳細は、仮想カラムを参照してください。
       - [システム関数](https://docs.pingcap.com/ja/tidbcloudlake/system-functions-sql.md): このページでは、TiDB Cloud Lake のシステム関連関数のリファレンス情報を提供します。これらの関数は、TiDB Cloud Lake デプロイメントの内部ストレージおよびパフォーマンスに関する側面を分析および監視するのに役立ちます。
     - テーブル関数
       - [概要](https://docs.pingcap.com/ja/tidbcloudlake/table-functions.md): このページでは、TiDB Cloud Lake のテーブル関数に関するリファレンス情報を提供します。テーブル関数は、行の集合（テーブルに類似）を返し、クエリの FROM 句で使用できます。
@@ -1193,23 +1195,23 @@
       - [GENERATE_SERIES](https://docs.pingcap.com/ja/tidbcloudlake/generate-series.md): 指定した開始点から別の指定した終了点まで、必要に応じて増分値を指定してデータセットを生成します。GENERATE_SERIES 関数は、以下のデータ型で動作します。
       - [FLATTEN](https://docs.pingcap.com/ja/tidbcloudlake/flatten.md): ネストされた JSON または配列データを表形式に変換し、各要素またはフィールドを個別の行として表します。
       - [SYSTEM$FUSE_AMEND](https://docs.pingcap.com/ja/tidbcloudlake/system-fuse-amend.md): S3互換オブジェクトストレージからテーブルデータを復旧します。
-      - [FUSE_VACUUM_TEMPORARY_TABLE](https://docs.pingcap.com/ja/tidbcloudlake/fuse-vacuum-temporary-table.md): 一時テーブルは通常、セッション終了時に自動的にクリーンアップされます（詳細は CREATE TEMP TABLE を参照）。ただし、query node のクラッシュや異常なセッション終了などのイベントにより、この処理が失敗し、孤立した一時ファイルが残ることがあります。
+      - [FUSE_VACUUM_TEMPORARY_TABLE](https://docs.pingcap.com/ja/tidbcloudlake/fuse-vacuum-temporary-table.md): 一時テーブルは通常、セッション終了時に自動的にクリーンアップされます（詳細は CREATE TEMP TABLE を参照）。ただし、クエリノードのクラッシュや異常なセッション終了などのイベントにより、この処理が失敗し、孤立した一時ファイルが残ることがあります。
       - [GET_LINEAGE](https://docs.pingcap.com/ja/tidbcloudlake/get-lineage.md): テーブル、ビュー、stage、またはカラムの上流または下流のリネージを返します。返される各行は、リネージパス内の 1 つのソースからターゲットへの関係を表します。
       - [ICEBERG_MANIFEST](https://docs.pingcap.com/ja/tidbcloudlake/iceberg-manifest.md): Iceberg テーブルの manifest ファイルに関するメタデータ（ファイルパス、パーティションの詳細、スナップショットとの関連付けなど）を返します。
       - [ICEBERG_SNAPSHOT](https://docs.pingcap.com/ja/tidbcloudlake/iceberg-snapshot.md): データ変更、操作、要約統計情報など、Iceberg テーブルのスナップショットに関するメタデータを返します。
-      - [POLICY_REFERENCES](https://docs.pingcap.com/ja/tidbcloudlake/policy-references.md): セキュリティポリシー（Masking Policy または Row Access Policy）とテーブル/ビューの関連付けを返します。ポリシー名でクエリしてそのポリシーを使用しているすべてのテーブルを見つけることも、テーブル名でクエリしてそのテーブルに適用されているすべてのポリシーを見つけることもできます。
+      - [POLICY_REFERENCES](https://docs.pingcap.com/ja/tidbcloudlake/policy-references.md): セキュリティポリシー（マスキングポリシーまたは行アクセスポリシー）とテーブル/ビューの関連付けを返します。ポリシー名でクエリしてそのポリシーを使用しているすべてのテーブルを見つけることも、テーブル名でクエリしてそのテーブルに適用されているすべてのポリシーを見つけることもできます。
       - [RESULT_SCAN](https://docs.pingcap.com/ja/tidbcloudlake/result-scan.md): クエリ ID を使用して、以前のクエリのキャッシュされた結果を取得します。
       - [SYSTEM$SET_CACHE_CAPACITY](https://docs.pingcap.com/ja/tidbcloudlake/set-cache-capacity.md): 実行時に名前付きキャッシュの容量を調整します。
       - [SHOW_GRANTS](https://docs.pingcap.com/ja/tidbcloudlake/show-grants-sql.md): ロールに付与された権限、ユーザーへのロール割り当て、または特定のオブジェクトに対する権限を一覧表示します。
       - [SHOW_VARIABLES](https://docs.pingcap.com/ja/tidbcloudlake/show-variables-sql.md): すべてのセッション変数と、その名前、値、型などの詳細を表示します。
-      - [STREAM_STATUS](https://docs.pingcap.com/ja/tidbcloudlake/stream-status.md): 指定した stream のステータスに関する情報を提供し、`true` または `false` を取りうる単一カラムの結果 (`has_data`) を返します。
+      - [STREAM_STATUS](https://docs.pingcap.com/ja/tidbcloudlake/stream-status.md): 指定したストリームのステータスに関する情報を提供し、`true` または `false` を取りうる単一カラムの結果 (`has_data`) を返します。
       - [TAG_REFERENCES](https://docs.pingcap.com/ja/tidbcloudlake/tag-references.md): 指定したデータベースオブジェクトに割り当てられているすべてのタグを返します。
       - [TASK_HISTORY](https://docs.pingcap.com/ja/tidbcloudlake/task-history.md): 指定した変数に基づいてタスクの実行履歴を表示します。
     - シーケンス関数
       - [概要](https://docs.pingcap.com/ja/tidbcloudlake/sequence-functions-overview.md): このセクションでは、TiDB Cloud Lake のシーケンス関数に関するリファレンス情報を提供します。シーケンス関数を使用すると、一意で自動増分される数値を生成するシーケンスオブジェクトを操作できます。
       - [NEXTVAL](https://docs.pingcap.com/ja/tidbcloudlake/nextval.md): シーケンスから次の値を取得します。
     - データ匿名化関数
-      - [FEISTEL_OBFUSCATE](https://docs.pingcap.com/ja/tidbcloudlake/feistel-obfuscate.md): ビット長と値の濃度を保持したまま整数（例: ID や電話番号）を決定論的に難読化するため、テーブル結合が引き続き機能します。
+      - [FEISTEL_OBFUSCATE](https://docs.pingcap.com/ja/tidbcloudlake/feistel-obfuscate.md): ビット長と値の濃度を保持したまま整数（例: ID や電話番号）を決定的に難読化するため、テーブル結合が引き続き機能します。
       - [データ匿名化関数](https://docs.pingcap.com/ja/tidbcloudlake/data-anonymization-functions.md): データ匿名化とは、個人のプライバシーを保護するために、データセットから個人を特定できる情報（PII）を変更または削除するプロセスです。その目的は、分析、調査、テストにおけるデータの有用性を維持しながら、特定の個人に結び付けられないようにデータを変換することです。
       - [MARKOV_GENERATE](https://docs.pingcap.com/ja/tidbcloudlake/markov-generate.md): MARKOV_TRAIN で学習したモデルを使用してデータセットを匿名化します。
       - [OBFUSCATE](https://docs.pingcap.com/ja/tidbcloudlake/obfuscate.md): データセットの匿名化。これは簡易ツールであり、より複雑なシナリオでは、基盤となる関数 MARKOV_TRAIN、MARKOV_GENERATE、FEISTEL_OBFUSCATE を直接使用することを推奨します。
@@ -1231,8 +1233,8 @@
 - 一般リファレンス
   - [アーキテクチャ](https://docs.pingcap.com/ja/tidbcloudlake/tidb-cloud-lake-architecture.md): TiDB Cloud Lake のアーキテクチャ。
   - 実装の詳細解説
-    - [Fuse Engine](https://docs.pingcap.com/ja/tidbcloudlake/how-fuse-engine-works.md): Fuse Engine は TiDB Cloud Lake の中核となるストレージエンジンであり、クラウドオブジェクトストレージ上でペタバイト規模のデータを効率的に管理できるよう最適化されています。デフォルトでは、TiDB Cloud Lake で作成されたテーブルは自動的にこのエンジン (ENGINE=FUSE) を使用します。Git に着想を得たスナップショットベースの設計により、強力なデータバージョニング機能 (Time Travel など) を実現し、高度な pruning と indexing によって高いクエリ性能を提供します。
-    - [オプティマイザ](https://docs.pingcap.com/ja/tidbcloudlake/how-optimizer-works.md): TiDB Cloud Lake のクエリオプティマイザは、SQL テキストを実行可能なプランへ変換する一連の変換を統括します。オプティマイザはクエリの抽象表現を構築し、リアルタイム統計で補強し、ルールベースの書き換えを適用し、結合の代替案を探索し、最後に最もコストの低い物理演算子を選択します。
+    - [Fuse Engine](https://docs.pingcap.com/ja/tidbcloudlake/how-fuse-engine-works.md): Fuse Engine は TiDB Cloud Lake の中核となるストレージエンジンであり、クラウドオブジェクトストレージ上でペタバイト規模のデータを効率的に管理できるよう最適化されています。デフォルトでは、TiDB Cloud Lake で作成されたテーブルは自動的にこのエンジン (ENGINE=FUSE) を使用します。Git に着想を得たスナップショットベースの設計により、強力なデータバージョニング機能 (Time Travel など) を実現し、高度なプルーニングとインデックス作成によって高いクエリ性能を提供します。
+    - [オプティマイザー](https://docs.pingcap.com/ja/tidbcloudlake/how-optimizer-works.md): TiDB Cloud Lake のクエリオプティマイザーは、SQL テキストを実行可能なプランへ変換する一連の変換を統括します。オプティマイザーはクエリの抽象表現を構築し、リアルタイム統計で補強し、ルールベースの書き換えを適用し、結合の代替案を探索し、最後に最もコストの低い物理演算子を選択します。
     - [JSON](https://docs.pingcap.com/ja/tidbcloudlake/how-json-variant-works.md): TiDB Cloud Lake は、ネイティブなバイナリレイアウトと自動 JSON インデックスを組み合わせることで JSON 分析を再構築し、半構造化データを第一級のカラムのように扱えるようにします。
     - [データ共有](https://docs.pingcap.com/ja/tidbcloudlake/how-data-sharing-works.md): 異なるチームは、同じデータの異なる部分を必要とします。従来のソリューションではデータを何度もコピーする必要があり、コストが高く、管理も困難です。
   - [エディション](https://docs.pingcap.com/ja/tidbcloudlake/editions.md): TiDB Cloud Lake には Personal、Business、Dedicated の 3 つのエディションがあり、幅広いニーズに対応し、さまざまなユースケースで最適なパフォーマンスを確保できるよう選択できます。

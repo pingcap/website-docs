@@ -42,6 +42,7 @@
   - Resource Pools
     - [Create a Resource Pool](https://docs.pingcap.com/tidbcloud/create-resource-pool-byoc.md): Learn how to create a resource pool for TiDB Cloud BYOC.
     - [Manage Resource Pools](https://docs.pingcap.com/tidbcloud/manage-resource-pools-byoc.md): Learn how to view and manage resource pools for TiDB Cloud BYOC.
+    - [Pause or Resume a Resource Pool](https://docs.pingcap.com/tidbcloud/pause-or-resume-byoc-resource-pool.md): Learn how to pause and resume a TiDB Cloud BYOC resource pool, understand the seven-day automatic resume limit, and review billing and restrictions.
 - Manage Instances
   - [Create a TiDB Cloud BYOC Instance](https://docs.pingcap.com/tidbcloud/create-tidb-instance-byoc.md): Learn how to create a TiDB Cloud BYOC instance.
   - Connect to Your TiDB Cloud BYOC Instance
@@ -66,6 +67,7 @@
     - [Built-in Metrics](https://docs.pingcap.com/tidbcloud/built-in-monitoring-premium.md): Learn how to view TiDB Cloud Premium built-in metrics and understand the meanings of these metrics.
     - [Statement Insight](https://docs.pingcap.com/tidbcloud/statement-insight.md): Learn how to use Statement Insight to analyze historical RU consumption, latency, and execution counts by DB user, DB, table, SQL type, or SQL digest, and to build RU and performance baselines for your TiDB Cloud instances. ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
     - [Built-in Alerting](https://docs.pingcap.com/tidbcloud/monitor-built-in-alerting.md): Learn how to monitor your TiDB Cloud resource by getting alert notifications from TiDB Cloud.
+    - [Integrate with Prometheus and Grafana](https://docs.pingcap.com/tidbcloud/metrics-integration.md): Learn how to connect Grafana to your TiDB Cloud BYOC metrics endpoint and import dashboards to monitor instances and resource pools.
     - Subscribe to Alert Notifications
       - [Subscribe via Email](https://docs.pingcap.com/tidbcloud/monitor-alert-email.md): Learn how to monitor TiDB by getting alert notifications via Email.
       - [Subscribe via Slack](https://docs.pingcap.com/tidbcloud/monitor-alert-slack.md): Learn how to monitor your TiDB cluster by getting alert notifications via Slack.
@@ -159,7 +161,7 @@
 - Security
   - [Security Overview](https://docs.pingcap.com/tidbcloud/security-overview.md): Learn about the comprehensive security framework of TiDB Cloud, including identity management, network isolation, data protection, access control, and auditing.
   - Identity Access Control
-    - [Password Authentication](https://docs.pingcap.com/tidbcloud/tidb-cloud-password-authentication.md): Learn how to manage passwords and enable multi-factor authentication (MFA) in the TiDB Cloud console.
+    - [Password Authentication](https://docs.pingcap.com/tidbcloud/tidb-cloud-password-authentication.md): Learn how to manage passwords, configure personal multi-factor authentication (MFA), and enforce organization-level MFA in TiDB Cloud.
     - [Standard SSO Authentication](https://docs.pingcap.com/tidbcloud/tidb-cloud-sso-authentication.md): Learn how to log in to the TiDB Cloud console via your Google, GitHub, or Microsoft account.
     - [Organization SSO Authentication](https://docs.pingcap.com/tidbcloud/tidb-cloud-org-sso-authentication.md): Learn how to log in to the TiDB Cloud console via your customized organization authentication.
     - [Identity Access Management](https://docs.pingcap.com/tidbcloud/manage-user-access.md): Learn how to manage identity access in TiDB Cloud.
@@ -167,7 +169,6 @@
   - Network Access Control
     - [Configure an IP Access List](https://docs.pingcap.com/tidbcloud/configure-ip-access-list-premium.md): Learn how to configure IP addresses that are allowed to access your TiDB Cloud Premium or TiDB Cloud BYOC instance.
     - [Connect via Private Endpoint with AWS](https://docs.pingcap.com/tidbcloud/connect-to-premium-via-aws-private-endpoint.md): Learn how to connect to your TiDB Cloud Premium or TiDB Cloud BYOC instance via private endpoint with AWS.
-    - [Connect via Private Endpoint with Alibaba Cloud](https://docs.pingcap.com/tidbcloud/connect-to-premium-via-alibaba-cloud-private-endpoint.md): Learn how to connect to your TiDB Cloud Premium instance via a private endpoint on Alibaba Cloud.
     - [TLS Connections to TiDB Cloud](https://docs.pingcap.com/tidbcloud/tidb-cloud-tls-connect-to-premium.md): Introduce TLS connections in TiDB Cloud Premium.
   - Data Access Control
     - [User-Controlled Log Redaction](https://docs.pingcap.com/tidbcloud/tidb-cloud-log-redaction.md): Learn how to enable or disable user-controlled log redaction in TiDB Cloud to manage the visibility of sensitive data in execution logs.

@@ -28,9 +28,9 @@
 - セキュリティ
   - [セキュリティ概要](https://docs.pingcap.com/ja/tidbcloud/security-overview.md): TiDB Cloudの包括的なセキュリティフレームワークについて学びましょう。これには、ID管理、ネットワーク分離、データ保護、アクセス制御、監査などが含まれます。
   - ID とアクセス制御
-    - [パスワード認証](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-password-authentication.md): TiDB Cloudコンソールでパスワードを管理し、多要素認証 (MFA) を有効にする方法を学習します。
+    - [パスワード認証](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-password-authentication.md): TiDB Cloudでパスワードを管理し、個人の多要素認証 (MFA) を設定し、組織レベルの MFA を適用する方法を学習します。
     - [標準SSO認証](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-sso-authentication.md): Google、GitHub、または Microsoft アカウントを使用してTiDB Cloudコンソールにログインする方法を学びます。
-    - [Cloud Organization SSO認証](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-org-sso-authentication.md): カスタマイズされた組織認証を使用してTiDB Cloudコンソールにログインする方法を学習します。
+    - [組織のSSO認証](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-org-sso-authentication.md): カスタマイズされた組織認証を使用してTiDB Cloudコンソールにログインする方法を学習します。
     - [IDアクセス管理](https://docs.pingcap.com/ja/tidbcloud/manage-user-access.md): TiDB Cloudで ID アクセスを管理する方法を学びましょう。
     - [OAuth 2.0](https://docs.pingcap.com/ja/tidbcloud/oauth2.md): TiDB Cloudで OAuth 2.0 を使用する方法について説明します。
   - ネットワークアクセス制御
@@ -44,7 +44,7 @@
   - [概要](https://docs.pingcap.com/ja/tidbcloud/pg-extensions-overview.md): PostgreSQL 互換の TiDB Cloud Starter でサポートされる PostgreSQL 拡張機能と組み込み機能について説明します。
   - [ベクトル検索](https://docs.pingcap.com/ja/tidbcloud/pg-vector-search.md): PostgreSQL 互換の TiDB Cloud Starter で、埋め込みの保存、類似検索の実行、HNSW インデックスの作成を行う方法を学びます。
   - [全文検索](https://docs.pingcap.com/ja/tidbcloud/pg-full-text-search.md): PostgreSQL 互換の TiDB Cloud Starter で全文検索を使用する方法を学びます。
-  - [Parquet データをインポート](https://docs.pingcap.com/ja/tidbcloud/pg-parquet-import.md): PostgreSQL 互換の TiDB Cloud Starter に Parquet データをクエリおよびインポートする方法を学びます。
+  - [Parquet データをインポートする](https://docs.pingcap.com/ja/tidbcloud/pg-parquet-import.md): PostgreSQL 互換の TiDB Cloud Starter に Parquet データをクエリおよびインポートする方法を学びます。
 - SQL リファレンス
   - [概要](https://docs.pingcap.com/ja/tidbcloud/pg-sql-reference-overview.md): PostgreSQL 互換の TiDB Cloud Starter でサポートされる基本的な SQL 文について説明します。
   - [DDL](https://docs.pingcap.com/ja/tidbcloud/pg-ddl.md): PostgreSQL 互換の TiDB Cloud Starter でサポートされる PostgreSQL のデータ定義言語の文について説明します。
@@ -54,7 +54,7 @@
   - [高度な SQL](https://docs.pingcap.com/ja/tidbcloud/pg-advanced-sql.md): PostgreSQL互換のTiDB Cloud StarterにおけるPL/pgSQL、トリガー、シーケンス、カスタム型、照合順序について学びます。
   - [認証とロール](https://docs.pingcap.com/ja/tidbcloud/pg-auth-roles.md): PostgreSQL 互換の TiDB Cloud Starter でデータベースロールと権限を管理する方法を学びます。
   - [トランザクションと COPY](https://docs.pingcap.com/ja/tidbcloud/pg-transactions-copy.md): PostgreSQL互換のTiDB Cloud Starterにおけるトランザクション制御とCOPYサポートについて説明します。
-  - [セッションパラメータ](https://docs.pingcap.com/ja/tidbcloud/pg-session-parameters.md): PostgreSQL 互換の TiDB Cloud Starter で PostgreSQL のセッションパラメータを表示および設定する方法を学びます。
+  - [セッションパラメーター](https://docs.pingcap.com/ja/tidbcloud/pg-session-parameters.md): PostgreSQL 互換の TiDB Cloud Starter で PostgreSQL のセッションパラメーターを表示および設定する方法を学びます。
   - [システムカタログ](https://docs.pingcap.com/ja/tidbcloud/pg-system-catalog.md): PostgreSQL 互換の TiDB Cloud Starter でシステムカタログを使用してデータベースオブジェクトを調べる方法を学びます。
   - [行レベルセキュリティ](https://docs.pingcap.com/ja/tidbcloud/pg-row-level-security.md): PostgreSQL 互換の TiDB Cloud Starter で行レベルセキュリティポリシーを使用する方法を学びます。
   - [制限事項と制約](https://docs.pingcap.com/ja/tidbcloud/pg-limits-constraints.md): PostgreSQL 互換の TiDB Cloud Starter の SQL エンジンにおける制限事項と制約について説明します。
@@ -74,12 +74,12 @@
       - [TiFlashの概要](https://docs.pingcap.com/ja/tidbcloud/tiflash-overview.md): TiFlashのアーキテクチャと主な機能について学びます。
       - [ディスクへのスピル](https://docs.pingcap.com/ja/tidbcloud/tiflash-spill-disk.md): TiFlash がデータをディスクにスピルする方法と、スピル動作をカスタマイズする方法について説明します。
   - TiDB Cloud Partner Web Console
-    - [TiDB Cloud パートナー](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-partners.md): 再販業者およびマネージドサービス プロバイダー (MSP) としてTiDB Cloud Partner Web コンソールを使用する方法を学習します。
-    - [MSP顧客](https://docs.pingcap.com/ja/tidbcloud/managed-service-provider-customer.md): マネージドサービス プロバイダー (MSP) の顧客になる方法を学びます。
-    - [再販業者の顧客](https://docs.pingcap.com/ja/tidbcloud/cppo-customer.md): 再販業者の顧客になる方法を学びます。
+    - [TiDB Cloud パートナー](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-partners.md): 販売代理店およびマネージドサービスプロバイダー (MSP) としてTiDB Cloud Partner Web コンソールを使用する方法を学習します。
+    - [MSP顧客](https://docs.pingcap.com/ja/tidbcloud/managed-service-provider-customer.md): マネージドサービスプロバイダー (MSP) の顧客になる方法を学びます。
+    - [販売代理店の顧客](https://docs.pingcap.com/ja/tidbcloud/cppo-customer.md): 販売代理店の顧客になる方法を学びます。
   - [TiDB Cloud Starter と Essential の制限事項](https://docs.pingcap.com/ja/tidbcloud/serverless-limitations.md): TiDB Cloud Starter の制限について説明します。
   - [TiDB X インスタンスで制限される SQL 機能](https://docs.pingcap.com/ja/tidbcloud/limited-sql-features-tidb-x.md): TiDB X インスタンスで制限される SQL 機能について説明します。
-  - [TiDB の制限](https://docs.pingcap.com/ja/tidbcloud/tidb-limitations.md): TiDB の使用制限について学習します。
+  - [TiDB の制限事項](https://docs.pingcap.com/ja/tidbcloud/tidb-limitations.md): TiDB の使用制限について学習します。
   - [システム変数](https://docs.pingcap.com/ja/tidbcloud/system-variables.md): システム変数を使用して、パフォーマンスを最適化したり、実行時の動作を変更したりできます。
   - [サーバーステータス変数](https://docs.pingcap.com/ja/tidbcloud/status-variables.md): ステータス変数を使用してシステムとセッションのステータスを確認します
   - [テーブルフィルター](https://docs.pingcap.com/ja/tidbcloud/table-filter.md): TiDB ツールでのテーブルフィルター機能の使用。
@@ -90,21 +90,21 @@
   - [Connected Careの概要](https://docs.pingcap.com/ja/tidbcloud/connected-care-overview.md): 新しい世代のTiDB Cloudサポートサービスである Connected Care を紹介します。
   - [Connected Careの詳細](https://docs.pingcap.com/ja/tidbcloud/connected-care-detail.md): TiDB Cloud向けのConnected Careサポートサービスに関する詳細情報を紹介します。
   - Connected Care サポートサービスの機能
-    - [Connected: IMでのAIチャット](https://docs.pingcap.com/ja/tidbcloud/connected-ai-chat-in-im.md): インスタント メッセージ (IM) の AI チャットに関する詳細情報を紹介します。
+    - [Connected: IMでのAIチャット](https://docs.pingcap.com/ja/tidbcloud/connected-ai-chat-in-im.md): インスタントメッセージ (IM) の AI チャットに関する詳細情報を紹介します。
     - TiDB Cloud アラート向け Connected: IM サブスクリプション
-      - [Slack経由で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-slack.md): Slack経由でアラート通知を受け取ることで、TiDBクラスタを監視する方法を学びましょう。
-      - [Zoom経由で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-zoom.md): Zoom経由でアラート通知を受け取ることで、TiDBクラスタを監視する方法を学びましょう。
+      - [Slack経由で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-slack.md): Slack経由でアラート通知を受け取ることで、TiDBクラスターを監視する方法を学びましょう。
+      - [Zoom経由で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-zoom.md): Zoom経由でアラート通知を受け取ることで、TiDBクラスターを監視する方法を学びましょう。
       - [Flashduty経由で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-flashduty.md): Flashduty経由でアラート通知を受け取ることで、 TiDB Cloudリソースを監視する方法を学びましょう。
       - [PagerDuty経由で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-pagerduty.md): PagerDuty経由でアラート通知を受け取ることで、TiDBを監視する方法を学びましょう。
       - [Webhook経由で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-webhook.md): 汎用webhook を介してアラート通知を受信し、TiDB クラスターを監視する方法を学びます。
       - [Lark経由で購読する](https://docs.pingcap.com/ja/tidbcloud/monitor-alert-lark.md): Lark経由でアラート通知を受信して TiDB クラスターを監視する方法を学びます。
     - Connected: IM チケット作成および更新サブスクリプション
       - [Slack 経由でチケットを作成し、チケット更新を購読する](https://docs.pingcap.com/ja/tidbcloud/connected-slack-ticket-creation.md): Slack チケットの作成と更新サブスクリプションに関する詳細情報を紹介します。
-      - [Larkでチケットを作成し、チケットの更新を購読する](https://docs.pingcap.com/ja/tidbcloud/connected-lark-ticket-creation.md): Lark チケットの作成と更新サブスクリプションに関する詳細情報を紹介します。
+      - [Lark経由でチケットを作成し、チケットの更新を購読する](https://docs.pingcap.com/ja/tidbcloud/connected-lark-ticket-creation.md): Lark チケットの作成と更新サブスクリプションに関する詳細情報を紹介します。
     - Connected: サポートチケット向け IM インタラクション
       - [Slack経由でサポートチケットとやり取りする](https://docs.pingcap.com/ja/tidbcloud/connected-slack-ticket-interaction.md): サポートチケットの Slack でのやり取りに関する詳細情報を紹介します。
       - [Lark経由でサポートチケットとやり取りする](https://docs.pingcap.com/ja/tidbcloud/connected-lark-ticket-interaction.md): サポートチケットのLarkインタラクションに関する詳細情報を紹介します
-  - [TiDB Cloudサポート](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-support.md): TiDB Cloudのサポートチームに連絡する方法について説明します。
+  - [サポートを受ける](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-support.md): TiDB Cloudのサポートチームに連絡する方法について説明します。
 - FAQ
   - [TiDB Cloudよくある質問](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-faq.md): TiDB Cloudに関するよくある質問（FAQ）について学びましょう。
   - [PostgreSQL互換 TiDB Cloud Starter FAQ](https://docs.pingcap.com/ja/tidbcloud/pg-faq.md): パブリックプレビュー期間中の PostgreSQL互換 TiDB Cloud Starter に関するよくある質問への回答を掲載しています。
