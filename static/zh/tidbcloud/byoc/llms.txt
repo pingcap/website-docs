@@ -42,6 +42,7 @@
   - 资源池
     - [创建资源池](https://docs.pingcap.com/zh/tidbcloud/create-resource-pool-byoc.md): 了解如何为 TiDB Cloud BYOC 创建资源池。
     - [管理资源池](https://docs.pingcap.com/zh/tidbcloud/manage-resource-pools-byoc.md): 了解如何查看和管理 TiDB Cloud BYOC 的资源池。
+    - [暂停或恢复资源池](https://docs.pingcap.com/zh/tidbcloud/pause-or-resume-byoc-resource-pool.md): 了解如何暂停和恢复 TiDB Cloud BYOC 资源池、7 天自动恢复限制，以及计费和限制。
 - 管理实例
   - [创建 TiDB Cloud BYOC 实例](https://docs.pingcap.com/zh/tidbcloud/create-tidb-instance-byoc.md): 了解如何创建一个 TiDB Cloud BYOC 实例。
   - 连接到你的 TiDB Cloud BYOC 实例
@@ -66,6 +67,7 @@
     - [内置指标](https://docs.pingcap.com/zh/tidbcloud/built-in-monitoring-premium.md): 了解如何查看 TiDB Cloud Premium 内置指标以及这些指标的含义。
     - [Statement Insight](https://docs.pingcap.com/zh/tidbcloud/statement-insight.md): 了解如何使用 Statement Insight 按 DB user、DB、table、SQL type 或 SQL digest 分析历史 RU 消耗、延时和执行次数，并为你的 TiDB Cloud 实例建立 RU 和性能基线。 ![PREVIEW](https://docs-download.pingcap.com/media/images/docs/tidb-cloud/blank_transparent_placeholder.png)
     - [内置告警](https://docs.pingcap.com/zh/tidbcloud/monitor-built-in-alerting.md): 了解如何通过 TiDB Cloud 获取告警通知来监控你的 TiDB Cloud 资源。
+    - [与 Prometheus 和 Grafana 集成](https://docs.pingcap.com/zh/tidbcloud/metrics-integration.md): 了解如何将 Grafana 连接到 TiDB Cloud BYOC 的指标端点，并导入仪表板以监控实例和资源池。
     - 订阅告警通知
       - [通过电子邮件订阅](https://docs.pingcap.com/zh/tidbcloud/monitor-alert-email.md): 了解如何通过 Email 获取报警通知，从而监控 TiDB。
       - [通过 Slack 订阅](https://docs.pingcap.com/zh/tidbcloud/monitor-alert-slack.md): 了解如何通过 Slack 获取报警通知，以便监控你的 TiDB 集群。
@@ -159,7 +161,7 @@
 - 安全
   - [安全概览](https://docs.pingcap.com/zh/tidbcloud/security-overview.md): 了解 TiDB Cloud 的全面安全框架，包括身份管理、网络隔离、数据保护、访问控制和审计。
   - 身份访问控制
-    - [密码认证](https://docs.pingcap.com/zh/tidbcloud/tidb-cloud-password-authentication.md): 了解如何在 TiDB Cloud 控制台中管理密码和启用多因素认证（MFA）。
+    - [密码认证](https://docs.pingcap.com/zh/tidbcloud/tidb-cloud-password-authentication.md): 了解如何在 TiDB Cloud 中管理密码、配置个人多因素认证（MFA）以及在组织级别强制实施 MFA。
     - [标准 SSO 认证](https://docs.pingcap.com/zh/tidbcloud/tidb-cloud-sso-authentication.md): 了解如何通过 Google、GitHub 或 Microsoft 账号登录 TiDB Cloud 控制台。
     - [组织 SSO 认证](https://docs.pingcap.com/zh/tidbcloud/tidb-cloud-org-sso-authentication.md): 了解如何通过自定义的组织认证登录 TiDB Cloud 控制台。
     - [身份访问管理](https://docs.pingcap.com/zh/tidbcloud/manage-user-access.md): 了解如何在 TiDB Cloud 中管理身份访问。
@@ -167,7 +169,6 @@
   - 网络访问控制
     - [配置 IP 访问列表](https://docs.pingcap.com/zh/tidbcloud/configure-ip-access-list-premium.md): 了解如何配置允许访问你的 TiDB Cloud Premium 或 TiDB Cloud BYOC 实例的 IP 地址。
     - [通过 AWS Private Endpoint 连接](https://docs.pingcap.com/zh/tidbcloud/connect-to-premium-via-aws-private-endpoint.md): 了解如何通过 AWS 的私有端点连接到你的 TiDB Cloud Premium 或 TiDB Cloud BYOC 实例。
-    - [通过 Alibaba Cloud Private Endpoint 连接](https://docs.pingcap.com/zh/tidbcloud/connect-to-premium-via-alibaba-cloud-private-endpoint.md): 了解如何通过 Alibaba Cloud 上的私有端点连接到你的 TiDB Cloud Premium 实例。
     - [到 TiDB Cloud 的 TLS 连接](https://docs.pingcap.com/zh/tidbcloud/tidb-cloud-tls-connect-to-premium.md): 介绍 TiDB Cloud Premium 中的 TLS 连接。
   - 数据访问控制
     - [用户控制的日志脱敏](https://docs.pingcap.com/zh/tidbcloud/tidb-cloud-log-redaction.md): 了解如何在 TiDB Cloud 中启用或禁用用户可控的日志脱敏功能，以管理执行日志中敏感数据的可见性。

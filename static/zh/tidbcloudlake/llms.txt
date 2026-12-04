@@ -113,6 +113,7 @@
   - [聚合索引](https://docs.pingcap.com/zh/tidbcloudlake/aggregating-index.md): 聚合索引通过预计算并存储聚合结果，显著加速分析型查询，避免在常见分析操作中扫描整张表。
   - [全文索引](https://docs.pingcap.com/zh/tidbcloudlake/full-text-index.md): 全文索引（倒排索引）通过将词项映射到文档，在大型文档集合中自动实现极速文本搜索，无需缓慢的全表扫描。
   - [Ngram 索引](https://docs.pingcap.com/zh/tidbcloudlake/ngram-index.md): Ngram 索引通过使用带有通配符（`%`）的 `LIKE` 运算符来加速模式匹配查询，从而无需全表扫描即可实现快速子字符串搜索。
+  - [分区 Fuse 表](https://docs.pingcap.com/zh/tidbcloudlake/partition-by.md): 了解如何在 TiDB Cloud Lake 中对 Fuse 表进行分区，以实现更快的查询裁剪和可预测的数据布局。
   - [查询结果缓存](https://docs.pingcap.com/zh/tidbcloudlake/query-result-cache.md): TiDB Cloud Lake 在启用后会缓存并持久化每个已执行查询的结果。这可以显著缩短获得查询结果所需的时间。
 - 安全性与可靠性
   - [概览](https://docs.pingcap.com/zh/tidbcloudlake/security-reliability.md): TiDB Cloud Lake 提供企业级的安全性与可靠性功能，在数据的整个生命周期内为其保驾护航。从控制谁可以访问您的数据，到防御网络威胁，再到从操作错误中恢复，TiDB Cloud Lake 的多层安全方法可帮助您维护数据完整性、合规性和业务可持续性。
@@ -1140,9 +1141,10 @@
       - [VECTOR_NORM](https://docs.pingcap.com/zh/tidbcloudlake/vector-norm.md): 计算向量的 L2 范数（欧几里得范数），它表示向量的长度或大小。
       - [向量函数](https://docs.pingcap.com/zh/tidbcloudlake/vector-functions.md): TiDB Cloud Lake 中用于向量操作和分析的向量函数。
     - 散列函数
+      - [概述](https://docs.pingcap.com/zh/tidbcloudlake/hash-functions.md): 本页按功能分类，全面概述 TiDB Cloud Lake 中的散列函数，便于快速查阅。
       - [BLAKE3](https://docs.pingcap.com/zh/tidbcloudlake/blake.md): 计算字符串的 BLAKE3 256 位校验和。如果参数为 NULL，则返回值为 64 个十六进制数字组成的字符串或 NULL。
+      - [BUCKET](https://docs.pingcap.com/zh/tidbcloudlake/bucket.md): 将受支持的值映射到固定数量的哈希桶之一。
       - [CITY64WITHSEED](https://docs.pingcap.com/zh/tidbcloudlake/city-withseed.md): 计算字符串的 City64WithSeed 64 位哈希值。
-      - [散列函数](https://docs.pingcap.com/zh/tidbcloudlake/hash-functions.md): 本页按功能分类，全面概述 TiDB Cloud Lake 中的散列函数，便于快速查阅。
       - [MD5](https://docs.pingcap.com/zh/tidbcloudlake/md.md): 计算字符串的 MD5 128 位校验和。如果参数为 NULL，则返回值为由 32 个十六进制数字组成的字符串或 NULL。
       - [SHA](https://docs.pingcap.com/zh/tidbcloudlake/sha.md): 按照 RFC 3174（Secure Hash Algorithm）中的描述，计算字符串的 SHA-1 160 位校验和。如果参数为 NULL，则返回值为 40 个十六进制数字组成的字符串或 NULL。
       - [SHA1](https://docs.pingcap.com/zh/tidbcloudlake/sha-sql.md): SHA 的别名。

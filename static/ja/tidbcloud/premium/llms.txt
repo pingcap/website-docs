@@ -157,7 +157,7 @@
 - セキュリティ
   - [セキュリティ概要](https://docs.pingcap.com/ja/tidbcloud/security-overview.md): TiDB Cloudの包括的なセキュリティフレームワークについて学びましょう。これには、ID管理、ネットワーク分離、データ保護、アクセス制御、監査などが含まれます。
   - IDアクセス制御
-    - [パスワード認証](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-password-authentication.md): TiDB Cloudコンソールでパスワードを管理し、多要素認証 (MFA) を有効にする方法を学習します。
+    - [パスワード認証](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-password-authentication.md): TiDB Cloudでパスワードを管理し、個人の多要素認証 (MFA) を設定し、組織レベルの MFA を適用する方法を学習します。
     - [標準SSO認証](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-sso-authentication.md): Google、GitHub、または Microsoft アカウントを使用してTiDB Cloudコンソールにログインする方法を学びます。
     - [組織のSSO認証](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-org-sso-authentication.md): カスタマイズされた組織認証を使用してTiDB Cloudコンソールにログインする方法を学習します。
     - [IDアクセス管理](https://docs.pingcap.com/ja/tidbcloud/manage-user-access.md): TiDB Cloudで ID アクセスを管理する方法を学びましょう。
