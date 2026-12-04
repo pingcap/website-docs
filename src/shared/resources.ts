@@ -213,10 +213,6 @@ export const EN_FOOTER_ITEMS = [
         name: "TiFlash",
         url: "https://github.com/pingcap/tiflash",
       },
-      {
-        name: "OSS Insight",
-        url: "https://ossinsight.io/",
-      },
     ],
   },
   {
@@ -332,10 +328,6 @@ export const ZH_FOOTER_ITEMS = [
         name: "TiFlash",
         url: "https://github.com/pingcap/tiflash",
       },
-      {
-        name: "OSS Insight",
-        url: "https://ossinsight.io/",
-      },
     ],
   },
   {
@@ -427,10 +419,6 @@ export const JA_FOOTER_ITEMS = [
       {
         name: "TiFlash",
         url: "https://github.com/pingcap/tiflash",
-      },
-      {
-        name: "OSS Insight",
-        url: "https://ossinsight.io/",
       },
     ],
   },
