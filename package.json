@@ -54,7 +54,7 @@
     "gatsby-transformer-sharp": "^4.4.0",
     "github-markdown-css": "^5.1.0",
     "highlight.js": "^11.5.1",
-    "i18next": "^21.6.9",
+    "i18next": "^26.3.4",
     "katex": "^0.15.6",
     "mermaid": "^11.12.3",
     "postcss": "^8.5.32",
