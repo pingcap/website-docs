@@ -217,6 +217,7 @@
   - 数据访问控制
     - [在 AWS 上使用客户管理的加密密钥实现静态加密](https://docs.pingcap.com/zh/tidbcloud/tidb-cloud-encrypt-cmek-aws.md): 了解如何使用客户管理加密密钥（CMEK）对托管在 AWS 上的 TiDB Cloud 集群中的数据进行加密。
     - [在 Azure 上使用客户管理的加密密钥实现静态加密](https://docs.pingcap.com/zh/tidbcloud/tidb-cloud-encrypt-cmek-azure.md): 了解如何使用客户管理的加密密钥（CMEK）对托管在 Azure 上的 TiDB Cloud 集群中的数据进行加密。
+    - [使用 Google Cloud 上的客户管理加密密钥进行静态加密](https://docs.pingcap.com/zh/tidbcloud/tidb-cloud-encrypt-cmek-gcp.md): 了解如何使用客户管理加密密钥（CMEK）对托管在 Google Cloud 上的 TiDB Cloud 集群数据进行加密。
     - [用户可控的日志脱敏](https://docs.pingcap.com/zh/tidbcloud/tidb-cloud-log-redaction.md): 了解如何在 TiDB Cloud 中启用或禁用用户可控的日志脱敏功能，以管理执行日志中敏感数据的可见性。
   - 数据库访问控制
     - [配置集群密码设置](https://docs.pingcap.com/zh/tidbcloud/configure-security-settings.md): 了解如何配置 root 密码以连接到你的 TiDB Cloud Dedicated 集群。
