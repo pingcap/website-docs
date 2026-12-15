@@ -459,8 +459,7 @@ const HeaderBanner = (props: HeaderProps) => {
     });
   };
   const campaignTextList = [
-    <strong key="title">{t("banner.campaign.title")}</strong>,
-    ` ${t("banner.campaign.description")} `,
+    t("banner.campaign.message"),
     <BlueAnchorLink
       key="tidb_cloud_byoc"
       to={linkUrl}

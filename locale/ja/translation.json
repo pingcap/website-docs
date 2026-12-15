@@ -188,8 +188,7 @@
       "viewLatestLTSVersion": "最新の LTS バージョンのドキュメントを表示する"
     },
     "campaign": {
-      "title": "TiDB Cloud BYOC が正式リリース！",
-      "description": "ご自身のクラウドアカウントでフルマネージドの TiDB をご利用いただけます。",
+      "message": "TiDB Cloud BYOC が正式リリース！ご自身のクラウドアカウントでフルマネージドの TiDB をご利用いただけます。",
       "linkText": "詳細はこちら →",
       "linkUrl": "https://docs.pingcap.com/ja/tidbcloud/byoc/?plan=byoc"
     },

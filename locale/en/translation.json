@@ -205,8 +205,7 @@
       "viewLatestLTSVersion": "View the latest LTS version docs"
     },
     "campaign": {
-      "title": "TiDB Cloud BYOC is now generally available!",
-      "description": "Run fully managed TiDB in your own cloud account.",
+      "message": "TiDB Cloud BYOC is now generally available! Run fully managed TiDB in your own cloud account. ",
       "linkText": "Learn more →",
       "linkUrl": "https://docs.pingcap.com/tidbcloud/byoc/?plan=byoc"
     }
