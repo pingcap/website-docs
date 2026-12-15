@@ -92,29 +92,6 @@ const CLOUD_VERSIONS = [
   {
     label: "BYOC",
     value: CloudPlan.BYOC,
-    icon: (
-      <Chip
-        label="Preview"
-        variant="outlined"
-        size="small"
-        sx={{
-          fontSize: "10px",
-          fontWeight: 500,
-          height: "18px",
-          borderRadius: "1000px",
-          pointerEvents: "none",
-          borderColor: "#DCE3E5",
-          color: "#6F787B",
-          textTransform: "uppercase",
-          letterSpacing: "0.25px",
-          "& .MuiChip-label": {
-            paddingLeft: "8px",
-            paddingRight: "8px",
-            lineHeight: "16px",
-          },
-        }}
-      />
-    ),
   },
 ];
 
