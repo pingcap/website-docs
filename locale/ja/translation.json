@@ -188,19 +188,13 @@
       "viewLatestLTSVersion": "最新の LTS バージョンのドキュメントを表示する"
     },
     "campaign": {
-      "prefix": "新登場！",
-      "product1": "TiDB Cloud BYOC",
-      "link1": "https://docs.pingcap.com/ja/tidbcloud/byoc/?plan=byoc",
-      "separator1": "、",
-      "product2": "TiDB Cloud Filesystem",
-      "link2": "https://docs.pingcap.com/ja/tidbcloud-filesystem/",
-      "separator2": "、",
-      "product3": "PostgreSQL-compatible TiDB Cloud Starter",
-      "link3": "https://docs.pingcap.com/ja/tidbcloud/starter/?plan=starter&compatibility=postgresql",
-      "suffix": " がパブリックプレビュー中"
+      "title": "TiDB Cloud BYOC が正式リリース！",
+      "description": "ご自身のクラウドアカウントでフルマネージドの TiDB をご利用いただけます。",
+      "linkText": "詳細はこちら →",
+      "linkUrl": "https://docs.pingcap.com/ja/tidbcloud/byoc/?plan=byoc"
     },
     "autoTrans": {
-      "notice": "。このページは自動翻訳されたものです。",
+      "notice": "このページは自動翻訳されたものです。",
       "end": "原文はこちらからご覧ください。"
     }
   },
