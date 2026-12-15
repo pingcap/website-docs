@@ -76,7 +76,6 @@ const getDefaultNavConfig = (
           {
             type: "item",
             label: t("navbar.tidbCloudBYOC"),
-            endIcon: <PreviewBadge label={t("navbar.badge.preview")} />,
             to: `/tidbcloud/byoc?${CLOUD_MODE_KEY}=${CloudPlan.BYOC}`,
             selected: (namespace) =>
               namespace === TOCNamespace.TiDBCloud &&
