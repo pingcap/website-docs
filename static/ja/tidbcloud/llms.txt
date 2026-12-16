@@ -217,6 +217,7 @@
   - データアクセス制御
     - [AWS 上で顧客管理暗号化キーを使用した保存時の暗号化](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-encrypt-cmek-aws.md): AWS でホストされているTiDB Cloudクラスター内のデータを顧客管理暗号化キー (CMEK) を使用して暗号化する方法を学びます。
     - [Azure 上で顧客管理暗号化キーを使用した保存時の暗号化](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-encrypt-cmek-azure.md): 顧客管理暗号化キー (CMEK) を使用して、Azure でホストされているTiDB Cloudクラスター内のデータを暗号化する方法について説明します。
+    - [Google Cloud 上で顧客管理暗号化キーを使用した保存時の暗号化](https://docs.pingcap.com/ja/tidbcloud/tidb-cloud-encrypt-cmek-gcp.md): Google Cloud でホストされる TiDB Cloud クラスターのデータを、顧客管理暗号化キー (CMEK) を使用して暗号化する方法を学びます。
   - データベースアクセス制御
     - [クラスターパスワード設定の構成](https://docs.pingcap.com/ja/tidbcloud/configure-security-settings.md): TiDB Cloud Dedicatedクラスターに接続するためのルートパスワードの設定方法を学びましょう。
   - 監査管理

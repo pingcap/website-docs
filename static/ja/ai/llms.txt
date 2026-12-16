@@ -188,6 +188,11 @@
 
 - [ベクトルデータ型](https://docs.pingcap.com/ja/ai/vector-search-data-types.md): TiDB の Vector データ型について学習します。
 - [ベクトル関数と演算子](https://docs.pingcap.com/ja/ai/vector-search-functions-and-operators.md): Vector データ型で使用できる関数と演算子について学習します。
-- [ベクトル検索インデックス](https://docs.pingcap.com/ja/ai/vector-search-index.md): ベクトル検索インデックスを構築して使用し、TiDB で K近傍法 (KNN) クエリを高速化する方法を学びます。
-- [ベクトル検索の性能チューニング](https://docs.pingcap.com/ja/ai/vector-search-improve-performance.md): TiDBベクトル検索のパフォーマンスを向上させるためのベストプラクティスを学びます。
-- [ベクトル検索の制限事項](https://docs.pingcap.com/ja/ai/vector-search-limitations.md): TiDBベクトル検索の限界について理解しましょう。
+- ベクトル検索
+  - [ベクトル検索インデックス](https://docs.pingcap.com/ja/ai/vector-search-index.md): ベクトル検索インデックスを構築して使用し、TiDB で K近傍法 (KNN) クエリを高速化する方法を学びます。
+  - [ベクトル検索の性能チューニング](https://docs.pingcap.com/ja/ai/vector-search-improve-performance.md): TiDBベクトル検索のパフォーマンスを向上させるためのベストプラクティスを学びます。
+  - [ベクトル検索の制限](https://docs.pingcap.com/ja/ai/vector-search-limitations.md): TiDBベクトル検索の限界について理解しましょう。
+- 全文検索
+  - [全文検索インデックス](https://docs.pingcap.com/ja/ai/full-text-search-index.md): 構文モード、カラム属性、パーサー、DDL 制限を含め、TiDB でフルテキストインデックスを作成および管理する方法を学びます。
+  - [全文検索関数](https://docs.pingcap.com/ja/ai/full-text-search-functions-tidb.md): FTS_MATCH_WORD() 関数を使用したテキスト検索について、複数カラムのクエリ、パーサーの選択、使用するインデックスの選び方を含めて学びます。
+  - [全文検索の制限事項](https://docs.pingcap.com/ja/ai/full-text-search-limitations.md): TiDB における全文検索の制限事項について、インデックス定義、フィルタープッシュダウン、クエリ動作、DML、DDL、可観測性の観点から説明します。

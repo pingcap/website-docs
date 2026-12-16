@@ -188,6 +188,11 @@
 
 - [Vector Data Types](https://docs.pingcap.com/ai/vector-search-data-types.md): Learn about the Vector data types in TiDB.
 - [Vector Functions and Operators](https://docs.pingcap.com/ai/vector-search-functions-and-operators.md): Learn about functions and operators available for Vector data types.
-- [Vector Search Index](https://docs.pingcap.com/ai/vector-search-index.md): Learn how to build and use the vector search index to accelerate K-Nearest neighbors (KNN) queries in TiDB.
-- [Vector Search Performance Tuning](https://docs.pingcap.com/ai/vector-search-improve-performance.md): Learn best practices for improving the performance of TiDB Vector Search.
-- [Vector Search Limitations](https://docs.pingcap.com/ai/vector-search-limitations.md): Learn the limitations of the TiDB vector search.
+- Vector Search
+  - [Vector Search Index](https://docs.pingcap.com/ai/vector-search-index.md): Learn how to build and use the vector search index to accelerate K-Nearest neighbors (KNN) queries in TiDB.
+  - [Vector Search Performance Tuning](https://docs.pingcap.com/ai/vector-search-improve-performance.md): Learn best practices for improving the performance of TiDB Vector Search.
+  - [Vector Search Limitations](https://docs.pingcap.com/ai/vector-search-limitations.md): Learn the limitations of the TiDB vector search.
+- Full-Text Search
+  - [Full-Text Search Index](https://docs.pingcap.com/ai/full-text-search-index.md): Learn how to create and manage full-text indexes in TiDB, including syntax modes, column attributes, parsers, and DDL restrictions.
+  - [Full-Text Search Functions](https://docs.pingcap.com/ai/full-text-search-functions-tidb.md): Learn how to search text with the FTS_MATCH_WORD() function, including multi-column queries, parser selection, and index choice.
+  - [Full-Text Search Limitations](https://docs.pingcap.com/ai/full-text-search-limitations.md): Learn the limitations of full-text search in TiDB, covering index definition, filter pushdown, query behavior, DML, DDL, and observability.

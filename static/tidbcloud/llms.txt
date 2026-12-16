@@ -217,6 +217,7 @@
   - Data Access Control
     - [Encryption at Rest Using Customer-Managed Encryption Keys on AWS](https://docs.pingcap.com/tidbcloud/tidb-cloud-encrypt-cmek-aws.md): Learn how to use Customer-Managed Encryption Key (CMEK) to encrypt data in TiDB Cloud clusters hosted on AWS.
     - [Encryption at Rest Using Customer-Managed Encryption Keys on Azure](https://docs.pingcap.com/tidbcloud/tidb-cloud-encrypt-cmek-azure.md): Learn how to use Customer-Managed Encryption Key (CMEK) to encrypt data in TiDB Cloud clusters hosted on Azure.
+    - [Encryption at Rest Using Customer-Managed Encryption Keys on Google Cloud](https://docs.pingcap.com/tidbcloud/tidb-cloud-encrypt-cmek-gcp.md): Learn how to use Customer-Managed Encryption Key (CMEK) to encrypt data in TiDB Cloud clusters hosted on Google Cloud.
     - [User-Controlled Log Redaction](https://docs.pingcap.com/tidbcloud/tidb-cloud-log-redaction.md): Learn how to enable or disable user-controlled log redaction in TiDB Cloud to manage the visibility of sensitive data in execution logs.
   - Database Access Control
     - [Configure Cluster Password Settings](https://docs.pingcap.com/tidbcloud/configure-security-settings.md): Learn how to configure the root password to connect to your TiDB Cloud Dedicated cluster.
