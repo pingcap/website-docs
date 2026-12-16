@@ -189,7 +189,7 @@
     },
     "campaign": {
       "message": "TiDB Cloud BYOC が正式リリース！ご自身のクラウドアカウントでフルマネージドの TiDB をご利用いただけます。",
-      "linkText": "詳細はこちら →",
+      "linkText": "詳細はこちら ↗",
       "linkUrl": "https://docs.pingcap.com/ja/tidbcloud/byoc/?plan=byoc"
     },
     "autoTrans": {
