@@ -90,6 +90,7 @@
       - [refresh-file-system-token](https://docs.pingcap.com/ai/ti-fs-refresh-file-system-token.md): Rotate one file system token and return its replacement plaintext once.
       - [list-file-systems](https://docs.pingcap.com/ai/ti-fs-list-file-systems.md): List remote file systems in a region.
       - [describe-file-system](https://docs.pingcap.com/ai/ti-fs-describe-file-system.md): Describe a remote TiDB Cloud Filesystem.
+      - [list-file-system-events](https://docs.pingcap.com/ai/ti-fs-list-file-system-events.md): Inspect file system change events by time range, type, status, and author, and paginate through the change log with TiDB Cloud CLI.
       - [describe-file-system-extract-configuration](https://docs.pingcap.com/ai/ti-fs-describe-file-system-extract-configuration.md): Describe media extraction configuration for a file system.
       - [update-file-system-extract-configuration](https://docs.pingcap.com/ai/ti-fs-update-file-system-extract-configuration.md): Update media extraction configuration for a file system.
       - [describe-file-system-embedding-configuration](https://docs.pingcap.com/ai/ti-fs-describe-file-system-embedding-configuration.md): Describe embedding configuration for a file system.
