@@ -90,6 +90,7 @@
       - [refresh-file-system-token](https://docs.pingcap.com/zh/ai/ti-fs-refresh-file-system-token.md): 轮转一个文件系统访问令牌，并一次性返回其替换后的明文值。
       - [list-file-systems](https://docs.pingcap.com/zh/ai/ti-fs-list-file-systems.md): 列出指定 Region 中的远程文件系统。
       - [describe-file-system](https://docs.pingcap.com/zh/ai/ti-fs-describe-file-system.md): 描述远程 TiDB Cloud Filesystem。
+      - [list-file-system-events](https://docs.pingcap.com/zh/ai/ti-fs-list-file-system-events.md): 使用 TiDB Cloud CLI 按时间范围、类型、状态和作者检查文件系统变更事件，并分页浏览变更日志。
       - [describe-file-system-extract-configuration](https://docs.pingcap.com/zh/ai/ti-fs-describe-file-system-extract-configuration.md): 描述文件系统的媒体内容提取配置。
       - [update-file-system-extract-configuration](https://docs.pingcap.com/zh/ai/ti-fs-update-file-system-extract-configuration.md): 修改文件系统的媒体内容提取配置。
       - [describe-file-system-embedding-configuration](https://docs.pingcap.com/zh/ai/ti-fs-describe-file-system-embedding-configuration.md): 描述文件系统的向量嵌入配置。

@@ -125,7 +125,7 @@
     - [クラウドストレージからサンプルデータ（SQLファイル）をインポートする](https://docs.pingcap.com/ja/tidbcloud/import-sample-data-serverless.md): TiDB Cloud StarterまたはTiDB Cloud EssentialにUI経由でサンプルデータをインポートする方法を学びましょう。
     - [クラウドストレージからCSVファイルをインポートする](https://docs.pingcap.com/ja/tidbcloud/import-csv-files-serverless.md): Amazon S3、GCS、Azure Blob Storage、またはAlibaba Cloud Object Storage Service (OSS) からCSVファイルをTiDB Cloud StarterまたはTiDB Cloud Essentialにインポートする方法を学びましょう。
     - [クラウドストレージからParquetファイルをインポートする](https://docs.pingcap.com/ja/tidbcloud/import-parquet-files-serverless.md): Amazon S3、GCS、Azure Blob Storage、またはAlibaba Cloud Object Storage Service (OSS) から Apache Parquet ファイルをTiDB Cloud StarterまたはTiDB Cloud Essentialにインポートする方法を学びましょう。
-    - [クラウドストレージからスナップショットファイルをインポートする](https://docs.pingcap.com/ja/tidbcloud/import-snapshot-files-serverless.md): Amazon Auroraまたは RDS for MySQL スナップショットファイルをTiDB Cloud Starter または Essential にインポートする方法を学びます。
+    - [クラウドストレージからスナップショットファイルをインポートする](https://docs.pingcap.com/ja/tidbcloud/import-snapshot-files-serverless.md): Amazon Auroraまたは RDS for MySQL スナップショットファイルをTiDB Cloud Starter にインポートする方法を学びます。
     - [MySQL CLI を使用したインポート](https://docs.pingcap.com/ja/tidbcloud/import-with-mysql-cli-serverless.md): MySQL CLIを使用して、 TiDB Cloud StarterまたはTiDB Cloud Essentialにデータをインポートする方法を学びましょう。
   - 参照
     - [TiDB Cloudの外部ストレージアクセスを設定する](https://docs.pingcap.com/ja/tidbcloud/configure-external-storage-access.md): Amazon Simple Storage Service (Amazon S3) などの外部ストレージへのクロスアカウントアクセスを設定する方法を学びましょう。
