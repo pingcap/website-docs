@@ -203,7 +203,7 @@
       "viewLatestLTSVersion": "查看最新 LTS 版本文档"
     },
     "campaign": {
-      "message": "TiDB Cloud BYOC 正式 GA！在你自己的云账户中使用 TiDB 全托管服务。",
+      "message": "TiDB Cloud BYOC 正式发布！在你自己的云账户中使用 TiDB 全托管服务。",
       "linkText": "了解详情 ↗",
       "linkUrl": "https://docs.pingcap.com/zh/tidbcloud/byoc/?plan=byoc"
     },
