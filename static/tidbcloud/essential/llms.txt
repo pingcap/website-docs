@@ -135,7 +135,7 @@
     - [Import Sample Data (SQL Files) from Cloud Storage](https://docs.pingcap.com/tidbcloud/import-sample-data-serverless.md): Learn how to import sample data into TiDB Cloud Starter or TiDB Cloud Essential via the UI.
     - [Import CSV Files from Cloud Storage](https://docs.pingcap.com/tidbcloud/import-csv-files-serverless.md): Learn how to import CSV files from Amazon S3, GCS, Azure Blob Storage, or Alibaba Cloud Object Storage Service (OSS) into TiDB Cloud Starter or TiDB Cloud Essential.
     - [Import Parquet Files from Cloud Storage](https://docs.pingcap.com/tidbcloud/import-parquet-files-serverless.md): Learn how to import Apache Parquet files from Amazon S3, GCS, Azure Blob Storage, or Alibaba Cloud Object Storage Service (OSS) into TiDB Cloud Starter or TiDB Cloud Essential.
-    - [Import Snapshot Files from Cloud Storage](https://docs.pingcap.com/tidbcloud/import-snapshot-files-serverless.md): Learn how to import Amazon Aurora or RDS for MySQL snapshot files into TiDB Cloud Starter or Essential.
+    - [Import Snapshot Files from Cloud Storage](https://docs.pingcap.com/tidbcloud/import-snapshot-files-tidb-x.md): Learn how to import Amazon Aurora or RDS for MySQL snapshot files exported to Amazon S3 into TiDB Cloud Essential or TiDB Cloud Premium.
     - [Import with MySQL CLI](https://docs.pingcap.com/tidbcloud/import-with-mysql-cli-serverless.md): Learn how to import Data into TiDB Cloud Starter or TiDB Cloud Essential via MySQL CLI.
   - Reference
     - [Configure External Storage Access for TiDB Cloud](https://docs.pingcap.com/tidbcloud/configure-external-storage-access.md): Learn how to configure cross-account access to an external storage such as Amazon Simple Storage Service (Amazon S3).

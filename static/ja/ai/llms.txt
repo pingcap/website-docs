@@ -90,6 +90,7 @@
       - [refresh-file-system-token](https://docs.pingcap.com/ja/ai/ti-fs-refresh-file-system-token.md): 1 つのファイルシステムトークンをローテーションし、その置き換え用の平文値を 1 回だけ返します。
       - [list-file-systems](https://docs.pingcap.com/ja/ai/ti-fs-list-file-systems.md): リージョン内のリモートファイルシステムを一覧表示します。
       - [describe-file-system](https://docs.pingcap.com/ja/ai/ti-fs-describe-file-system.md): リモートの TiDB Cloud Filesystem の詳細を表示します。
+      - [list-file-system-events](https://docs.pingcap.com/ja/ai/ti-fs-list-file-system-events.md): 時間範囲、タイプ、ステータス、作成者でファイルシステムの変更イベントを確認し、TiDB Cloud CLI で変更ログをページネーションしながら参照します。
       - [describe-file-system-extract-configuration](https://docs.pingcap.com/ja/ai/ti-fs-describe-file-system-extract-configuration.md): ファイルシステムのメディア抽出設定を表示します。
       - [update-file-system-extract-configuration](https://docs.pingcap.com/ja/ai/ti-fs-update-file-system-extract-configuration.md): ファイルシステムのメディア抽出設定を更新します。
       - [describe-file-system-embedding-configuration](https://docs.pingcap.com/ja/ai/ti-fs-describe-file-system-embedding-configuration.md): ファイルシステムの埋め込み設定を表示します。

@@ -135,7 +135,7 @@
     - [从云存储导入示例数据（SQL 文件）](https://docs.pingcap.com/zh/tidbcloud/import-sample-data-serverless.md): 了解如何通过 UI 将示例数据导入到 TiDB Cloud Starter 或 TiDB Cloud Essential。
     - [从云存储导入 CSV 文件](https://docs.pingcap.com/zh/tidbcloud/import-csv-files-serverless.md): 了解如何将 CSV 文件从 Amazon S3、GCS、Azure Blob Storage 或阿里云对象存储服务（OSS）导入到 TiDB Cloud Starter 或 TiDB Cloud Essential。
     - [从云存储导入 Parquet 文件](https://docs.pingcap.com/zh/tidbcloud/import-parquet-files-serverless.md): 了解如何将 Apache Parquet 文件从 Amazon S3、GCS、Azure Blob Storage 或阿里云对象存储服务（OSS）导入到 TiDB Cloud Starter 或 TiDB Cloud Essential。
-    - [从云存储导入快照文件](https://docs.pingcap.com/zh/tidbcloud/import-snapshot-files-serverless.md): 了解如何将 Amazon Aurora 或 RDS for MySQL 的快照文件导入 TiDB Cloud Starter 或 Essential。
+    - [从云存储导入快照文件](https://docs.pingcap.com/zh/tidbcloud/import-snapshot-files-tidb-x.md): 了解如何将导出到 Amazon S3 的 Amazon Aurora 或 RDS for MySQL 快照文件导入到 TiDB Cloud Essential 或 TiDB Cloud Premium。
     - [使用 MySQL CLI 导入](https://docs.pingcap.com/zh/tidbcloud/import-with-mysql-cli-serverless.md): 学习如何通过 MySQL CLI 向 TiDB Cloud Starter 或 TiDB Cloud Essential 导入数据。
   - 参考
     - [为 TiDB Cloud 配置外部存储访问](https://docs.pingcap.com/zh/tidbcloud/configure-external-storage-access.md): 了解如何为外部存储（如 Amazon Simple Storage Service (Amazon S3)）配置跨账户访问。
