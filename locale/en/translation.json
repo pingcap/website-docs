@@ -205,16 +205,9 @@
       "viewLatestLTSVersion": "View the latest LTS version docs"
     },
     "campaign": {
-      "prefix": "New in Public Preview: ",
-      "product1": "TiDB Cloud BYOC",
-      "link1": "https://www.pingcap.com/blog/tidb-cloud-byoc-public-preview/",
-      "separator1": ", ",
-      "product2": "TiDB Cloud Filesystem",
-      "link2": "https://www.pingcap.com/tidb/tidb-cloud-filesystem/",
-      "separator2": ", ",
-      "product3": "PostgreSQL-compatible TiDB Cloud Starter",
-      "link3": "https://docs.pingcap.com/tidbcloud/starter/?plan=starter&compatibility=postgresql",
-      "suffix": ""
+      "message": "TiDB Cloud BYOC is now generally available! Run fully managed TiDB in your own cloud account. ",
+      "linkText": "Learn more ↗",
+      "linkUrl": "https://docs.pingcap.com/tidbcloud/byoc/?plan=byoc"
     }
   },
   "campaign": {
