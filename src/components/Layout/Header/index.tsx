@@ -448,27 +448,60 @@ const HeaderBanner = (props: HeaderProps) => {
       : `/${props.pathConfig?.repo}/${
           props.pathConfig?.version || "stable"
         }/${name}`;
-  const linkText = t("banner.campaign.linkText");
-  const linkUrl = t("banner.campaign.linkUrl");
-  const trackCampaignLinkClick = () => {
+  const campaignLinks = [
+    {
+      itemName: "tidb_cloud_byoc",
+      text: t("banner.campaign.product1"),
+      url: t("banner.campaign.link1"),
+    },
+    {
+      itemName: "tidb_cloud_filesystem",
+      text: t("banner.campaign.product2"),
+      url: t("banner.campaign.link2"),
+    },
+    {
+      itemName: "postgresql_compatible_tidb_cloud_starter",
+      text: t("banner.campaign.product3"),
+      url: t("banner.campaign.link3"),
+    },
+  ];
+  const trackCampaignLinkClick = (link: typeof campaignLinks[number]) => {
     gtmTrack(GTMEvent.ClickBanner, {
-      banner_item: "tidb_cloud_byoc",
+      banner_item: link.itemName,
       content_language: language,
-      link_text: linkText,
-      link_url: linkUrl,
+      link_text: link.text,
+      link_url: link.url,
     });
   };
   const campaignTextList = [
-    t("banner.campaign.message"),
+    t("banner.campaign.prefix"),
     <BlueAnchorLink
-      key="tidb_cloud_byoc"
-      to={linkUrl}
+      key={campaignLinks[0].itemName}
+      to={campaignLinks[0].url}
       target="_blank"
-      style={{ whiteSpace: "nowrap" }}
-      onClick={trackCampaignLinkClick}
+      onClick={() => trackCampaignLinkClick(campaignLinks[0])}
     >
-      {linkText}
+      {campaignLinks[0].text}
     </BlueAnchorLink>,
+    t("banner.campaign.separator1"),
+    <BlueAnchorLink
+      key={campaignLinks[1].itemName}
+      to={campaignLinks[1].url}
+      target="_blank"
+      onClick={() => trackCampaignLinkClick(campaignLinks[1])}
+    >
+      {campaignLinks[1].text}
+    </BlueAnchorLink>,
+    t("banner.campaign.separator2"),
+    <BlueAnchorLink
+      key={campaignLinks[2].itemName}
+      to={campaignLinks[2].url}
+      target="_blank"
+      onClick={() => trackCampaignLinkClick(campaignLinks[2])}
+    >
+      {campaignLinks[2].text}
+    </BlueAnchorLink>,
+    t("banner.campaign.suffix"),
   ];
 
   let archivedTargetUrl = "";
@@ -513,7 +546,7 @@ const HeaderBanner = (props: HeaderProps) => {
         logo={"📣"}
         textList={[
           ...campaignTextList,
-          ` ${t("banner.autoTrans.notice")}`,
+          t("banner.autoTrans.notice"),
           <BlueAnchorLink to={urlAutoTranslation} target="_blank">
             {t("banner.autoTrans.end")}
           </BlueAnchorLink>,
