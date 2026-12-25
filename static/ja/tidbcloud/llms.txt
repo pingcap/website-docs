@@ -187,18 +187,21 @@
   - [応答とステータスコード](https://docs.pingcap.com/ja/tidbcloud/data-service-response-and-status-code.md): このドキュメントでは、TiDB CloudのData Serviceの応答と HTTP ステータスコードについて説明します。
 - ストリームデータ
   - [変更フィード](https://docs.pingcap.com/ja/tidbcloud/changefeed-overview.md): TiDB Cloud changefeed を使用すると、TiDB Cloudから他のデータサービスにデータをストリーミングできます。
+  - [Data Pipeline](https://docs.pingcap.com/ja/tidbcloud/data-pipeline.md): TiDB Cloud から TiDB Cloud Lake に完全データと増分データをレプリケートするデータパイプラインの作成方法と管理方法を学びます。
   - [MySQLシンクへ](https://docs.pingcap.com/ja/tidbcloud/changefeed-sink-to-mysql.md): このドキュメントでは、Sink to MySQL changefeed を使用してTiDB Cloudから MySQL へデータをストリーミングする方法について説明します。制限事項、前提条件、およびデータレプリケーション用の MySQL シンクを作成する手順が含まれています。このプロセスには、ネットワーク接続の設定、既存データの MySQL へのロード、および MySQL でのターゲットテーブルの作成が含まれます。前提条件を満たした後、ユーザーは MySQL シンクを作成してデータを MySQL にレプリケートできます。
   - [Kafkaシンクへ](https://docs.pingcap.com/ja/tidbcloud/changefeed-sink-to-apache-kafka.md): このドキュメントでは、TiDB Cloudから Apache Kafka へデータをストリーミングするためのチェンジフィードの作成方法について説明します。制限事項、前提条件、および Apache Kafka 用のチェンジフィードを構成する手順が含まれています。このプロセスには、ネットワーク接続の設定、Kafka ACL 認可のための権限の追加、およびチェンジフィード仕様の構成が含まれます。
   - [Pulsarシンクへ](https://docs.pingcap.com/ja/tidbcloud/changefeed-sink-to-apache-pulsar.md): このドキュメントでは、TiDB Cloudから Apache Pulsar へデータをストリーミングするためのチェンジフィードの作成方法について説明します。制約事項、前提条件、および Apache Pulsar 用のチェンジフィードの設定手順が含まれています。このプロセスには、ネットワーク接続の設定とチェンジフィード仕様の設定が含まれます。
   - [TiDB Cloud Sinkへ](https://docs.pingcap.com/ja/tidbcloud/changefeed-sink-to-tidb-cloud.md): このドキュメントでは、TiDB Cloud DedicatedクラスターからTiDB Cloud StarterまたはTiDB Cloud Essentialインスタンスにデータをストリーミングする方法について説明します。この機能で使用できる変更フィードとリージョンの数には制限があります。前提条件として、tidb_gc_life_time の拡張、データのバックアップ、およびTiDB Cloudシンクの開始位置の取得が必要です。TiDB Cloudシンクを作成するには、クラスターの概要ページに移動し、接続を確立し、テーブルとイベントのフィルターをカスタマイズし、レプリケーションの開始位置を入力し、変更フィードの仕様を指定し、構成を確認して、シンクを作成します。最後に、tidb_gc_life_time を元の値に戻します。
   - [クラウドストレージへ](https://docs.pingcap.com/ja/tidbcloud/changefeed-sink-to-cloud-storage.md): このドキュメントでは、TiDB Cloudからクラウドストレージへデータをストリーミングするための変更フィードの作成方法について説明します。制限事項、宛先、レプリケーション、仕様に関する設定手順、およびレプリケーションプロセスの開始方法についても説明します。
-  - [TiDB Cloud Lake へ](https://docs.pingcap.com/ja/tidbcloud/data-pipeline-dedicated-sink-to-lake.md): Dumpling と changefeed を使用して、TiDB Cloud Dedicated クラスター上に TiDB Cloud Lake データパイプラインを構築するための手動セットアップガイドです。
+  - [TiDB Cloud Lake へ](https://docs.pingcap.com/ja/tidbcloud/data-pipeline-sink-to-lake.md): TiDB Cloud インスタンスから TiDB Cloud Lake にデータをレプリケートするデータパイプラインを作成、監視、管理する方法を学びます。
   - 参照
     - [AWSでセルフホスト型のKafkaプライベートリンクサービスをセットアップする](https://docs.pingcap.com/ja/tidbcloud/setup-aws-self-hosted-kafka-private-link-service.md): このドキュメントでは、AWS でセルフホスト型 Kafka 用の Private Link サービスを設定し、それをTiDB Cloudで動作させる方法について説明します。
     - [Azureでセルフホスト型Kafkaプライベートリンクサービスをセットアップする](https://docs.pingcap.com/ja/tidbcloud/setup-azure-self-hosted-kafka-private-link-service.md): このドキュメントでは、Azure でセルフホスト型 Kafka 用の Private Link サービスを設定し、それをTiDB Cloudで動作させる方法について説明します。
     - [Google Cloud でセルフホスト型の Kafka プライベートサービスコネクトを設定する](https://docs.pingcap.com/ja/tidbcloud/setup-self-hosted-kafka-private-service-connect.md): このドキュメントでは、Google Cloud でセルフホスト型 Kafka 用に Private Service Connect を設定し、それをTiDB Cloudで動作させる方法について説明します。
     - [Changefeeds用のプライベートエンドポイントを設定する](https://docs.pingcap.com/ja/tidbcloud/set-up-sink-private-endpoint.md): 変更フィードのプライベートエンドポイントを設定する方法を学習します。
+    - [TiDB Cloud Data Pipeline 用の外部 stage を設定する (AWS)](https://docs.pingcap.com/ja/tidbcloud/data-pipeline-configure-external-stage-aws.md): Amazon S3 バケットを TiDB Cloud Data Pipeline の外部 stage として設定する方法について、バケットアクセスや SQS による取り込みを含めて説明します。
     - [TiDB Cloud Lake 統合の SQL 互換性](https://docs.pingcap.com/ja/tidbcloud/data-pipeline-lake-sql-compatibility.md): TiDB Cloud Data Pipeline における DDL、DML、および TiDB から TiDB Cloud Lake への型マッピング動作のリファレンスです。
+    - [Data Pipeline FAQ](https://docs.pingcap.com/ja/tidbcloud/data-pipeline-lake-faq.md): 外部 stage、イベント駆動の取り込み、課金など、TiDB Cloud Data Pipeline から TiDB Cloud Lake への連携に関するよくある質問です。
 - セキュリティ
   - [セキュリティ概要](https://docs.pingcap.com/ja/tidbcloud/security-overview.md): TiDB Cloudの包括的なセキュリティフレームワークについて学びましょう。これには、ID管理、ネットワーク分離、データ保護、アクセス制御、監査などが含まれます。
   - IDアクセス制御
