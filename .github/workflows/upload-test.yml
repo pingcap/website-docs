@@ -13,16 +13,38 @@ jobs:
           ref: "master"
 
       - name: Install coscli
+        env:
+          COSCLI_VERSION: v1.0.9
+          COSCLI_SHA256: a07de5ba2800147a700ed29036b0c76a4229088cee68e1682d0eae19b638a915
         run: |
-          wget https://cosbrowser.cloud.tencent.com/software/coscli/coscli-linux-amd64
-          mv coscli-linux-amd64 coscli
+          curl -fsSL --retry 3 -o coscli "https://github.com/tencentyun/coscli/releases/download/${COSCLI_VERSION}/coscli-${COSCLI_VERSION}-linux-amd64"
+          echo "${COSCLI_SHA256}  coscli" | sha256sum --check --strict
           chmod 755 coscli
+
+      # Keep credentials out of argv: coscli reads them from a private config file.
+      - name: Configure coscli
+        env:
+          TENCENTCLOUD_SECRET_ID: ${{ secrets.TENCENTCLOUD_SECRET_ID }}
+          TENCENTCLOUD_SECRET_KEY: ${{ secrets.TENCENTCLOUD_SECRET_KEY }}
+        run: |
+          umask 077
+          cat > "$RUNNER_TEMP/cos.yaml" <<EOF
+          cos:
+            base:
+              secretid: "$TENCENTCLOUD_SECRET_ID"
+              secretkey: "$TENCENTCLOUD_SECRET_KEY"
+              protocol: https
+              disableencryption: "true"
+          EOF
 
       - name: Upload test file
         run: |
           ./coscli cp README.md cos://${{ secrets.TENCENTCLOUD_BUCKET_ID }}/README.md \
             --init-skip \
             --recursive \
-            --secret-id ${{ secrets.TENCENTCLOUD_SECRET_ID }} \
-            --secret-key ${{ secrets.TENCENTCLOUD_SECRET_KEY }} \
+            --config-path "$RUNNER_TEMP/cos.yaml" \
             --endpoint cos.na-ashburn.myqcloud.com
+
+      - name: Remove coscli config
+        if: ${{ always() }}
+        run: rm -f "$RUNNER_TEMP/cos.yaml"
