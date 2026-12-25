@@ -128,7 +128,6 @@
   - TiDB Cloudにデータをインポートする
     - [クラウドストレージからサンプルデータ（SQLファイル）をインポートする](https://docs.pingcap.com/ja/tidbcloud/import-sample-data-serverless.md): TiDB Cloud StarterまたはTiDB Cloud EssentialにUI経由でサンプルデータをインポートする方法を学びましょう。
     - [クラウドストレージからCSVファイルをインポートする](https://docs.pingcap.com/ja/tidbcloud/import-csv-files-premium.md): Amazon Simple Storage Service（Amazon S3）からTiDB Cloud PremiumおよびTiDB Cloud BYOCインスタンスにCSVファイルをインポートする方法と、Alibaba Cloud Object Storage Service（OSS）からTiDB Cloud PremiumインスタンスにCSVファイルをインポートする方法を学びましょう。
-    - [Amazon S3からCSVファイルをインポートする](https://docs.pingcap.com/ja/tidbcloud/import-from-s3-premium.md): コンソールウィザードを使用して、Amazon S3からTiDB Cloud PremiumまたはTiDB Cloud BYOCインスタンスにCSVファイルをインポートする方法を学びましょう。
     - [クラウドストレージからParquetファイルをインポートする](https://docs.pingcap.com/ja/tidbcloud/import-parquet-files-serverless.md): Amazon S3、GCS、Azure Blob Storage、またはAlibaba Cloud Object Storage Service (OSS) から Apache Parquet ファイルをTiDB Cloud StarterまたはTiDB Cloud Essentialにインポートする方法を学びましょう。
     - [クラウドストレージからスナップショットファイルをインポートする](https://docs.pingcap.com/ja/tidbcloud/import-snapshot-files-tidb-x.md): Amazon S3 にエクスポートされた Amazon Aurora または RDS for MySQL のスナップショットファイルを TiDB Cloud Essential または TiDB Cloud Premium にインポートする方法を学びます。
     - [MySQL CLI を使用したデータのインポート](https://docs.pingcap.com/ja/tidbcloud/import-with-mysql-cli-premium.md): MySQLコマンドラインクライアント（`mysql`）を使用して、小さなCSVファイルまたはSQLファイルをTiDB Cloud PremiumまたはTiDB Cloud BYOCインスタンスにインポートする方法を学びましょう。
